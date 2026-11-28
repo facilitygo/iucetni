@@ -653,6 +653,10 @@ How do I revoke an AI connection?
 
 In the app open Settings → AI keys. Claude and ChatGPT connections are labelled OAuth; tap Revoke and the access stops immediately.
 
+I got an email saying an AI client was connected to my account
+
+We send it after every new AI connection made by signing in (OAuth), for example from Claude or ChatGPT. It shows the client address and the companies it can access. If you made the connection, there is nothing else to do. If not, revoke it in Settings → AI keys and change your password.
+
 The OAuth sign-in in Claude or ChatGPT fails
 
 Check that the URL is exactly https://mcp.iucetni.com/mcp/ and that you sign in with the email and password of your iÚčetní account. After five failed attempts we pause sign-in for a while to protect your account. The page shows “too many attempts”; wait a moment and try again. If you changed or reset your password while connecting, the pending connection is cancelled and you need to start again. If it still fails, email us the time of the attempt and the name of the client.
@@ -770,6 +774,7 @@ Main tools exposed by the server:
 - Drafts instead of finished documents. Anything the AI creates is labelled “Draft · AI” and expenses carry an AI badge, so you can spot them at once.
 - Open documents are protected. The AI never writes to a document you have open in the app.
 - Revoke with one tap. Settings → AI keys lists every access (Claude and ChatGPT connections are labelled OAuth) and when it was last used.
+- You hear about every new connection. When an AI is connected to your account by signing in (OAuth), we email you the client address (e.g. claude.ai) and the companies it can access. If it wasn't you, revoke the connection right away and change your password.
 - AI apps are not under our control. The conversation takes place in Claude, ChatGPT or another client and is paid for under their subscription. We only provide the MCP server with your data.
 - Data stays in the EU. We store it on servers in the European Union. Only what the AI requests in a conversation is passed to your AI provider. See our Privacy Policy.
 
@@ -1754,6 +1759,10 @@ Jak zruším připojení AI?
 
 V aplikaci otevřete Nastavení → Klíče pro AI. Připojení z Claude a ChatGPT mají štítek OAuth. Klepněte na Zrušit a přístup okamžitě skončí.
 
+Přišel mi e-mail „K účtu iÚčetní byl připojen AI klient“
+
+Posíláme ho po každém novém připojení AI přes přihlášení (OAuth), třeba z Claude nebo ChatGPT. Uvádí adresu aplikace a firmy, ke kterým má přístup. Pokud jste připojení dělali vy, nic dalšího dělat nemusíte. Pokud ne, zrušte ho v Nastavení → Klíče pro AI a změňte heslo.
+
 Přihlášení OAuth v Claude nebo ChatGPT nefunguje
 
 Zkontrolujte, že adresa je přesně https://mcp.iucetni.com/mcp/ a že se přihlašujete e-mailem a heslem účtu iÚčetní. Po pěti neúspěšných pokusech přihlášení na chvíli zablokujeme kvůli ochraně účtu. Stránka ukáže „příliš mnoho pokusů“, chvíli počkejte a zkuste to znovu. Pokud jste během připojování změnili nebo obnovili heslo, rozpracované připojení přestane platit a je potřeba ho začít znovu. Pokud to stále nejde, napište nám čas pokusu a název klienta.
@@ -1881,6 +1890,7 @@ Hlavní nástroje serveru:
 - Koncepty místo hotových dokladů. Co AI vytvoří, je označené jako „Koncept · AI“ a výdaje štítkem AI, takže je hned poznáte.
 - Otevřený doklad je chráněný. Do dokladu, který máte otevřený v aplikaci, AI nezapíše.
 - Přístup zrušíte jedním klepnutím. V aplikaci v Nastavení → Klíče pro AI vidíte všechny přístupy (připojení přes Claude a ChatGPT mají štítek OAuth) i jejich poslední použití.
+- O každém novém připojení víte. Když k účtu připojíte AI přes přihlášení (OAuth), pošleme vám e-mail s adresou aplikace (třeba claude.ai) a firmami, ke kterým má přístup. Pokud jste to nebyli vy, připojení hned zrušte a změňte heslo.
 - AI aplikace nejsou v naší správě. Konverzace probíhá v Claude, ChatGPT nebo jiném klientovi a platíte ji v rámci jejich předplatného. My poskytujeme jen MCP server s vašimi daty.
 - Data zůstávají v EU. Ukládáme je na serverech v Evropské unii. Poskytovateli AI se předává jen to, co si AI v rozhovoru vyžádá. Podrobnosti najdete v zásadách ochrany soukromí.
 
