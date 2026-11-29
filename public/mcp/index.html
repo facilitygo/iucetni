@@ -81,9 +81,11 @@
 </div>
 
 <h2 id="agenti">Další klienti a AI agenti</h2>
-<p>iÚčetní připojíte do každé AI aplikace nebo modelu s podporou MCP, třeba Google Gemini, Grok, Meta Muse nebo Mistral. Postup je stejný: přidáte vlastní konektor s adresou serveru a přihlásíte se.</p>
+<p>iÚčetní připojíte do každé AI aplikace nebo modelu s podporou MCP, třeba OpenAI Codex, Google Gemini, Grok, Meta Muse nebo Mistral. Postup je stejný: přidáte vlastní konektor s adresou serveru a přihlásíte se.</p>
 <p>Server podporuje transport Streamable HTTP. Klienti s podporou OAuth (Claude Code, Cursor a další) se přihlásí sami:</p>
 <div class="code"><code>claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/</code><button class="copy-btn" type="button" data-copy="claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/" data-done="Zkopírováno">Kopírovat</button></div>
+<p>V OpenAI Codex server přidáte a přihlásíte se takto:</p>
+<div class="code"><code>codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ &amp;&amp; codex mcp login iucetni</code><button class="copy-btn" type="button" data-copy="codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ &amp;&amp; codex mcp login iucetni" data-done="Zkopírováno">Kopírovat</button></div>
 <p>Pro vlastní agenty a automatizace bez přihlašovacího okna vydejte v aplikaci <strong>klíč pro AI</strong> (Nastavení → Klíče pro AI → Vydat klíč). Můžete ho omezit na vybrané firmy a nastavit mu platnost. Klíč se zobrazí jen jednou a posílá se v hlavičce:</p>
 <div class="code"><code>Authorization: Bearer uct_…</code></div>
 <p>Agent tak může například číst objednávky ve své e-mailové schránce na <a href="https://namailu.cz" rel="noopener">namailu.cz</a>, připravit podle nich fakturu v iÚčetní a poslat ji odběrateli.</p>

@@ -726,11 +726,15 @@ If the write tools are blocked or turned off, the AI will only describe the invo
 
 ## Other clients and AI agents
 
-You can connect iÚčetní to any AI app or model that supports MCP, such as Google Gemini, Grok, Meta Muse or Mistral. The steps are the same: add a custom connector with the server URL and sign in.
+You can connect iÚčetní to any AI app or model that supports MCP, such as OpenAI Codex, Google Gemini, Grok, Meta Muse or Mistral. The steps are the same: add a custom connector with the server URL and sign in.
 
 The server supports the Streamable HTTP transport. OAuth-capable clients (Claude Code, Cursor and others) sign in on their own:
 
 claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/
+
+In OpenAI Codex, add the server and sign in like this:
+
+codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ && codex mcp login iucetni
 
 For your own agents and automations without a sign-in window, issue an AI key in the app (Settings → AI keys → Issue key). You can limit it to selected companies and set an expiry. The key is shown only once and is sent as a header:
 
@@ -786,13 +790,13 @@ Operator: NEMOSERVIS Praha s.r.o., Czech Republic. Privacy Policy · Terms of Us
 
 URL: https://iucetni.com/en/without-the-app/
 
-Invoicing with AI · free to connect
+Invoicing with AI · nothing to install · free to connect
 
-# Just talk. The AI handles your invoices.
+# Invoice with AI alone. No need for our app anywhere.
 
-Tell Claude or ChatGPT what you need. Over MCP, the AI issues the invoice, emails it to your customer, keeps an eye on payment, sends records to your accountant and at year end prepares the figures for your tax return. Nothing to learn, nothing to retype, nothing to click. Connecting is free in every plan. Besides Claude and ChatGPT, it works with Gemini, Grok, Muse, Mistral and other AI apps and models that support MCP.
+All you need is Claude, ChatGPT, Codex or Grok with access to iÚčetní over MCP. Tell it what you need and the AI issues an invoice, corrects it, creates a customer or a price list item, tells you who has paid and emails the invoice to your client. Nothing from us has to be installed on your phone or work computer. Your data is stored in our cloud, so your accountant, or you at home, can see it in the iÚčetní app. It also works with Gemini, Muse, Mistral and other AI that supports MCP.
 
-Works with Claude ChatGPT Gemini Grok Muse Mistral
+Works with Claude ChatGPT Codex Grok Gemini Muse Mistral
 
 ## A whole invoice in one conversation
 
@@ -805,30 +809,47 @@ Yes
 
 Yes.
 
-Done. Invoice 20260057 is issued and sent from fakturace@namailu.cz with the PDF and QR payment. I'll let you know when it's paid or overdue.
+Done. Invoice 20260057 is issued and sent from fakturace@namailu.cz with the PDF and QR payment.
+
+Has Novák paid the October one yet?
+
+Not yet. Invoice 20260049 for CZK 12,000 is 6 days overdue. Shall I send him a polite reminder?
 
 iÚčetní issues the invoice over MCP; the email goes out from a mailbox at namailu.cz, which the AI also has connected over MCP. You just give the instruction and confirm.
 
+## Who needs what
+
+- You: just your AI. Claude, ChatGPT, Codex or Grok in the browser, in their phone app or on your work computer. Nothing from us to install. You only allow access to iÚčetní once.
+- Your accountant: the iÚčetní app, or not even that. Invite them to your company and they see invoices, payments and expenses in their app as soon as the AI creates them. Inviting an accountant is part of Pro. On the Free plan, the AI emails them the invoice PDFs and a monthly overview.
+- At home: the app, only if you want it. If you'd like to look at your invoices on a big screen now and then, install the app just on your home computer. The Free plan covers one device, and the connected AI doesn't count towards it.
+
+It's the same data everywhere. Whatever the AI creates or corrects in a conversation, your accountant and you at home see in the app.
+
 ## What the AI does
 
-- Invoices. Issues invoices, advance invoices and credit notes. Looks customers up in the ARES registry by company ID and takes items from your price list or a previous invoice.
-- Email. Sends the invoice with its PDF to the customer from your namailu.cz mailbox. It can also read an order that arrives there and invoice it.
-- Payments. Tells you who hasn't paid and who is overdue, records payments and can send a polite reminder.
-- Expenses. Send a photo of a receipt into the conversation and the AI records the expense with amount, VAT and supplier.
-- Cash receipts. Issues a receipt for a cash or card sale and totals the day's takings.
-- Records for your accountant. Emails your accountant PDFs of issued invoices and an income and expense overview for the month, quarter or year.
-- Tax return figures. Prepares your book of income and expenses, compares actual expenses with the 80, 60, 40 or 30 % flat rate and calculates the partial tax base under Section 7. You or your accountant then file the return.
+- Invoices. Issues invoices, advance invoices and credit notes, taking items from your price list or a previous invoice.
+- Edits. Corrects a draft or an issued invoice as long as it isn't locked: item text, price, due date or customer. It never changes locked documents.
+- Customers. Creates a new customer from a company ID with details from the ARES registry, or from what you tell it.
+- Price list. Adds an item to your price list so you don't have to type it next time, and can tell you what you've charged whom for what.
+- Payments. Tells you who has paid, who hasn't and who is overdue. When you tell it a payment came in, it records it.
+- Email. Sends the invoice with its PDF to your client from your namailu.cz mailbox. It can also read an order that arrives there and invoice it.
+- Expenses and cash receipts. Records an expense from a photo of a receipt, and issues a receipt for a cash or card sale.
+- Records for your accountant and taxes. Sends your accountant invoices and an overview for the month, quarter or year. At year end it prepares your book of income and expenses and compares actual expenses with the flat rate.
 
 ## Getting started
 
-- Create your iÚčetní account and company. You do this once in the app for iPhone, iPad or Mac: enter your company ID, bank account and invoice numbering. After that you don't need to open the app.
-- Connect iÚčetní to Claude or ChatGPT. In Claude, open Settings → Connectors → Add custom connector; in ChatGPT, add a custom MCP connector (app). Use this URL:
+- Create your iÚčetní account and company. You do this once in the app on any device, for example your home computer: enter your company ID, bank account and invoice numbering. Then you can sign out and delete the app; your data stays in the cloud.
+- Connect iÚčetní to your AI. The server URL is the same for all of them:
 
 https://mcp.iucetni.com/mcp/
 
-Then sign in with your iÚčetní account and choose which companies the AI can access. Finally, in the connector's permissions allow both the read and the write tools, otherwise the AI can't issue invoices ( how).
-- Connect email. Create a mailbox for your AI at namailu.cz and connect it the same way. The AI sends invoices to customers and records to your accountant from it.
-- Start typing. For example, “Who hasn't paid me yet?” Step-by-step instructions for each app are on the MCP server page.
+Claude: Settings → Connectors → Add custom connector.
+ChatGPT: add a custom MCP connector (app).
+Grok and others: add a custom MCP connector with this URL.
+Codex: in the terminal run codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ and then codex mcp login iucetni.
+Sign in with your iÚčetní account and choose which companies the AI can access. Finally, allow both the read and the write tools, otherwise the AI will only describe invoices, not issue them ( how).
+- Connect email. Create a mailbox for your AI at namailu.cz and connect it the same way. The AI sends invoices to clients and records to your accountant from it.
+- Start typing. For example, “Who hasn't paid me yet?” Detailed instructions are on the MCP server page.
 
 ## What you type and what the AI does
 
@@ -836,38 +857,42 @@ You typeThe AI
 
 | “Invoice company ID 27082440 CZK 18,000 for a website and send it to them.” | Looks the company up in ARES, prepares the invoice and, once you confirm, issues and emails it.
 
-| “Same invoice as last month for Kavárna U Mostu, just for November.” | Finds the original invoice, copies the items and changes the period.
+| “Has Novák paid me yet?” | Finds Novák's invoices and tells you what's paid, what isn't and how many days overdue.
 
-| “Did an order come in from the Nováks? If so, invoice it.” | Reads the email in your namailu.cz mailbox and prepares an invoice from it.
+| “Novák paid yesterday by bank transfer.” | Records the payment with that date once you confirm.
+
+| “In the last invoice for the café, change the due date to 30 days and add 2 hours of consulting.” | Edits the invoice if it isn't locked yet and shows you what changed.
+
+| “Add a customer: Truhlářství Dvořák, company ID 12345678, email info@dvorak.cz.” | Fills in the address from ARES and saves the customer.
+
+| “Add Consulting to the price list, CZK 1,200 per hour.” | Creates a price list item it then uses in future invoices.
+
+| “Same invoice as last month for Kavárna U Mostu, just for November.” | Finds the original invoice, copies the items and changes the period.
 
 | “Who hasn't paid yet? Send the overdue ones a polite reminder.” | Lists unpaid invoices and, once you approve, sends the reminders.
 
-| “Here's a photo of a receipt from Bauhaus, add it to expenses.” | Reads the receipt and records an expense with the amount, VAT and supplier.
-
 | “Send my accountant the invoices and expenses for October.” | Prepares the invoice PDFs and an expense overview and emails them to your accountant.
-
-| “Prepare my tax return figures for 2026.” | Builds the book of income and expenses, compares expenses with the flat rate and calculates the partial tax base.
 
 ## What it costs
 
-Connecting iÚčetní over MCP is free in every plan, including Free. You pay for the AI in Claude or ChatGPT through your own Anthropic or OpenAI subscription. Working with your data over MCP uses none of your AI allowance, so you don't need AI credit or Pro for it.
+Connecting iÚčetní over MCP is free in every plan, including Free. You pay for the AI in Claude, ChatGPT, Codex or Grok through your own subscription with its provider. Working with your data over MCP uses none of your iÚčetní AI allowance, so you don't need AI credit or Pro for it.
 
-- A connected AI app doesn't count as a device, so the Free plan is enough. See The free app, with AI on top.
+- A connected AI doesn't count as a device, so the Free plan is enough even if you also have the app on your home computer. See The free app, with AI on top.
+- Pro is worth it once you want to invite your accountant or a colleague, use the app on more devices, or use the AI assistant inside the app. See pricing.
 - Mailbox prices are on namailu.cz.
-- Pro is worth it once you want the app on more devices, to invite a colleague or accountant, or to use the AI assistant inside the app. See pricing.
-- Whether custom connectors are available depends on your Claude or ChatGPT plan.
+- Whether custom connectors are available depends on your plan with the AI provider.
 
 ## You stay in control
 
 - The AI prepares drafts. Invoices from the AI are marked “Draft · AI” and get a number only when issued.
-- You confirm the important steps. The AI records a payment only after you confirm. It cannot change or unlock locked documents, and cancelling a payment is left to you.
-- Revoke access any time. In the app under Settings → AI keys you see every connection and when it was last used. You can limit access to selected companies.
-- Where data goes. We store your data on servers in the EU. The conversation takes place with the provider of the app you connect, Anthropic (Claude) or OpenAI (ChatGPT), and only what the AI requests in the conversation is passed to it. See the Privacy Policy.
+- You confirm the important steps. The AI records a payment only after you confirm. To approve every write, set the connector to Needs approval. It cannot change or unlock locked documents, and cancelling a payment is left to you.
+- You hear about every connection. We email you whenever a new AI is connected. Revoke access in the app under Settings → AI keys, or by removing the connector in your AI.
+- Where data goes. We store your data on servers in the EU. The conversation takes place with the provider of the AI you connect, and only what the AI requests in the conversation is passed to it. See the Privacy Policy.
 - Not tax advice. Overviews are supporting material. You or your accountant are responsible for the tax return.
 
 ## When the app helps
 
-You need the app once to create your account and company. After that it helps when you want to adjust invoice design and numbering, quickly photograph receipts, print, or export data for accounting software (POHODA, Money, ABRA). The app and the AI work with the same data, so whatever the AI prepares in a conversation shows up in the app right away.
+You need the app once to create your account and company. After that it helps when you want to adjust invoice design and numbering, quickly photograph receipts, print, or export data for accounting software (POHODA, Money, ABRA). It's available for iPhone, iPad, Mac, Android, Windows and Linux and works with the same data as the AI.
 
 We're happy to help you connect at support@iucetni.com.
 
@@ -1844,11 +1869,15 @@ Když jsou nástroje pro zápis zablokované nebo vypnuté, AI fakturu jen popí
 
 ## Další klienti a AI agenti
 
-iÚčetní připojíte do každé AI aplikace nebo modelu s podporou MCP, třeba Google Gemini, Grok, Meta Muse nebo Mistral. Postup je stejný: přidáte vlastní konektor s adresou serveru a přihlásíte se.
+iÚčetní připojíte do každé AI aplikace nebo modelu s podporou MCP, třeba OpenAI Codex, Google Gemini, Grok, Meta Muse nebo Mistral. Postup je stejný: přidáte vlastní konektor s adresou serveru a přihlásíte se.
 
 Server podporuje transport Streamable HTTP. Klienti s podporou OAuth (Claude Code, Cursor a další) se přihlásí sami:
 
 claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/
+
+V OpenAI Codex server přidáte a přihlásíte se takto:
+
+codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ && codex mcp login iucetni
 
 Pro vlastní agenty a automatizace bez přihlašovacího okna vydejte v aplikaci klíč pro AI (Nastavení → Klíče pro AI → Vydat klíč). Můžete ho omezit na vybrané firmy a nastavit mu platnost. Klíč se zobrazí jen jednou a posílá se v hlavičce:
 
@@ -1900,13 +1929,13 @@ S připojením vám rádi pomůžeme na support@iucetni.com.
 
 URL: https://iucetni.com/bez-aplikace/
 
-Fakturace s AI · připojení zdarma
+Fakturace s AI · bez instalace · připojení zdarma
 
-# Stačí si popovídat. Faktury vyřídí AI.
+# Fakturujete jen s AI. Naši aplikaci nemusíte mít nikde.
 
-Napíšete Claude nebo ChatGPT, co potřebujete. AI přes MCP vystaví fakturu, odešle ji odběrateli e-mailem, pohlídá úhradu, pošle podklady účetní a na konci roku připraví podklady pro daňové přiznání. Program se neučíte, nic nepřepisujete a nikde neklikáte. Připojení je zdarma ve všech verzích. Kromě Claude a ChatGPT funguje i s Gemini, Grokem, Muse, Mistralem a dalšími AI aplikacemi a modely s podporou MCP.
+Stačí Claude, ChatGPT, Codex nebo Grok, kterému povolíte přístup k iÚčetní přes MCP. Napíšete, co potřebujete, a AI vystaví fakturu, opraví ji, založí odběratele nebo položku ceníku, řekne vám, kdo zaplatil, a fakturu pošle klientovi e-mailem. V telefonu ani v pracovním počítači nemusíte mít nainstalované nic od nás. Data jsou uložená u nás v cloudu, takže je vaše účetní nebo vy doma uvidíte v aplikaci iÚčetní. Funguje i s Gemini, Muse, Mistralem a dalšími AI s podporou MCP.
 
-Funguje s Claude ChatGPT Gemini Grok Muse Mistral
+Funguje s Claude ChatGPT Codex Grok Gemini Muse Mistral
 
 ## Celá faktura v jednom rozhovoru
 
@@ -1919,30 +1948,47 @@ Ano
 
 Ano.
 
-Hotovo. Faktura 20260057 je vystavená a odeslaná z fakturace@namailu.cz i s PDF a QR Platbou. Až přijde platba nebo uplyne splatnost, dám vědět.
+Hotovo. Faktura 20260057 je vystavená a odeslaná z fakturace@namailu.cz i s PDF a QR Platbou.
+
+A zaplatil mi už Novák tu říjnovou?
+
+Ještě ne. Faktura 20260049 na 12 000 Kč je 6 dní po splatnosti. Mám mu poslat slušnou připomínku?
 
 Fakturu vystaví iÚčetní přes MCP, e-mail odešle schránka na namailu.cz, kterou má AI připojenou také přes MCP. Vy jen napíšete zadání a potvrdíte.
 
+## Kdo co potřebuje
+
+- Vy: jen svou AI. Claude, ChatGPT, Codex nebo Grok v prohlížeči, v jejich aplikaci v telefonu nebo v pracovním počítači. Od nás nic instalovat nemusíte. Stačí jednou povolit přístup k iÚčetní.
+- Vaše účetní: aplikaci iÚčetní, nebo ani to ne. Když ji přizvete do firmy, vidí faktury, úhrady i výdaje ve své aplikaci hned, jak je AI vytvoří. Přizvání účetní je součástí verze Pro. Ve verzi Zdarma jí AI pošle PDF faktur a přehled za měsíc e-mailem.
+- Doma: aplikaci, jen když chcete. Pokud se chcete na faktury někdy podívat na velké obrazovce, nainstalujte si aplikaci jen na domácí počítač. Verze Zdarma je pro jedno zařízení a připojená AI se do toho nepočítá.
+
+Všude jsou stejná data. Co AI v rozhovoru vytvoří nebo opraví, uvidí v aplikaci účetní i vy doma.
+
 ## Co AI zařídí
 
-- Faktury. Vystaví fakturu, zálohovou fakturu nebo dobropis. Odběratele načte z ARES podle IČO, položky vezme z ceníku nebo z minulé faktury.
-- Odeslání e-mailem. Přes schránku na namailu.cz pošle fakturu odběrateli i s PDF. Umí přečíst i objednávku, která do schránky přijde, a připravit podle ní fakturu.
-- Úhrady. Řekne, kdo nezaplatil a kdo je po splatnosti. Zapíše úhradu a může odběrateli poslat připomínku.
-- Výdaje. Pošlete fotku účtenky do rozhovoru a AI zapíše výdaj s částkou, DPH a dodavatelem.
-- Paragony. Při prodeji za hotovost nebo kartou vystaví paragon a na konci dne sečte tržby.
-- Podklady pro účetní. Pošle účetní e-mailem PDF vystavených faktur a přehled příjmů a výdajů za měsíc, čtvrtletí nebo rok.
-- Podklady pro daňové přiznání. Připraví knihu příjmů a výdajů, porovná skutečné výdaje s paušálem 80, 60, 40 nebo 30 % a spočítá dílčí základ daně podle § 7. Přiznání pak podáte vy nebo vaše účetní.
+- Faktury. Vystaví fakturu, zálohovou fakturu nebo dobropis. Položky vezme z ceníku nebo z minulé faktury.
+- Úpravy. Opraví koncept i vystavenou fakturu, dokud není zamčená: text položky, cenu, splatnost nebo odběratele. Zamčené doklady nemění.
+- Odběratelé. Založí nového odběratele podle IČO s údaji z ARES, nebo podle toho, co mu napíšete.
+- Ceník. Přidá položku do ceníku, ať ji příště nemusíte vypisovat. Umí říct, za kolik jste co komu fakturovali.
+- Úhrady. Řekne, kdo zaplatil, kdo ne a kdo je po splatnosti. Když mu napíšete, že platba přišla, zapíše úhradu.
+- Odeslání e-mailem. Přes schránku na namailu.cz pošle fakturu klientovi i s PDF. Umí přečíst objednávku, která do schránky přijde, a připravit podle ní fakturu.
+- Výdaje a paragony. Z fotky účtenky zapíše výdaj, při prodeji za hotovost nebo kartou vystaví paragon.
+- Podklady pro účetní a daně. Pošle účetní faktury a přehled za měsíc, čtvrtletí nebo rok. Na konci roku připraví knihu příjmů a výdajů a porovná skutečné výdaje s paušálem.
 
 ## Jak začít
 
-- Založte si účet iÚčetní a firmu. Uděláte to jednou v aplikaci pro iPhone, iPad nebo Mac: zadáte IČO, bankovní účet a číselnou řadu faktur. Dál už aplikaci otevírat nemusíte.
-- Připojte iÚčetní do Claude nebo ChatGPT. V Claude otevřete Nastavení → Konektory → Přidat vlastní konektor, v ChatGPT přidejte vlastní konektor (aplikaci) typu MCP. Jako adresu zadejte:
+- Založte si účet iÚčetní a firmu. Uděláte to jednou v aplikaci na kterémkoli zařízení, klidně na domácím počítači: zadáte IČO, bankovní účet a číselnou řadu faktur. Pak se můžete odhlásit a aplikaci smazat, data zůstanou v cloudu.
+- Připojte iÚčetní do své AI. Adresa serveru je pro všechny stejná:
 
 https://mcp.iucetni.com/mcp/
 
-Pak se přihlásíte svým účtem iÚčetní a vyberete firmy, ke kterým má AI přístup. Nakonec v oprávněních konektoru povolte nástroje pro čtení i pro zápis, jinak AI faktury nevystaví ( jak na to).
-- Připojte e-mail. Na namailu.cz si založte schránku pro AI a připojte ji stejně jako iÚčetní. Z ní pak AI posílá faktury odběratelům a podklady účetní.
-- Pište. Třeba „Kdo mi ještě nezaplatil?“ Podrobný návod pro jednotlivé aplikace najdete na stránce MCP server.
+Claude: Nastavení → Konektory → Přidat vlastní konektor.
+ChatGPT: přidejte vlastní konektor (aplikaci) typu MCP.
+Grok a další: přidejte vlastní MCP konektor s touto adresou.
+Codex: v terminálu zadejte codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ a pak codex mcp login iucetni.
+Přihlásíte se svým účtem iÚčetní a vyberete firmy, ke kterým má AI přístup. Nakonec povolte nástroje pro čtení i pro zápis, jinak AI faktury jen popíše, ale nevystaví ( jak na to).
+- Připojte e-mail. Na namailu.cz si založte schránku pro AI a připojte ji stejně. Z ní pak AI posílá faktury klientům a podklady účetní.
+- Pište. Třeba „Kdo mi ještě nezaplatil?“ Podrobný návod je na stránce MCP server.
 
 ## Co napíšete a co AI udělá
 
@@ -1950,38 +1996,42 @@ NapíšeteAI udělá
 
 | „Vyfakturuj firmě s IČO 27082440 tvorbu webu za 18 000 Kč a pošli jim to.“ | Načte firmu z ARES, připraví fakturu a po vašem potvrzení ji vystaví a odešle e-mailem.
 
-| „Udělej stejnou fakturu jako minulý měsíc pro Kavárnu U Mostu, jen s listopadem.“ | Najde původní fakturu, převezme položky a změní období.
+| „Zaplatil mi už Novák?“ | Najde faktury Nováka a řekne, co je uhrazené, co ne a kolik dní je po splatnosti.
 
-| „Přišla objednávka od Nováků? Pokud ano, vyfakturuj ji.“ | Přečte e-mail ve schránce na namailu.cz a připraví podle něj fakturu.
+| „Novák zaplatil včera na účet.“ | Zapíše úhradu s datem po vašem potvrzení.
+
+| „V té poslední faktuře pro kavárnu oprav splatnost na 30 dní a přidej 2 hodiny konzultace.“ | Upraví fakturu, pokud ještě není zamčená, a ukáže, co změnil.
+
+| „Založ odběratele Truhlářství Dvořák, IČO 12345678, e-mail info@dvorak.cz.“ | Doplní adresu z ARES a uloží odběratele.
+
+| „Přidej do ceníku Konzultace, 1 200 Kč za hodinu.“ | Založí položku ceníku, kterou pak použije v dalších fakturách.
+
+| „Udělej stejnou fakturu jako minulý měsíc pro Kavárnu U Mostu, jen s listopadem.“ | Najde původní fakturu, převezme položky a změní období.
 
 | „Kdo mi ještě nezaplatil? Těm po splatnosti pošli slušnou připomínku.“ | Vypíše neuhrazené faktury a po vašem schválení rozešle připomínky.
 
-| „Tady je fotka účtenky z Bauhausu, zapiš ji do výdajů.“ | Přečte účtenku a založí výdaj s částkou, DPH a dodavatelem.
-
 | „Pošli účetní faktury a výdaje za říjen.“ | Připraví PDF faktur a přehled výdajů a pošle je účetní e-mailem.
-
-| „Připrav mi podklady pro daňové přiznání za rok 2026.“ | Sestaví knihu příjmů a výdajů, porovná výdaje s paušálem a spočítá dílčí základ daně.
 
 ## Kolik to stojí
 
-Připojení iÚčetní přes MCP je zdarma ve všech verzích, i ve verzi Zdarma. AI v Claude nebo ChatGPT platíte v rámci svého předplatného u Anthropic nebo OpenAI. Práce s daty přes MCP z objemu AI nic neodečítá, takže AI kredit ani Pro k tomu nepotřebujete.
+Připojení iÚčetní přes MCP je zdarma ve všech verzích, i ve verzi Zdarma. AI v Claude, ChatGPT, Codexu nebo Groku platíte v rámci svého předplatného u jejich poskytovatele. Práce s daty přes MCP z objemu AI v iÚčetní nic neodečítá, takže AI kredit ani Pro k tomu nepotřebujete.
 
-- Připojená AI aplikace se nepočítá jako zařízení. Verze Zdarma tak stačí, viz Aplikace zdarma a k ní AI.
+- Připojená AI se nepočítá jako zařízení. Verze Zdarma tak stačí, i když máte aplikaci ještě doma na počítači. Viz Aplikace zdarma a k ní AI.
+- Pro se hodí, když chcete přizvat účetní nebo kolegu, mít aplikaci na více zařízeních nebo používat AI asistenta přímo v aplikaci. Podrobnosti jsou v ceníku.
 - Ceny schránky na namailu.cz najdete na namailu.cz.
-- Pro se hodí, až budete chtít aplikaci na více zařízeních, přizvat kolegu nebo účetní, nebo používat AI asistenta přímo v aplikaci. Podrobnosti jsou v ceníku.
-- Dostupnost vlastních konektorů závisí na vašem tarifu Claude nebo ChatGPT.
+- Dostupnost vlastních konektorů závisí na vašem tarifu u poskytovatele AI.
 
 ## Máte to pod kontrolou
 
 - AI připravuje koncepty. Faktura od AI je označená „Koncept · AI“. Číslo dostane až po vystavení.
-- Důležité kroky potvrzujete vy. Úhradu AI zapíše až po vašem potvrzení. Zamčené doklady AI nezmění ani neodemkne a zrušení úhrady nechává na vás.
-- Přístup zrušíte kdykoli. V aplikaci v Nastavení → Klíče pro AI vidíte všechna připojení i jejich poslední použití. Přístup můžete omezit na vybrané firmy.
-- Kam jdou data. Vaše data ukládáme na serverech v EU. Konverzace probíhá u poskytovatele aplikace, kterou připojíte, tedy u Anthropic (Claude) nebo OpenAI (ChatGPT), a předává se mu jen to, co si AI v rozhovoru vyžádá. Více v zásadách ochrany soukromí.
+- Důležité kroky potvrzujete vy. Úhradu AI zapíše až po vašem potvrzení. Pokud chcete schvalovat každý zápis, nastavte v konektoru Vyžaduje schválení. Zamčené doklady AI nezmění ani neodemkne a zrušení úhrady nechává na vás.
+- O každém připojení víte. Po novém připojení AI vám přijde e-mail. Přístup zrušíte v aplikaci v Nastavení → Klíče pro AI, nebo odebráním konektoru ve své AI.
+- Kam jdou data. Vaše data ukládáme na serverech v EU. Rozhovor probíhá u poskytovatele AI, kterou připojíte, a předává se mu jen to, co si AI v rozhovoru vyžádá. Více v zásadách ochrany soukromí.
 - Nejde o daňové poradenství. Přehledy jsou podklad. Za správnost přiznání odpovídáte vy nebo vaše účetní.
 
 ## Kdy se hodí aplikace
 
-Aplikaci potřebujete jednou na založení účtu a firmy. Pak se hodí, když chcete upravit vzhled faktury a číselné řady, rychle fotit účtenky, tisknout nebo exportovat data pro účetní program (POHODA, Money, ABRA). Aplikace i AI pracují se stejnými daty, takže co AI připraví v rozhovoru, hned vidíte i v aplikaci.
+Aplikaci potřebujete jednou na založení účtu a firmy. Pak se hodí, když chcete upravit vzhled faktury a číselné řady, rychle fotit účtenky, tisknout nebo exportovat data pro účetní program (POHODA, Money, ABRA). Je pro iPhone, iPad, Mac, Android, Windows i Linux a pracuje se stejnými daty jako AI.
 
 S připojením vám rádi pomůžeme na support@iucetni.com.
 

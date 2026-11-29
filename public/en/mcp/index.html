@@ -81,9 +81,11 @@
 </div>
 
 <h2 id="agents">Other clients and AI agents</h2>
-<p>You can connect iÚčetní to any AI app or model that supports MCP, such as Google Gemini, Grok, Meta Muse or Mistral. The steps are the same: add a custom connector with the server URL and sign in.</p>
+<p>You can connect iÚčetní to any AI app or model that supports MCP, such as OpenAI Codex, Google Gemini, Grok, Meta Muse or Mistral. The steps are the same: add a custom connector with the server URL and sign in.</p>
 <p>The server supports the Streamable HTTP transport. OAuth-capable clients (Claude Code, Cursor and others) sign in on their own:</p>
 <div class="code"><code>claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/</code><button class="copy-btn" type="button" data-copy="claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/" data-done="Copied">Copy</button></div>
+<p>In OpenAI Codex, add the server and sign in like this:</p>
+<div class="code"><code>codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ &amp;&amp; codex mcp login iucetni</code><button class="copy-btn" type="button" data-copy="codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ &amp;&amp; codex mcp login iucetni" data-done="Copied">Copy</button></div>
 <p>For your own agents and automations without a sign-in window, issue an <strong>AI key</strong> in the app (Settings → AI keys → Issue key). You can limit it to selected companies and set an expiry. The key is shown only once and is sent as a header:</p>
 <div class="code"><code>Authorization: Bearer uct_…</code></div>
 <p>An agent can, for example, read orders in its own mailbox on <a href="https://namailu.cz" rel="noopener">namailu.cz</a>, prepare a matching invoice in iÚčetní and send it to the customer.</p>
