@@ -23,7 +23,11 @@ ROUTES = {  # klíč: (cesta cs, cesta en)
     "testovaci-pristup": ("/testovaci-pristup/", "/en/test-access/"),
     "zdarma-s-ai": ("/zdarma-s-ai/", "/en/free-with-ai/"),
     "novinky": ("/novinky/", "/en/whats-new/"),
+    "platba": ("/platba/", "/en/payment/"),
+    "platba-hotovo": ("/platba/hotovo/", "/en/payment/done/"),
+    "platba-zruseno": ("/platba/zruseno/", "/en/payment/cancelled/"),
 }
+NOINDEX = {"platba", "platba-hotovo", "platba-zruseno"}
 
 L = {
     "cs": {
@@ -172,12 +176,14 @@ def main():
                 + "\n" + body + "\n\n" + conf["footer"].replace("{other}", other)
                 + '\n<script src="/assets/site.js?v=' + ver + '" defer></script>\n</body>\n</html>\n'
             )
+            if key in NOINDEX:
+                page = page.replace("</head>", '<meta name="robots" content="noindex">\n</head>', 1)
             page = localize(page, lang)
             out = PUB / path.lstrip("/") / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(page)
             print("ok", out.relative_to(ROOT))
-    urls = "\n".join(f"  <url><loc>{SITE}{p}</loc></url>" for pair in ROUTES.values() for p in pair)
+    urls = "\n".join(f"  <url><loc>{SITE}{p}</loc></url>" for k, pair in ROUTES.items() if k not in NOINDEX for p in pair)
     (PUB / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n')
 
 

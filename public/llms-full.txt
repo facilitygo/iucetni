@@ -1124,6 +1124,45 @@ Got an idea or feedback? Write to support@iucetni.com.
 
 ---
 
+URL: https://iucetni.com/en/payment/
+
+Subscription
+
+# All set, you can go back to the app
+
+Changes made in subscription management (payment card, cancelling or renewing your subscription) show up in the app within a few seconds.
+
+- Tax invoices for all payments are in subscription management.
+
+We're happy to help with your subscription at support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/en/payment/done/
+
+Payment
+
+# Thank you, your payment went through
+
+Pro or AI credit will be active on your account within a few seconds. Just go back to the app; the change shows up on all your devices by itself.
+
+- Your tax invoice is sent to you by email. You can also find it in subscription management.
+- Plan not updated? Wait a moment and refresh the data in the app. If nothing changes after a few minutes, email us at support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/en/payment/cancelled/
+
+Payment
+
+# Payment cancelled
+
+Nothing was charged and your plan stays the same. If you stopped the payment by mistake, start it again in the app.
+
+Having trouble paying? Email us at support@iucetni.com and we'll help.
+
+---
+
 URL: https://iucetni.com/
 
 Fakturace v rozhovoru s AI
@@ -2260,3 +2299,42 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 - Připojení přes MCP je zdarma ve všech verzích a nepočítá se jako zařízení. Více na stránkách Fakturace s AI a Aplikace zdarma a k ní AI.
 
 Máte nápad nebo připomínku? Napište na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/platba/
+
+Předplatné
+
+# Hotovo, můžete se vrátit do aplikace
+
+Změny ve správě předplatného (platební karta, zrušení nebo obnovení předplatného) se v aplikaci projeví během několika sekund.
+
+- Daňové doklady ke všem platbám najdete ve správě předplatného.
+
+S předplatným vám pomůžeme na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/platba/hotovo/
+
+Platba
+
+# Děkujeme, platba proběhla
+
+Pro nebo AI kredit se na vašem účtu nastaví během několika sekund. Stačí se vrátit do aplikace, změna se projeví sama na všech vašich zařízeních.
+
+- Daňový doklad vám přijde e-mailem. Najdete ho i ve správě předplatného.
+- Tarif se neprojevil? Počkejte chvíli a v aplikaci obnovte data. Pokud se nic nezmění ani po několika minutách, napište nám na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/platba/zruseno/
+
+Platba
+
+# Platba byla zrušena
+
+Nic jsme nestrhli a tarif zůstává beze změny. Pokud jste platbu přerušili omylem, zahajte ji znovu v aplikaci.
+
+Nedaří se zaplatit? Napište nám na support@iucetni.com a pomůžeme.
