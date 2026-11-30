@@ -1132,6 +1132,8 @@ Subscription
 
 Changes made in subscription management (payment card, cancelling or renewing your subscription) show up in the app within a few seconds.
 
+- A cancelled subscription stays active until the end of the paid period. Then your account moves to the Free plan.
+- Payment failed? Stripe retries it several times and Pro keeps running until the end of the paid period. Just check your card in subscription management.
 - Tax invoices for all payments are in subscription management.
 
 We're happy to help with your subscription at support@iucetni.com.
@@ -1147,6 +1149,7 @@ Payment
 Pro or AI credit will be active on your account within a few seconds. Just go back to the app; the change shows up on all your devices by itself.
 
 - Your tax invoice is sent to you by email. You can also find it in subscription management.
+- AI credit bought by card never expires and adds up with credit from the App Store.
 - Plan not updated? Wait a moment and refresh the data in the app. If nothing changes after a few minutes, email us at support@iucetni.com.
 
 ---
@@ -2310,6 +2313,8 @@ Předplatné
 
 Změny ve správě předplatného (platební karta, zrušení nebo obnovení předplatného) se v aplikaci projeví během několika sekund.
 
+- Zrušené předplatné platí do konce zaplaceného období. Pak účet přejde na verzi Zdarma.
+- Nepodařila se platba? Stripe ji několikrát zopakuje a Pro mezitím běží do konce zaplaceného období. Stačí ve správě předplatného zkontrolovat kartu.
 - Daňové doklady ke všem platbám najdete ve správě předplatného.
 
 S předplatným vám pomůžeme na support@iucetni.com.
@@ -2325,6 +2330,7 @@ Platba
 Pro nebo AI kredit se na vašem účtu nastaví během několika sekund. Stačí se vrátit do aplikace, změna se projeví sama na všech vašich zařízeních.
 
 - Daňový doklad vám přijde e-mailem. Najdete ho i ve správě předplatného.
+- AI kredit koupený kartou nevyprší a sčítá se s kreditem z App Store.
 - Tarif se neprojevil? Počkejte chvíli a v aplikaci obnovte data. Pokud se nic nezmění ani po několika minutách, napište nám na support@iucetni.com.
 
 ---
