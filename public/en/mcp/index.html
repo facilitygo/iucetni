@@ -86,7 +86,7 @@
 <div class="code"><code>claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/</code><button class="copy-btn" type="button" data-copy="claude mcp add --transport http iucetni https://mcp.iucetni.com/mcp/" data-done="Copied">Copy</button></div>
 <p>In OpenAI Codex, add the server and sign in like this:</p>
 <div class="code"><code>codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ &amp;&amp; codex mcp login iucetni</code><button class="copy-btn" type="button" data-copy="codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ &amp;&amp; codex mcp login iucetni" data-done="Copied">Copy</button></div>
-<p>For your own agents and automations without a sign-in window, issue an <strong>AI key</strong> in the app (Settings → AI keys → Issue key). You can limit it to selected companies and set an expiry. The key is shown only once and is sent as a header:</p>
+<p>For your own agents and automations without a sign-in window, issue an <strong>AI key</strong> in the app (Settings → AI keys → Issue key). You can limit it to selected companies and set an expiry. The key is tied to the sign-in of the device you issued it from: it stops working when you sign out on that device, when its sign-in expires, or when you don't use the device for 90 days. The key is shown only once and is sent as a header:</p>
 <div class="code"><code>Authorization: Bearer uct_…</code></div>
 <p>An agent can, for example, read orders in its own mailbox on <a href="https://namailu.cz" rel="noopener">namailu.cz</a>, prepare a matching invoice in iÚčetní and send it to the customer.</p>
 

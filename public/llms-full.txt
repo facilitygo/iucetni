@@ -736,7 +736,7 @@ In OpenAI Codex, add the server and sign in like this:
 
 codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ && codex mcp login iucetni
 
-For your own agents and automations without a sign-in window, issue an AI key in the app (Settings → AI keys → Issue key). You can limit it to selected companies and set an expiry. The key is shown only once and is sent as a header:
+For your own agents and automations without a sign-in window, issue an AI key in the app (Settings → AI keys → Issue key). You can limit it to selected companies and set an expiry. The key is tied to the sign-in of the device you issued it from: it stops working when you sign out on that device, when its sign-in expires, or when you don't use the device for 90 days. The key is shown only once and is sent as a header:
 
 Authorization: Bearer uct_…
 
@@ -1921,7 +1921,7 @@ V OpenAI Codex server přidáte a přihlásíte se takto:
 
 codex mcp add iucetni --url https://mcp.iucetni.com/mcp/ && codex mcp login iucetni
 
-Pro vlastní agenty a automatizace bez přihlašovacího okna vydejte v aplikaci klíč pro AI (Nastavení → Klíče pro AI → Vydat klíč). Můžete ho omezit na vybrané firmy a nastavit mu platnost. Klíč se zobrazí jen jednou a posílá se v hlavičce:
+Pro vlastní agenty a automatizace bez přihlašovacího okna vydejte v aplikaci klíč pro AI (Nastavení → Klíče pro AI → Vydat klíč). Můžete ho omezit na vybrané firmy a nastavit mu platnost. Klíč je vázaný na přihlášení zařízení, ze kterého jste ho vydali: přestane platit, když se na zařízení odhlásíte, přihlášení vyprší, nebo zařízení 90 dní nepoužijete. Klíč se zobrazí jen jednou a posílá se v hlavičce:
 
 Authorization: Bearer uct_…
 
