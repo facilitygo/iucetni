@@ -34,8 +34,8 @@ key: mcp
 <div class="box" id="opravneni">
 <p><strong>Povolte čtení i zápis.</strong> Aby AI mohla faktury nejen vyhledat, ale i vystavit, musí mít v aplikaci Claude, ChatGPT nebo jiné AI povolené oba druhy nástrojů iÚčetní:</p>
 <ul>
-<li><strong>Čtení</strong>: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu.</li>
-<li><strong>Zápis</strong>: koncept a vystavení faktury, úprava, zapsání úhrady, nový odběratel, výdaj, paragon.</li>
+<li><strong>Čtení</strong>: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu, export dokladů pro účetní program.</li>
+<li><strong>Zápis</strong>: koncept a vystavení faktury, úprava, zapsání úhrady, nový odběratel, výdaj, paragon, import dokladů z jiného programu.</li>
 </ul>
 <p>Když jsou nástroje pro zápis zablokované nebo vypnuté, AI fakturu jen popíše, ale nevytvoří. V Claude to nastavíte v <strong>Nastavení → Konektory → iÚčetní</strong> u oprávnění nástrojů, v ChatGPT v nastavení připojené aplikace a potvrzením akce, když se ChatGPT zeptá. Pokud chcete mít nad zápisem kontrolu, zvolte <em>Vyžaduje schválení</em>: AI se před každým zápisem zeptá.</p>
 </div>
@@ -75,6 +75,8 @@ key: mcp
 <li><code>list_catalog</code>, <code>create_catalog_item</code> – ceník</li>
 <li><code>list_expenses</code>, <code>create_expense</code>, <code>update_expense</code> – výdaje</li>
 <li><code>read_receipt</code> – přečtení účtenky nebo faktury</li>
+<li><code>export_documents</code> – export dokladů za období pro POHODU, Money S3 a ABRA Flexi (XML) nebo jako ISDOC (ZIP)</li>
+<li><code>import_preview</code>, <code>import_documents</code> – import dokladů z jiného programu, vždy nejdřív náhled a zápis až po vašem potvrzení</li>
 <li><code>list_companies</code>, <code>list_bank_accounts</code> – firmy a účty</li>
 </ul>
 

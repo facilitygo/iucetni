@@ -741,8 +741,8 @@ In ChatGPT settings, add a custom MCP connector (app) with the URL https://mcp.i
 
 Allow both read and write. For the AI to not just look up invoices but also issue them, both kinds of iÚčetní tools must be allowed in Claude, ChatGPT or your other AI app:
 
-- Read: invoice list, unpaid invoices, customers, expenses, tax overviews, document PDF.
-- Write: invoice draft and issuing, edits, recording a payment, new customer, expense, cash receipt.
+- Read: invoice list, unpaid invoices, customers, expenses, tax overviews, document PDF, export for accounting software.
+- Write: invoice draft and issuing, edits, recording a payment, new customer, expense, cash receipt, importing documents from another program.
 
 If the write tools are blocked or turned off, the AI will only describe the invoice, not create it. In Claude, set this under Settings → Connectors → iÚčetní in the tool permissions; in ChatGPT, in the connected app's settings and by confirming the action when ChatGPT asks. To stay in control of writes, choose Needs approval: the AI will ask before every write.
 
@@ -793,6 +793,8 @@ Main tools exposed by the server:
 - list_catalog, create_catalog_item – price list
 - list_expenses, create_expense, update_expense – expenses
 - read_receipt – read a receipt or invoice
+- export_documents – export documents for a period for POHODA, Money S3 and ABRA Flexi (XML) or as ISDOC (ZIP)
+- import_preview, import_documents – import documents from another program, always with a preview first and saving only after you confirm
 - list_companies, list_bank_accounts – companies and accounts
 
 ## Security and control
@@ -856,7 +858,8 @@ It's the same data everywhere. Whatever the AI creates or corrects in a conversa
 - Payments. Tells you who has paid, who hasn't and who is overdue. When you tell it a payment came in, it records it.
 - Email. Sends the invoice with its PDF to your client from your namailu.cz mailbox. It can also read an order that arrives there and invoice it.
 - Expenses and cash receipts. Records an expense from a photo of a receipt, and issues a receipt for a cash or card sale.
-- Records for your accountant and taxes. Sends your accountant invoices and an overview for the month, quarter or year. At year end it prepares your book of income and expenses and compares actual expenses with the flat rate.
+- Switching from another program. Imports your existing invoices from a Pohoda, Money S3, ABRA Flexi or ISDOC export. It shows a preview first and saves only after you confirm. See Switching from another program.
+- Records for your accountant and taxes. Sends your accountant invoices and an overview for the month, quarter or year, or prepares an export for POHODA, Money S3, ABRA Flexi or ISDOC. At year end it prepares your book of income and expenses and compares actual expenses with the flat rate.
 
 ## Getting started
 
@@ -914,7 +917,7 @@ Connecting iÚčetní over MCP is free in every plan, including Free. You pay fo
 
 ## When the app helps
 
-You need the app once to create your account and company. After that it helps when you want to adjust invoice design and numbering, quickly photograph receipts, print, or export data for accounting software (POHODA, Money, ABRA). It's available for iPhone, iPad, Mac, Android, Windows and Linux and works with the same data as the AI.
+You need the app once to create your account and company. After that it helps when you want to adjust invoice design and numbering, quickly photograph receipts, or print. It's available for iPhone, iPad, Mac, Android, Windows and Linux and works with the same data as the AI.
 
 We're happy to help you connect at support@iucetni.com.
 
@@ -1055,6 +1058,7 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 - Issued invoices keep their original numbers; received invoices become expenses, including the payment date.
 - ISDOC now also imports your own issued invoices, not just those received from suppliers.
 - You always see a preview before saving, and customers not yet in your address book are added with one tick.
+- AI connected over MCP can now import and export POHODA, Money S3, ABRA Flexi and ISDOC too. Before importing it shows a preview and saves only after you confirm.
 
 ### New look
 
@@ -1212,6 +1216,8 @@ Current programFile to import
 - Check the preview. You see every document, customers not yet in your address book, and any warnings. Tick the customers you want in your address book. You can add a payment date to paid invoices in bulk.
 - Save. The documents are in the cloud right away, so you see them on your iPhone, in an AI connected over MCP and at an accountant you invite to your company.
 
+No Mac? Your AI can do it. If iÚčetní is connected over MCP in Claude, ChatGPT or another AI, give it the exported file and type something like “Import my invoices from Pohoda”. The AI shows you a preview first and saves the documents only after you explicitly confirm. Received invoices get the payment date you tell it. See Invoicing with AI only.
+
 ## What transfers
 
 - Issued invoices are imported as issued, with their original number, customer, items, VAT rates and currency.
@@ -1230,7 +1236,7 @@ Current programFile to import
 ## Afterwards
 
 - Keep invoicing in the app for iPhone, iPad, Mac, Android, Windows or Linux, or only through AI. See Invoicing with AI only.
-- Your accountant can keep working in their program. Export issued invoices and expenses for POHODA, Money S3 or ABRA Flexi; the app tracks what has already been exported.
+- Your accountant can keep working in their program. Export issued invoices and expenses for POHODA, Money S3 or ABRA Flexi; the app tracks what has already been exported. AI connected over MCP can also prepare an export for a period.
 - The Free plan is enough to switch. It has no limit on the number of invoices.
 
 We're happy to help you switch at support@iucetni.com.
@@ -2035,8 +2041,8 @@ V nastavení ChatGPT přidejte vlastní konektor (aplikaci) typu MCP s adresou h
 
 Povolte čtení i zápis. Aby AI mohla faktury nejen vyhledat, ale i vystavit, musí mít v aplikaci Claude, ChatGPT nebo jiné AI povolené oba druhy nástrojů iÚčetní:
 
-- Čtení: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu.
-- Zápis: koncept a vystavení faktury, úprava, zapsání úhrady, nový odběratel, výdaj, paragon.
+- Čtení: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu, export dokladů pro účetní program.
+- Zápis: koncept a vystavení faktury, úprava, zapsání úhrady, nový odběratel, výdaj, paragon, import dokladů z jiného programu.
 
 Když jsou nástroje pro zápis zablokované nebo vypnuté, AI fakturu jen popíše, ale nevytvoří. V Claude to nastavíte v Nastavení → Konektory → iÚčetní u oprávnění nástrojů, v ChatGPT v nastavení připojené aplikace a potvrzením akce, když se ChatGPT zeptá. Pokud chcete mít nad zápisem kontrolu, zvolte Vyžaduje schválení: AI se před každým zápisem zeptá.
 
@@ -2085,6 +2091,8 @@ Hlavní nástroje serveru:
 - list_catalog, create_catalog_item – ceník
 - list_expenses, create_expense, update_expense – výdaje
 - read_receipt – přečtení účtenky nebo faktury
+- export_documents – export dokladů za období pro POHODU, Money S3 a ABRA Flexi (XML) nebo jako ISDOC (ZIP)
+- import_preview, import_documents – import dokladů z jiného programu, vždy nejdřív náhled a zápis až po vašem potvrzení
 - list_companies, list_bank_accounts – firmy a účty
 
 ## Bezpečnost a kontrola
@@ -2146,7 +2154,8 @@ Všude jsou stejná data. Co AI v rozhovoru vytvoří nebo opraví, uvidí v apl
 - Úhrady. Řekne, kdo zaplatil, kdo ne a kdo je po splatnosti. Když mu napíšete, že platba přišla, zapíše úhradu.
 - Odeslání e-mailem. Přes schránku na namailu.cz pošle fakturu klientovi i s PDF. Umí přečíst objednávku, která do schránky přijde, a připravit podle ní fakturu.
 - Výdaje a paragony. Z fotky účtenky zapíše výdaj, při prodeji za hotovost nebo kartou vystaví paragon.
-- Podklady pro účetní a daně. Pošle účetní faktury a přehled za měsíc, čtvrtletí nebo rok. Na konci roku připraví knihu příjmů a výdajů a porovná skutečné výdaje s paušálem.
+- Přechod z jiného programu. Načte vaše dosavadní faktury z exportu Pohody, Money S3, ABRA Flexi nebo ISDOC. Nejdřív ukáže náhled, uloží až po vašem potvrzení. Viz Přechod z jiného programu.
+- Podklady pro účetní a daně. Pošle účetní faktury a přehled za měsíc, čtvrtletí nebo rok, nebo jí připraví export pro POHODU, Money S3, ABRA Flexi či ISDOC. Na konci roku připraví knihu příjmů a výdajů a porovná skutečné výdaje s paušálem.
 
 ## Jak začít
 
@@ -2204,7 +2213,7 @@ Připojení iÚčetní přes MCP je zdarma ve všech verzích, i ve verzi Zdarma
 
 ## Kdy se hodí aplikace
 
-Aplikaci potřebujete jednou na založení účtu a firmy. Pak se hodí, když chcete upravit vzhled faktury a číselné řady, rychle fotit účtenky, tisknout nebo exportovat data pro účetní program (POHODA, Money, ABRA). Je pro iPhone, iPad, Mac, Android, Windows i Linux a pracuje se stejnými daty jako AI.
+Aplikaci potřebujete jednou na založení účtu a firmy. Pak se hodí, když chcete upravit vzhled faktury a číselné řady, rychle fotit účtenky nebo tisknout. Je pro iPhone, iPad, Mac, Android, Windows i Linux a pracuje se stejnými daty jako AI.
 
 S připojením vám rádi pomůžeme na support@iucetni.com.
 
@@ -2345,6 +2354,7 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 - Vydané faktury se načtou s původními čísly, přijaté faktury jako výdaje i s datem úhrady.
 - Z ISDOC se načtou i vaše vlastní vydané faktury, nejen přijaté od dodavatelů.
 - Před uložením vždy uvidíte náhled a odběratele, kteří ještě nejsou v adresáři, založíte jedním zaškrtnutím.
+- Import i export pro POHODU, Money S3, ABRA Flexi a ISDOC zvládne i AI připojená přes MCP. Před importem ukáže náhled a uloží až po vašem potvrzení.
 
 ### Nový vzhled
 
@@ -2502,6 +2512,8 @@ Dosavadní programSoubor, který načtete
 - Zkontrolujte náhled. Uvidíte všechny doklady, odběratele, kteří ještě nejsou v adresáři, a případná upozornění. Odběratele, které chcete mít v adresáři, zaškrtněte. Uhrazeným fakturám můžete hromadně doplnit datum úhrady.
 - Uložte. Doklady jsou hned v cloudu, takže je uvidíte i na iPhonu, v AI připojené přes MCP a u účetní, kterou do firmy přizvete.
 
+Bez Macu to zvládne AI. Máte-li iÚčetní připojené přes MCP v Claude, ChatGPT nebo jiné AI, dejte jí exportovaný soubor a napište třeba „Načti mi faktury z Pohody“. AI vám nejdřív ukáže náhled a doklady uloží až po vašem výslovném potvrzení. Přijatým fakturám zapíše datum úhrady, které jí řeknete. Viz Fakturace jen přes AI.
+
 ## Co se přenese
 
 - Vydané faktury se načtou jako vystavené, s původním číslem, odběratelem, položkami, sazbami DPH a měnou.
@@ -2520,7 +2532,7 @@ Dosavadní programSoubor, který načtete
 ## Co potom
 
 - Fakturujete dál v aplikaci pro iPhone, iPad, Mac, Android, Windows nebo Linux, případně jen přes AI. Viz Fakturace jen přes AI.
-- Vaše účetní může dál pracovat ve svém programu. Vydané faktury i výdaje jí vyexportujete pro POHODU, Money S3 nebo ABRA Flexi a aplikace hlídá, co už bylo exportované.
+- Vaše účetní může dál pracovat ve svém programu. Vydané faktury i výdaje jí vyexportujete pro POHODU, Money S3 nebo ABRA Flexi a aplikace hlídá, co už bylo exportované. Export za období vám připraví i AI připojená přes MCP.
 - Na přechod stačí verze Zdarma. Nemá limit počtu faktur.
 
 S přechodem vám rádi pomůžeme na support@iucetni.com.
