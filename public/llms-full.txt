@@ -169,7 +169,7 @@ Working with your accountant
 Export issued invoices for Czech accounting software, and move over from other invoicing tools by import.
 
 - Export issued invoices for POHODA, Money S3 and ABRA Flexi. Files validate against the vendors' official XSD schemas.
-- Import from POHODA XML. Bring over documents from Pohoda, Fakturoid or iDoklad, which all export this format.
+- Import from POHODA XML, Money S3 and ABRA Flexi. Bring over issued and received invoices from Pohoda, Money, ABRA Flexi, Fakturoid or iDoklad. How to switch
 - Export expenses to accounting software. Each document shows whether it has already been exported, so nothing is sent twice.
 - ISDOC for customers and for importing received invoices into expenses.
 - Income and expense ledger and reports in PDF and CSV.
@@ -377,9 +377,9 @@ Which devices are supported?
 
 iPhone and iPad (iOS / iPadOS 26), Mac (macOS 26 or later), Android, Windows and Linux. The app is available in Czech and English. You can request test access here. You can also invoice purely in a conversation with AI over MCP.
 
-Can I move over from Pohoda, Fakturoid or iDoklad?
+Can I move over from Pohoda, Money, ABRA, Fakturoid or iDoklad?
 
-Yes. The Mac app imports documents from POHODA XML, which Pohoda, Fakturoid and iDoklad all export. Issued invoices can be exported for POHODA, Money S3 or ABRA Flexi.
+Yes. The Mac app imports documents from POHODA XML (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML and ISDOC. Issued invoices keep their numbers and received invoices are saved as expenses. See Switching from another program.
 
 How do I delete my account?
 
@@ -455,7 +455,7 @@ AI features are optional. If you don't use them, no data is sent to AI providers
 - AI assistant in Pro (Claude Haiku included) and AI credit: the conversation and the data the assistant works with are sent via our server to Anthropic. We record usage for limits but do not store conversation content.
 - AI assistant with your own key: the conversation and the data the assistant works with are sent to the AI provider you choose: Anthropic (Claude), OpenAI, or a provider whose key you enter. With your own key, data goes directly from your device and is subject to that provider's terms. The key is stored only in the device Keychain and our server never sees it.
 - AI receipt reading: the image or PDF of a document is sent via our server to Anthropic, which extracts its details. The result is used only to fill in the expense. If Anthropic's service is unavailable, the document may be read by OpenAI or by iÚčetní's own model on our servers.
-- Dictating to the assistant: speech is first transcribed by Apple speech recognition. For a more accurate transcript, the app then sends the dictation recording to our server, where it is transcribed by a model we run ourselves, not by a third party. Along with the recording we send a short word hint (up to 500 characters), such as your company name and the names of customers and suppliers, so they are spelled correctly. We do not store the recording or the transcript; we keep only technical data (recording size, processing time, any error). If you do not dictate, nothing is sent.
+- Dictating to the assistant: speech is first transcribed by Apple speech recognition. For a more accurate transcript, the app then sends the dictation recording to our server, where it is transcribed by a model we run ourselves, not by a third party. Along with the recording we send a short word hint (up to 500 characters), such as your company name and the names of customers and suppliers, so they are spelled correctly. We do not store the recording or the transcript; we keep only technical data (recording size, processing time, any error). If you do not dictate, nothing is sent. You can turn sending off in Settings with the “Refine dictation on the server” switch; dictation is then transcribed only on your device.
 - Trial AI in the app (also in the Free plan): provided by us. Requests are processed by our server, possibly together with an AI provider we have a contract with. We keep request counts for usage limits, but we do not store conversation content.
 - MCP connections: when you connect iÚčetní to Claude, ChatGPT or another client and authorize it (OAuth) or give it an AI key, that client receives only the data its AI requests while you use it. You can revoke access at any time in Settings → AI keys.
 
@@ -656,6 +656,18 @@ In the app open Settings → AI keys. Claude and ChatGPT connections are labelle
 I got an email saying an AI client was connected to my account
 
 We send it after every new AI connection made by signing in (OAuth), for example from Claude or ChatGPT. It shows the client address and the companies it can access. If you made the connection, there is nothing else to do. If not, revoke it in Settings → AI keys and change your password.
+
+The app says “New AI connection”
+
+An AI has just been connected to your account by signing in (OAuth), for example Claude or ChatGPT. If it was you, dismiss the alert. If not, revoke the access in Settings → AI keys and change your password.
+
+Where is the help in the app?
+
+On iPhone and iPad in Settings → Help and support; on the Mac in the Help menu → iÚčetní Help (⌘?), currently in Czech. You'll find ten topics with search and a link for sending feedback.
+
+How do I move my data from another program?
+
+In the Mac app choose Issued documents → Import and pick a POHODA XML file (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML or ISDOC. You see a preview before saving. Details on Switching from another program.
 
 The OAuth sign-in in Claude or ChatGPT fails
 
@@ -1025,6 +1037,40 @@ What's new
 
 An overview of what's new in the app and in connecting to AI. You can try the app through test access.
 
+## December 2026
+
+### Switching from Money and ABRA Flexi
+
+- On the Mac you can import documents from Money S3 XML and ABRA Flexi XML files, alongside POHODA XML and ISDOC. See Switching from another program.
+- Issued invoices keep their original numbers; received invoices become expenses, including the payment date.
+- ISDOC now also imports your own issued invoices, not just those received from suppliers.
+- You always see a preview before saving, and customers not yet in your address book are added with one tick.
+
+### New look
+
+- At the top of Invoices you see how much is due, how much is overdue and how much is paid. Tap an amount to filter the list.
+- Invoice search also finds item text.
+- On iPad, the AI assistant button is on every screen and an issued document opens straight in preview.
+- Remaining AI and buying AI credit are right at the top of Settings, and in the sidebar on the Mac.
+
+### Help in the app
+
+- Ten topics with questions and answers, from getting started to security, with search.
+- Send feedback by email from the app; it fills in the app version and device for you.
+
+### Safer AI
+
+- When a new AI (Claude, ChatGPT and others) is connected to your account, the app alerts you and you get an email.
+- The assistant never writes to a document you have open for editing and never overwrites a change someone else made in the meantime.
+- The assistant's confirmation shows the amount in the invoice currency.
+- The “Refine dictation on the server” switch in Settings stops the dictation recording from being sent to our server. Dictation is then transcribed only on your phone or Mac.
+
+### Small things
+
+- A document's internal note is visible to everyone with access to the document, and the app now says so.
+- An issued document can no longer be saved back as a draft by mistake.
+- If you choose to send email without encryption, the app clearly warns that your password and emails travel over the network in readable form.
+
 ## November 2026
 
 ### Working without a connection
@@ -1121,6 +1167,63 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 - Connecting over MCP is free in every plan and doesn't count as a device. See Invoicing with AI and The free app, with AI on top.
 
 Got an idea or feedback? Write to support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/en/switching/
+
+Use case · switching
+
+# From Pohoda, Money or ABRA. Your invoices come with you.
+
+Import issued and received invoices into iÚčetní from a file your current program can export. Issued invoices keep their numbers and received invoices are saved as expenses. You see a preview before anything is saved.
+
+## Where you can switch from
+
+Current programFile to import
+
+| POHODA | POHODA XML
+
+| Fakturoid | POHODA XML (Invoices → Export → Pohoda)
+
+| iDoklad | POHODA XML
+
+| Money S3 | Money S3 XML
+
+| ABRA Flexi | ABRA Flexi XML
+
+| Other invoicing software | ISDOC (.isdoc), exported by most invoicing programs
+
+## Steps
+
+- Set up your company in iÚčetní. In the Mac app enter your company ID; details are filled in from ARES. Add your bank account and invoice numbering.
+- Export your documents from your current program in one of the formats above.
+- Import the file. In the Mac app choose Issued documents → Import and pick the file. You can import several files at once.
+- Check the preview. You see every document, customers not yet in your address book, and any warnings. Tick the customers you want in your address book. You can add a payment date to paid invoices in bulk.
+- Save. The documents are in the cloud right away, so you see them on your iPhone, in an AI connected over MCP and at an accountant you invite to your company.
+
+## What transfers
+
+- Issued invoices are imported as issued, with their original number, customer, items, VAT rates and currency.
+- Credit notes are matched to the original invoice by number.
+- Received invoices are saved as expenses, including the payment date.
+- Your own invoices in ISDOC (where your company is the supplier) are imported as issued; invoices from suppliers become expenses.
+- Customers are matched by company ID. New ones are created only if you tick them in the preview.
+
+## Watch out for
+
+- Payments of issued invoices are not carried over from the old program. Add the payment date in the preview or later.
+- A document whose number you already have in iÚčetní is imported as a draft without a number, so nothing is overwritten or duplicated.
+- Non-domestic VAT regimes (such as reverse charge or EU supplies) are not converted. The document is imported as domestic and the app warns you.
+- Advance deductions from Money S3 and ABRA Flexi are not converted; the app warns you about these too.
+
+## Afterwards
+
+- Keep invoicing in the app for iPhone, iPad, Mac, Android, Windows or Linux, or only through AI. See Invoicing with AI only.
+- Your accountant can keep working in their program. Export issued invoices and expenses for POHODA, Money S3 or ABRA Flexi; the app tracks what has already been exported.
+- The Free plan is enough to switch. It has no limit on the number of invoices.
+
+We're happy to help you switch at support@iucetni.com.
 
 ---
 
@@ -1330,7 +1433,7 @@ Spolupráce s účetní
 Vydané faktury vyexportujete do formátu účetního programu a přechod z jiné fakturace zvládnete importem.
 
 - Export vydaných faktur pro POHODU, Money S3 a ABRA Flexi. Soubory odpovídají oficiálním schématům (XSD) výrobců.
-- Import z POHODA XML. Převezmete doklady z Pohody, Fakturoidu i iDokladu, protože všechny tento formát exportují.
+- Import z POHODA XML, Money S3 a ABRA Flexi. Převezmete vydané i přijaté faktury z Pohody, Money, ABRA Flexi, Fakturoidu i iDokladu. Jak přejít
 - Export výdajů do účetních programů. U každého dokladu vidíte, jestli už byl exportovaný, takže se nic nepošle dvakrát.
 - ISDOC pro odběratele i pro načtení přijatých faktur do výdajů.
 - Kniha příjmů a výdajů a sestavy v PDF a CSV.
@@ -1530,9 +1633,9 @@ Na jakých zařízeních aplikace běží?
 
 Na iPhonu a iPadu (iOS / iPadOS 26), na Macu (macOS 26 nebo novější), na Androidu, Windows a Linuxu. Aplikace je v češtině i angličtině. O testovací přístup si můžete napsat zde. Fakturovat můžete i jen v rozhovoru s AI přes MCP.
 
-Můžu přejít z Pohody, Fakturoidu nebo iDokladu?
+Můžu přejít z Pohody, Money, ABRA, Fakturoidu nebo iDokladu?
 
-Ano. V aplikaci pro Mac načtete doklady ze souboru POHODA XML, který exportují Pohoda, Fakturoid i iDoklad. Vydané faktury naopak vyexportujete pro POHODU, Money S3 nebo ABRA Flexi.
+Ano. V aplikaci pro Mac načtete doklady ze souborů POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML a ISDOC. Vydané faktury si ponechají svá čísla, přijaté se uloží jako výdaje. Postup je na stránce Přechod z jiného programu.
 
 Jak funguje čtení účtenek?
 
@@ -1628,7 +1731,7 @@ AI funkce jsou volitelné. Pokud je nepoužíváte, žádná data k poskytovatel
 - AI asistent v Pro (Claude Haiku v ceně) a AI kredit: rozhovor a údaje, se kterými asistent pracuje, posíláme přes náš server společnosti Anthropic. Kvůli limitům evidujeme spotřebu, obsah rozhovorů neukládáme.
 - AI asistent s vlastním klíčem: rozhovor a údaje, se kterými asistent pracuje, se předávají zvolenému poskytovateli AI: Anthropic (Claude), OpenAI, nebo poskytovateli, ke kterému zadáte vlastní klíč. Při použití vlastního klíče odcházejí údaje přímo z vašeho zařízení a řídí se podmínkami daného poskytovatele. Klíč ukládáme jen do Klíčenky zařízení a náš server ho nevidí.
 - Čtení dokladů pomocí AI: snímek nebo PDF dokladu odešleme přes náš server společnosti Anthropic. Ta z něj přečte údaje a výsledek použijeme jen k vyplnění výdaje. Pokud služba Anthropic není dostupná, může doklad přečíst OpenAI nebo vlastní model iÚčetní na našich serverech.
-- Diktování asistentovi: řeč nejdřív přepíše rozpoznávání řeči od Applu. Pro přesnější přepis pak aplikace pošle nahrávku diktátu na náš server, kde ji přepíše model provozovaný námi, ne třetí stranou. Spolu s nahrávkou posíláme krátkou nápovědu slov (nejvýš 500 znaků), například název vaší firmy a jména odběratelů a dodavatelů, aby se správně zapsala. Nahrávku ani přepis neukládáme; evidujeme jen technické údaje (velikost nahrávky, dobu zpracování, případnou chybu). Pokud nediktujete, nic se neposílá.
+- Diktování asistentovi: řeč nejdřív přepíše rozpoznávání řeči od Applu. Pro přesnější přepis pak aplikace pošle nahrávku diktátu na náš server, kde ji přepíše model provozovaný námi, ne třetí stranou. Spolu s nahrávkou posíláme krátkou nápovědu slov (nejvýš 500 znaků), například název vaší firmy a jména odběratelů a dodavatelů, aby se správně zapsala. Nahrávku ani přepis neukládáme; evidujeme jen technické údaje (velikost nahrávky, dobu zpracování, případnou chybu). Pokud nediktujete, nic se neposílá. Odesílání vypnete v Nastavení přepínačem „Zpřesnit diktát na serveru“; diktát pak přepisuje jen vaše zařízení.
 - Zkušební AI v aplikaci (i ve verzi Zdarma): poskytujeme ji my. Požadavky zpracovává náš server, případně ve spolupráci s poskytovatelem AI, se kterým máme smlouvu. Kvůli limitům evidujeme počet požadavků, obsah rozhovorů ale neukládáme.
 - Připojení přes MCP: když iÚčetní připojíte do své aplikace Claude nebo ChatGPT, předává se zvolenému poskytovateli jen to, co si v ní vyžádáte. Přístup kdykoli zrušíte v Nastavení → Klíče pro AI.
 
@@ -1830,6 +1933,14 @@ Přišel mi e-mail „K účtu iÚčetní byl připojen AI klient“
 
 Posíláme ho po každém novém připojení AI přes přihlášení (OAuth), třeba z Claude nebo ChatGPT. Uvádí adresu aplikace a firmy, ke kterým má přístup. Pokud jste připojení dělali vy, nic dalšího dělat nemusíte. Pokud ne, zrušte ho v Nastavení → Klíče pro AI a změňte heslo.
 
+Aplikace hlásí „Nové připojení AI“
+
+K vašemu účtu se nově připojila AI přes přihlášení (OAuth), třeba Claude nebo ChatGPT. Pokud jste to byli vy, upozornění zavřete. Pokud ne, zrušte přístup v Nastavení → Klíče pro AI a změňte heslo.
+
+Kde najdu nápovědu v aplikaci?
+
+Na iPhonu a iPadu v Nastavení → Nápověda a podpora, na Macu v menu Nápověda → Nápověda iÚčetní (⌘?). Najdete tam deset témat s hledáním a odkaz pro zaslání zpětné vazby.
+
 Přihlášení OAuth v Claude nebo ChatGPT nefunguje
 
 Zkontrolujte, že adresa je přesně https://mcp.iucetni.com/mcp/ a že se přihlašujete e-mailem a heslem účtu iÚčetní. Po pěti neúspěšných pokusech přihlášení na chvíli zablokujeme kvůli ochraně účtu. Stránka ukáže „příliš mnoho pokusů“, chvíli počkejte a zkuste to znovu. Pokud jste během připojování změnili nebo obnovili heslo, rozpracované připojení přestane platit a je potřeba ho začít znovu. Pokud to stále nejde, napište nám čas pokusu a název klienta.
@@ -1852,7 +1963,7 @@ Doklad máte otevřený na jiném zařízení. Zavřete ho tam, nebo chvíli po�
 
 Jak převedu data z jiného programu?
 
-V aplikaci pro Mac zvolte Vydané doklady → Importovat a vyberte soubor POHODA XML. Tento formát exportují Pohoda, Fakturoid i iDoklad.
+V aplikaci pro Mac zvolte Vydané doklady → Importovat a vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce Přechod z jiného programu.
 
 AI asistent a čtení dokladů
 
@@ -2206,6 +2317,40 @@ Novinky
 
 Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkoušet přes testovací přístup.
 
+## Prosinec 2026
+
+### Přechod z Money a ABRA Flexi
+
+- Na Macu načtete doklady ze souborů Money S3 XML a ABRA Flexi XML, vedle POHODA XML a ISDOC. Návod je na stránce Přechod z jiného programu.
+- Vydané faktury se načtou s původními čísly, přijaté faktury jako výdaje i s datem úhrady.
+- Z ISDOC se načtou i vaše vlastní vydané faktury, nejen přijaté od dodavatelů.
+- Před uložením vždy uvidíte náhled a odběratele, kteří ještě nejsou v adresáři, založíte jedním zaškrtnutím.
+
+### Nový vzhled
+
+- Nahoře v seznamu faktur vidíte, kolik máte k úhradě, kolik je po splatnosti a kolik je uhrazeno. Klepnutím na částku zúžíte seznam.
+- Hledání ve fakturách najde i text položek.
+- Na iPadu je tlačítko AI asistenta na každé obrazovce a vystavený doklad se otevře rovnou náhledem.
+- Zbývající AI a nákup AI kreditu najdete hned nahoře v Nastavení, na Macu v postranním panelu.
+
+### Nápověda v aplikaci
+
+- Deset témat s otázkami a odpověďmi, od prvních kroků po zabezpečení, s hledáním.
+- Zpětnou vazbu pošlete z aplikace e-mailem, verzi aplikace a zařízení vyplní sama.
+
+### Bezpečnější AI
+
+- Když se k vašemu účtu připojí nová AI (Claude, ChatGPT a další), aplikace vás upozorní a přijde vám e-mail.
+- Asistent nezapíše nic do dokladu, který máte otevřený k úpravám, a nepřepíše změnu, kterou mezitím udělal někdo jiný.
+- Potvrzení od asistenta ukazuje částku v měně faktury.
+- Přepínačem „Zpřesnit diktát na serveru“ v Nastavení vypnete odesílání nahrávky diktátu na náš server. Diktát pak přepisuje jen telefon nebo Mac.
+
+### Drobnosti
+
+- Interní poznámku dokladu vidí všichni, kdo mají k dokladu přístup. Aplikace to u poznámky uvádí.
+- Vystavený doklad už nejde omylem uložit zpět jako koncept.
+- Když v nastavení e-mailu zvolíte odesílání bez šifrování, aplikace výrazně upozorní, že heslo i e-maily jdou sítí čitelně.
+
 ## Listopad 2026
 
 ### Práce bez připojení
@@ -2302,6 +2447,63 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 - Připojení přes MCP je zdarma ve všech verzích a nepočítá se jako zařízení. Více na stránkách Fakturace s AI a Aplikace zdarma a k ní AI.
 
 Máte nápad nebo připomínku? Napište na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/prechod/
+
+Use case · přechod
+
+# Z Pohody, Money nebo ABRA. Faktury si vezmete s sebou.
+
+Do iÚčetní načtete vydané i přijaté faktury ze souboru, který umí vyexportovat váš dosavadní program. Vydané faktury si ponechají svá čísla, přijaté se uloží jako výdaje. Než se cokoli uloží, uvidíte náhled.
+
+## Odkud můžete přejít
+
+Dosavadní programSoubor, který načtete
+
+| POHODA | POHODA XML
+
+| Fakturoid | POHODA XML (Faktury → Export → Pohoda)
+
+| iDoklad | POHODA XML
+
+| Money S3 | Money S3 XML
+
+| ABRA Flexi | ABRA Flexi XML
+
+| Jiný fakturační program | ISDOC (.isdoc), který exportuje většina fakturačních programů
+
+## Postup
+
+- Založte si firmu v iÚčetní. V aplikaci pro Mac zadejte IČO, údaje se doplní z ARES. Přidejte bankovní účet a číselnou řadu faktur.
+- Vyexportujte doklady z dosavadního programu do jednoho z formátů v tabulce výše.
+- Načtěte soubor. V aplikaci pro Mac zvolte Vydané doklady → Importovat a vyberte soubor. Načíst můžete i více souborů najednou.
+- Zkontrolujte náhled. Uvidíte všechny doklady, odběratele, kteří ještě nejsou v adresáři, a případná upozornění. Odběratele, které chcete mít v adresáři, zaškrtněte. Uhrazeným fakturám můžete hromadně doplnit datum úhrady.
+- Uložte. Doklady jsou hned v cloudu, takže je uvidíte i na iPhonu, v AI připojené přes MCP a u účetní, kterou do firmy přizvete.
+
+## Co se přenese
+
+- Vydané faktury se načtou jako vystavené, s původním číslem, odběratelem, položkami, sazbami DPH a měnou.
+- Dobropisy se spárují s původní fakturou podle čísla.
+- Přijaté faktury se uloží jako výdaje, i s datem úhrady.
+- Vaše vlastní faktury v ISDOC (dodavatelem je vaše firma) se načtou jako vydané, faktury od dodavatelů jako výdaje.
+- Odběratelé se párují podle IČO. Nové založíte jen ty, které v náhledu zaškrtnete.
+
+## Na co si dát pozor
+
+- Úhrady vydaných faktur se z původního programu nepřebírají. Datum úhrady doplníte v náhledu nebo později.
+- Doklad s číslem, které už v iÚčetní máte, se načte jako koncept bez čísla, takže se nic nepřepíše ani nezdvojí.
+- Režimy DPH mimo tuzemsko (třeba přenesená daňová povinnost nebo dodání do EU) se nepřevádějí. Doklad se načte jako tuzemský a aplikace na to upozorní.
+- Odpočty záloh z Money S3 a ABRA Flexi se nepřevádějí, aplikace na to také upozorní.
+
+## Co potom
+
+- Fakturujete dál v aplikaci pro iPhone, iPad, Mac, Android, Windows nebo Linux, případně jen přes AI. Viz Fakturace jen přes AI.
+- Vaše účetní může dál pracovat ve svém programu. Vydané faktury i výdaje jí vyexportujete pro POHODU, Money S3 nebo ABRA Flexi a aplikace hlídá, co už bylo exportované.
+- Na přechod stačí verze Zdarma. Nemá limit počtu faktur.
+
+S přechodem vám rádi pomůžeme na support@iucetni.com.
 
 ---
 

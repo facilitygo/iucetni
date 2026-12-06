@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Novinky – iÚčetní</title>
-<meta name="description" content="Co je nového v iÚčetní: přefakturace výdajů, ověření kódem z aplikace, hledání dokladů podle data a částky, více záloh u vyúčtování, volba jazyka, pokladna a paragony, čtení dokladů s položkami a sazbami DPH, výdaje s daňovou uznatelností, paušální daň, export výdajů, angličtina a připojení dalších AI přes MCP.">
+<meta name="description" content="Co je nového v iÚčetní: import z Money S3 a ABRA Flexi, nový přehled faktur se součty, hledání v položkách, nápověda v aplikaci, upozornění na nové připojení AI, přefakturace výdajů, ověření kódem z aplikace, hledání dokladů podle data a částky, více záloh u vyúčtování, volba jazyka, pokladna a paragony, čtení dokladů s položkami a sazbami DPH, výdaje s daňovou uznatelností, paušální daň, export výdajů, angličtina a připojení dalších AI přes MCP.">
 <meta name="theme-color" content="#6e0a63" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#140d18" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://iucetni.com/novinky/">
@@ -18,7 +18,7 @@
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:site_name" content="iÚčetní">
 <meta property="og:title" content="Novinky – iÚčetní">
-<meta property="og:description" content="Co je nového v iÚčetní: přefakturace výdajů, ověření kódem z aplikace, hledání dokladů podle data a částky, více záloh u vyúčtování, volba jazyka, pokladna a paragony, čtení dokladů s položkami a sazbami DPH, výdaje s daňovou uznatelností, paušální daň, export výdajů, angličtina a připojení dalších AI přes MCP.">
+<meta property="og:description" content="Co je nového v iÚčetní: import z Money S3 a ABRA Flexi, nový přehled faktur se součty, hledání v položkách, nápověda v aplikaci, upozornění na nové připojení AI, přefakturace výdajů, ověření kódem z aplikace, hledání dokladů podle data a částky, více záloh u vyúčtování, volba jazyka, pokladna a paragony, čtení dokladů s položkami a sazbami DPH, výdaje s daňovou uznatelností, paušální daň, export výdajů, angličtina a připojení dalších AI přes MCP.">
 <meta property="og:url" content="https://iucetni.com/novinky/">
 <meta property="og:image" content="https://iucetni.com/img/icon-512.png">
 <script>try{var t=localStorage.getItem('theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
@@ -46,6 +46,45 @@
 <span class="eyebrow">Novinky</span>
 <h1>Co je nového v iÚčetní</h1>
 <p class="meta">Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkoušet přes <a href="/testovaci-pristup/">testovací přístup</a>.</p>
+
+<h2 id="prosinec-2026">Prosinec 2026</h2>
+
+<h3>Přechod z Money a ABRA Flexi</h3>
+<ul>
+<li>Na Macu načtete doklady ze souborů Money S3 XML a ABRA Flexi XML, vedle POHODA XML a ISDOC. Návod je na stránce <a href="/prechod/">Přechod z jiného programu</a>.</li>
+<li>Vydané faktury se načtou s původními čísly, přijaté faktury jako výdaje i s datem úhrady.</li>
+<li>Z ISDOC se načtou i vaše vlastní vydané faktury, nejen přijaté od dodavatelů.</li>
+<li>Před uložením vždy uvidíte náhled a odběratele, kteří ještě nejsou v adresáři, založíte jedním zaškrtnutím.</li>
+</ul>
+
+<h3>Nový vzhled</h3>
+<ul>
+<li>Nahoře v seznamu faktur vidíte, kolik máte k úhradě, kolik je po splatnosti a kolik je uhrazeno. Klepnutím na částku zúžíte seznam.</li>
+<li>Hledání ve fakturách najde i text položek.</li>
+<li>Na iPadu je tlačítko AI asistenta na každé obrazovce a vystavený doklad se otevře rovnou náhledem.</li>
+<li>Zbývající AI a nákup AI kreditu najdete hned nahoře v Nastavení, na Macu v postranním panelu.</li>
+</ul>
+
+<h3>Nápověda v aplikaci</h3>
+<ul>
+<li>Deset témat s otázkami a odpověďmi, od prvních kroků po zabezpečení, s hledáním.</li>
+<li>Zpětnou vazbu pošlete z aplikace e-mailem, verzi aplikace a zařízení vyplní sama.</li>
+</ul>
+
+<h3>Bezpečnější AI</h3>
+<ul>
+<li>Když se k vašemu účtu připojí nová AI (Claude, ChatGPT a další), aplikace vás upozorní a přijde vám e-mail.</li>
+<li>Asistent nezapíše nic do dokladu, který máte otevřený k úpravám, a nepřepíše změnu, kterou mezitím udělal někdo jiný.</li>
+<li>Potvrzení od asistenta ukazuje částku v měně faktury.</li>
+<li>Přepínačem „Zpřesnit diktát na serveru“ v Nastavení vypnete odesílání nahrávky diktátu na náš server. Diktát pak přepisuje jen telefon nebo Mac.</li>
+</ul>
+
+<h3>Drobnosti</h3>
+<ul>
+<li>Interní poznámku dokladu vidí všichni, kdo mají k dokladu přístup. Aplikace to u poznámky uvádí.</li>
+<li>Vystavený doklad už nejde omylem uložit zpět jako koncept.</li>
+<li>Když v nastavení e-mailu zvolíte odesílání bez šifrování, aplikace výrazně upozorní, že heslo i e-maily jdou sítí čitelně.</li>
+</ul>
 
 <h2 id="listopad-2026">Listopad 2026</h2>
 
@@ -170,7 +209,7 @@
       </div>
       <div>
         <h4>Aplikace</h4>
-        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/#pribehy">Příběhy</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/mcp/">MCP server</a></li></ul>
+        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/#pribehy">Příběhy</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/mcp/">MCP server</a></li></ul>
       </div>
       <div>
         <h4>Informace</h4>
