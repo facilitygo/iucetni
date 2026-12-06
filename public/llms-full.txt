@@ -180,9 +180,9 @@ Export and import for accounting software is available in the apps for Mac, iPho
 
 Devices
 
-## One app, three screens
+## One app on all your devices
 
-On every device iÚčetní works the way that device should. With Pro your data syncs across all your devices, so you can start an invoice on your phone and finish it on your Mac.
+On every device iÚčetní works the way that device should. With Pro your data syncs across all your devices, so you can start an invoice on your phone and finish it on your computer.
 
 ### iPhone
 
@@ -192,6 +192,7 @@ Invoice and get paid anywhere
 - Large QR code for payment on the spot
 - Receipts from photos into expenses
 - Cash register with receipts and daily close-out
+- Uses both the closed and unfolded screen of the foldable iPhone Duo
 - Export and import for your accountant
 - Siri, Shortcuts and quick actions
 - Face ID lock
@@ -215,6 +216,15 @@ A complete office
 - Export for POHODA, Money and ABRA Flexi
 - Apple Mail and Thunderbird
 - Custom columns in the document list
+
+### Windows and Android
+
+Invoicing on your PC and Android phone
+
+- Invoices with QR payment and PDF
+- Expenses and tax records
+- The same data as on iPhone, iPad and Mac
+- Czech and English
 
 If you edit the same document on two devices at once, the app merges the changes and nothing gets overwritten.
 
@@ -286,7 +296,7 @@ or CZK 749 a year save 37%
 Everything in Free with no device limit, for your whole team and with the in-app AI assistant.
 
 - Everything in Free
-- Unlimited devices with sync: iPhone, iPad and Mac
+- Unlimited devices with sync: iPhone, iPad, Mac, Windows and Android
 - Up to 5 more people per company, e.g. a colleague or your accountant, with edit or read-only access. The owner's subscription covers them
 - AI assistant included: Claude Haiku for 10 invoices and 20 receipts every 30 days
 - The app shows how many invoices and receipts are left
@@ -359,7 +369,7 @@ On one device, invoicing and tax records with data in the cloud are free, includ
 
 Can I use iÚčetní on several devices or with a colleague?
 
-Yes, with Pro. The Free plan is for one user on one device. To switch to another device, sign out on the original one. Claude or ChatGPT connected over MCP doesn't count towards the limit. With Pro you get iPhone, iPad and Mac with the same data, and you can invite up to 5 more people to your company, such as a colleague or your accountant, with edit or read-only access. The company owner's subscription covers them too, and their AI use is drawn from the owner's allowance.
+Yes, with Pro. The Free plan is for one user on one device. To switch to another device, sign out on the original one. Claude or ChatGPT connected over MCP doesn't count towards the limit. With Pro you get iPhone, iPad, Mac, Windows and Android with the same data, and you can invite up to 5 more people to your company, such as a colleague or your accountant, with edit or read-only access. The company owner's subscription covers them too, and their AI use is drawn from the owner's allowance.
 
 Where is my data stored?
 
@@ -375,7 +385,7 @@ AI is counted per item: each saved invoice uses one invoice and each created or 
 
 Which devices are supported?
 
-iPhone and iPad (iOS / iPadOS 26), Mac (macOS 26 or later), Android, Windows and Linux. The app is available in Czech and English. You can request test access here. You can also invoice purely in a conversation with AI over MCP.
+iPhone, including the foldable iPhone Duo, and iPad (iOS / iPadOS 26), Mac (macOS 26 or later), Android, Windows and Linux. The app is available in Czech and English. You can request test access here. You can also invoice purely in a conversation with AI over MCP.
 
 Can I move over from Pohoda, Money, ABRA, Fakturoid or iDoklad?
 
@@ -1444,9 +1454,9 @@ Export a import pro účetní programy najdete v aplikaci pro Mac, iPhone i iPad
 
 Zařízení
 
-## Jedna aplikace, tři obrazovky
+## Jedna aplikace na všech vašich zařízeních
 
-Na každém zařízení se iÚčetní ovládá tak, jak jste na něm zvyklí. Ve verzi Pro se data synchronizují mezi všemi vašimi zařízeními, takže fakturu začnete v telefonu a dokončíte na Macu.
+Na každém zařízení se iÚčetní ovládá tak, jak jste na něm zvyklí. Ve verzi Pro se data synchronizují mezi všemi vašimi zařízeními, takže fakturu začnete v telefonu a dokončíte na počítači.
 
 ### iPhone
 
@@ -1456,6 +1466,7 @@ Faktura i úhrada odkudkoli
 - Velký QR kód pro platbu na místě
 - Účtenka z fotky do výdajů
 - Pokladna s paragony a uzávěrkou dne
+- Na skládacím iPhonu Duo využije zavřený i rozevřený displej
 - Export a import pro účetní
 - Siri, Zkratky a rychlé akce
 - Zámek Face ID
@@ -1479,6 +1490,15 @@ Plnohodnotná kancelář
 - Export pro POHODU, Money a ABRA Flexi
 - Apple Mail i Thunderbird
 - Vlastní sloupce v seznamu dokladů
+
+### Windows a Android
+
+Fakturace na PC i v telefonu s Androidem
+
+- Faktury s QR Platbou a PDF
+- Výdaje a daňová evidence
+- Stejná data jako na iPhonu, iPadu a Macu
+- Česky i anglicky
 
 Když jeden doklad upravujete na dvou zařízeních zároveň, aplikace změny sloučí a nic se nepřepíše.
 
@@ -1550,7 +1570,7 @@ nebo 749 Kč ročně ušetříte 37 %
 Všechno z verze Zdarma bez omezení zařízení, pro celý tým a s AI asistentem v aplikaci.
 
 - Vše z verze Zdarma
-- Neomezeně zařízení se synchronizací: iPhone, iPad i Mac
+- Neomezeně zařízení se synchronizací: iPhone, iPad, Mac, Windows i Android
 - Až 5 dalších lidí ve firmě, třeba kolega nebo účetní, s rolí úpravy nebo jen čtení. Stačí jedno předplatné vlastníka
 - AI asistent v ceně: Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní
 - Kolik faktur a dokladů zbývá, vidíte v aplikaci
@@ -1623,7 +1643,7 @@ Na jednom zařízení je fakturace a daňová evidence s daty v cloudu zdarma, v
 
 Můžu iÚčetní používat na více zařízeních nebo s kolegou?
 
-Ano, ve verzi Pro. Verze Zdarma je pro jednoho uživatele na jednom zařízení. Pokud chcete přejít na jiné, na původním zařízení se odhlaste. Připojení Claude nebo ChatGPT přes MCP se do limitu nepočítá. S Pro máte iPhone, iPad i Mac se stejnými daty a do firmy můžete přizvat až 5 dalších lidí, třeba kolegu nebo účetní, s rolí úpravy nebo jen čtení. Předplatné vlastníka firmy platí i pro ně a jejich AI se čerpá z objemu vlastníka.
+Ano, ve verzi Pro. Verze Zdarma je pro jednoho uživatele na jednom zařízení. Pokud chcete přejít na jiné, na původním zařízení se odhlaste. Připojení Claude nebo ChatGPT přes MCP se do limitu nepočítá. S Pro máte iPhone, iPad, Mac, Windows i Android se stejnými daty a do firmy můžete přizvat až 5 dalších lidí, třeba kolegu nebo účetní, s rolí úpravy nebo jen čtení. Předplatné vlastníka firmy platí i pro ně a jejich AI se čerpá z objemu vlastníka.
 
 Kde jsou moje data?
 
@@ -1631,7 +1651,7 @@ Na serverech v Evropské unii. Ve verzi Pro můžete data ukládat i přímo ve 
 
 Na jakých zařízeních aplikace běží?
 
-Na iPhonu a iPadu (iOS / iPadOS 26), na Macu (macOS 26 nebo novější), na Androidu, Windows a Linuxu. Aplikace je v češtině i angličtině. O testovací přístup si můžete napsat zde. Fakturovat můžete i jen v rozhovoru s AI přes MCP.
+Na iPhonu včetně skládacího iPhonu Duo a na iPadu (iOS / iPadOS 26), na Macu (macOS 26 nebo novější), na Androidu, Windows a Linuxu. Aplikace je v češtině i angličtině. O testovací přístup si můžete napsat zde. Fakturovat můžete i jen v rozhovoru s AI přes MCP.
 
 Můžu přejít z Pohody, Money, ABRA, Fakturoidu nebo iDokladu?
 

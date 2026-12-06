@@ -115,7 +115,7 @@ header.scrolled{border-bottom-color:var(--line)}
 
 /* devices */
 .devices{background:var(--bg-2)}
-.dev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.dev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .dev{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
 .dev svg.big{width:40px;height:40px;color:var(--plum)}
 .dev h3{font-size:1.3rem;margin:14px 0 6px}
