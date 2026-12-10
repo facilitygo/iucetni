@@ -1059,14 +1059,14 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 
 ### Customer contracts
 
-- On iPhone and iPad you can save a contract with a customer: scan it or pick it from Photos or Files and the AI fills in the form. You can also enter it by hand.
+- You can save a contract with a customer: scan it, photograph it or pick the file and the AI fills in the form. You can also enter it by hand.
 - Uncertain details are marked with an exclamation mark, and the app warns you if the company ID in the contract doesn't match the customer.
 - One tap in the contract detail has the assistant draft an invoice from it: recurring items, due date, currency, period and extra work at the contract rates.
 - AI connected over MCP in Claude or ChatGPT reads contracts too. See Invoicing from a contract.
 
 ### Invoice from a quote, order or note
 
-- You can attach up to 5 files at once to the assistant on iPhone, iPad and Mac: a scan, several photos, PDFs or images from Files. On the Mac just drag them in.
+- You can attach up to 5 files at once to the assistant: a scan, several photos, PDFs or images. On a computer just drag them in.
 - For each attachment you choose whether it's an expense or an invoice basis. From a quote, an order, a timesheet or a handwritten note the assistant then drafts the invoice. See Invoice from a quote, order or note.
 
 ### Export and import in the assistant
@@ -1286,10 +1286,10 @@ The AI took the window cleaning price from the rates for extra work in the contr
 
 ## Steps
 
-- Open the customer. In the iPhone or iPad app go to Customers, pick the customer and add a contract in the Contracts section.
-- Give the app the contract. Scan it, or pick it from Photos or Files (up to 5 files, PDF or images). The AI reads the contract and fills in the form. Anything it isn't sure about gets an exclamation mark, and it warns you if the company ID in the contract doesn't match the customer. You can also fill the contract in by hand without reading.
+- Open the customer. In the app on your phone, tablet or computer go to Customers, pick the customer and add a contract in the Contracts section.
+- Give the app the contract. Scan it, photograph it or pick the files (up to 5, PDF or images). The AI reads the contract and fills in the form. Anything it isn't sure about gets an exclamation mark, and it warns you if the company ID in the contract doesn't match the customer. You can also fill the contract in by hand without reading.
 - Check and save. The original stays saved with the contract, so you can open or share it any time.
-- Invoice. In the contract detail, tap the button to invoice it in the assistant. The assistant opens with the request and period filled in; you just add any extra work. Or simply tell the assistant “Invoice the cleaning for November” and it finds the contract itself.
+- Invoice. In the contract detail, use the button to invoice it in the assistant. The assistant opens with the request and period filled in; you just add any extra work. Or simply tell the assistant “Invoice the cleaning for November” and it finds the contract itself.
 
 ## What the AI takes from the contract
 
@@ -1360,12 +1360,12 @@ Issue
 - A handwritten note, for example from your notepad on the job.
 - A contract for a one-off invoice. If you invoice under it regularly, save it with the customer instead ( invoicing from a contract).
 
-You can attach up to 5 files at once: photos, a scan, or PDFs and images from Files. On the Mac just drag the files into the assistant.
+You can attach up to 5 files at once: photos, a scan, or PDFs and images. On a computer just drag them into the assistant.
 
 ## Steps
 
-- Open the assistant in the app for iPhone, iPad or Mac.
-- Attach the document. Scan it or pick it from Photos or Files. Set the attachment purpose to Invoice basis (not Expense). If you attach several files at once, the app picks invoice basis for you.
+- Open the assistant in the app on your phone, tablet or computer.
+- Attach the document. Scan it, photograph it or pick the file. Set the attachment purpose to Invoice basis (not Expense). If you attach several files at once, the app picks invoice basis for you.
 - Say what you want. For example “Invoice this”, or add what the document doesn't say: “plus 2 hours of travel”.
 - Check the draft and issue it. The AI asks about anything it isn't sure of. You then issue the invoice with one tap.
 
@@ -2508,14 +2508,14 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 
 ### Smlouvy odběratelů
 
-- Na iPhonu a iPadu uložíte k odběrateli smlouvu: naskenujete ji, vyberete z fotek nebo ze Souborů a AI vyplní formulář. Jde to i ručně.
+- K odběrateli uložíte smlouvu: naskenujete ji, vyfotíte nebo vyberete soubor a AI vyplní formulář. Jde to i ručně.
 - Nejisté údaje jsou označené vykřičníkem a aplikace upozorní, když IČO ve smlouvě nesedí s odběratelem.
 - Tlačítkem Vyfakturovat v asistentovi připraví asistent podle smlouvy koncept faktury: pravidelné položky, splatnost, měnu, období i práci navíc podle sazeb.
 - Smlouvy čte i AI připojená přes MCP v Claude nebo ChatGPT. Návod najdete na stránce Fakturace podle smlouvy.
 
 ### Faktura z nabídky, objednávky nebo poznámky
 
-- Asistentovi na iPhonu, iPadu i Macu přiložíte až 5 souborů najednou: sken, víc fotek, PDF nebo obrázky ze Souborů. Na Macu je stačí přetáhnout.
+- Asistentovi přiložíte až 5 souborů najednou: sken, víc fotek, PDF nebo obrázky. Na počítači je stačí přetáhnout.
 - U přílohy zvolíte, jestli jde o výdaj, nebo o podklad k faktuře. Z nabídky, objednávky, výkazu hodin nebo ručně psané poznámky pak asistent připraví koncept faktury. Viz Faktura z nabídky, objednávky nebo poznámky.
 
 ### Export a import v asistentovi
@@ -2735,10 +2735,10 @@ Cenu mytí oken AI vzala ze sazeb za práci navíc, které jsou ve smlouvě. Kdy
 
 ## Postup
 
-- Otevřete odběratele. V aplikaci pro iPhone nebo iPad zvolte Odběratelé, vyberte odběratele a v sekci Smlouvy klepněte na Přidat smlouvu.
-- Dejte aplikaci smlouvu. Naskenujte ji, vyberte z fotek nebo ze Souborů (až 5 souborů, PDF nebo obrázky). AI smlouvu přečte a vyplní formulář. Údaje, kterými si není jistá, označí vykřičníkem, a upozorní vás, když IČO ve smlouvě nesedí s odběratelem. Smlouvu můžete vyplnit i ručně, bez čtení.
+- Otevřete odběratele. V aplikaci na telefonu, tabletu nebo počítači zvolte Odběratelé, vyberte odběratele a v sekci Smlouvy zvolte Přidat smlouvu.
+- Dejte aplikaci smlouvu. Naskenujte ji, vyfoťte, nebo vyberte soubory (až 5, PDF nebo obrázky). AI smlouvu přečte a vyplní formulář. Údaje, kterými si není jistá, označí vykřičníkem, a upozorní vás, když IČO ve smlouvě nesedí s odběratelem. Smlouvu můžete vyplnit i ručně, bez čtení.
 - Zkontrolujte a uložte. Originál smlouvy zůstane uložený u ní, kdykoli si ho otevřete nebo pošlete dál.
-- Fakturujte. V detailu smlouvy klepněte na Vyfakturovat v asistentovi. Asistent se otevře s předvyplněným požadavkem i obdobím a vy jen dopíšete práci navíc. Nebo asistentovi rovnou napište „Vyfakturuj úklid za listopad“, smlouvu si najde sám.
+- Fakturujte. V detailu smlouvy zvolte Vyfakturovat v asistentovi. Asistent se otevře s předvyplněným požadavkem i obdobím a vy jen dopíšete práci navíc. Nebo asistentovi rovnou napište „Vyfakturuj úklid za listopad“, smlouvu si najde sám.
 
 ## Co si AI ze smlouvy vezme
 
@@ -2809,12 +2809,12 @@ Vystavit
 - Ručně psanou poznámku, třeba z bloku na zakázce.
 - Smlouvu pro jednorázovou fakturu. Pokud podle ní fakturujete pravidelně, uložte ji raději k odběrateli ( fakturace podle smlouvy).
 
-Najednou můžete přiložit až 5 souborů: fotky, sken nebo PDF a obrázky ze Souborů. Na Macu soubory stačí přetáhnout do asistenta.
+Najednou můžete přiložit až 5 souborů: fotky, sken nebo PDF a obrázky. Na počítači je stačí přetáhnout do asistenta.
 
 ## Postup
 
-- Otevřete asistenta v aplikaci pro iPhone, iPad nebo Mac.
-- Přiložte podklad. Naskenujte ho, vyberte z fotek nebo ze Souborů. U přílohy zvolte účel Podklad k faktuře (ne Výdaj). Když přiložíte víc souborů najednou, aplikace podklad zvolí sama.
+- Otevřete asistenta v aplikaci na telefonu, tabletu nebo počítači.
+- Přiložte podklad. Naskenujte ho, vyfoťte, nebo vyberte soubor. U přílohy zvolte účel Podklad k faktuře (ne Výdaj). Když přiložíte víc souborů najednou, aplikace podklad zvolí sama.
 - Napište, co chcete. Třeba „Vyfakturuj to“, nebo doplňte, co v podkladu není: „k tomu 2 hodiny dopravy“.
 - Zkontrolujte koncept a vystavte. AI se doptá na údaje, kterými si není jistá. Fakturu pak vystavíte jedním klepnutím.
 
