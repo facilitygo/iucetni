@@ -741,7 +741,7 @@ In ChatGPT settings, add a custom MCP connector (app) with the URL https://mcp.i
 
 Allow both read and write. For the AI to not just look up invoices but also issue them, both kinds of iÚčetní tools must be allowed in Claude, ChatGPT or your other AI app:
 
-- Read: invoice list, unpaid invoices, customers, expenses, tax overviews, document PDF, export for accounting software.
+- Read: invoice list, unpaid invoices, customers, expenses, tax overviews, document PDF, customer contracts, export for accounting software.
 - Write: invoice draft and issuing, edits, recording a payment, new customer, expense, cash receipt, importing documents from another program.
 
 If the write tools are blocked or turned off, the AI will only describe the invoice, not create it. In Claude, set this under Settings → Connectors → iÚčetní in the tool permissions; in ChatGPT, in the connected app's settings and by confirming the action when ChatGPT asks. To stay in control of writes, choose Needs approval: the AI will ask before every write.
@@ -791,6 +791,7 @@ Main tools exposed by the server:
 - list_customers, create_customer – customers
 - lookup_ares – company details from the Czech ARES registry
 - list_catalog, create_catalog_item – price list
+- list_contracts, get_contract – customer contracts; the AI drafts an invoice from a valid contract (read only, you create and change contracts in the app)
 - list_expenses, create_expense, update_expense – expenses
 - read_receipt – read a receipt or invoice
 - export_documents – export documents for a period for POHODA, Money S3 and ABRA Flexi (XML) or as ISDOC (ZIP)
@@ -852,6 +853,7 @@ It's the same data everywhere. Whatever the AI creates or corrects in a conversa
 ## What the AI does
 
 - Invoices. Issues invoices, advance invoices and credit notes, taking items from your price list or a previous invoice.
+- Invoices from a contract. If you have a contract with a customer saved in the app, it drafts the invoice from it: recurring items, due date, currency and period. The AI only reads contracts.
 - Edits. Corrects a draft or an issued invoice as long as it isn't locked: item text, price, due date or customer. It never changes locked documents.
 - Customers. Creates a new customer from a company ID with details from the ARES registry, or from what you tell it.
 - Price list. Adds an item to your price list so you don't have to type it next time, and can tell you what you've charged whom for what.
@@ -2041,7 +2043,7 @@ V nastavení ChatGPT přidejte vlastní konektor (aplikaci) typu MCP s adresou h
 
 Povolte čtení i zápis. Aby AI mohla faktury nejen vyhledat, ale i vystavit, musí mít v aplikaci Claude, ChatGPT nebo jiné AI povolené oba druhy nástrojů iÚčetní:
 
-- Čtení: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu, export dokladů pro účetní program.
+- Čtení: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu, smlouvy s odběrateli, export dokladů pro účetní program.
 - Zápis: koncept a vystavení faktury, úprava, zapsání úhrady, nový odběratel, výdaj, paragon, import dokladů z jiného programu.
 
 Když jsou nástroje pro zápis zablokované nebo vypnuté, AI fakturu jen popíše, ale nevytvoří. V Claude to nastavíte v Nastavení → Konektory → iÚčetní u oprávnění nástrojů, v ChatGPT v nastavení připojené aplikace a potvrzením akce, když se ChatGPT zeptá. Pokud chcete mít nad zápisem kontrolu, zvolte Vyžaduje schválení: AI se před každým zápisem zeptá.
@@ -2089,6 +2091,7 @@ Hlavní nástroje serveru:
 - list_customers, create_customer – odběratelé
 - lookup_ares – údaje firmy z ARES podle IČO
 - list_catalog, create_catalog_item – ceník
+- list_contracts, get_contract – smlouvy s odběrateli, podle platné smlouvy AI připraví koncept faktury (smlouvy jen čte, zakládáte a měníte je v aplikaci)
 - list_expenses, create_expense, update_expense – výdaje
 - read_receipt – přečtení účtenky nebo faktury
 - export_documents – export dokladů za období pro POHODU, Money S3 a ABRA Flexi (XML) nebo jako ISDOC (ZIP)
@@ -2148,6 +2151,7 @@ Všude jsou stejná data. Co AI v rozhovoru vytvoří nebo opraví, uvidí v apl
 ## Co AI zařídí
 
 - Faktury. Vystaví fakturu, zálohovou fakturu nebo dobropis. Položky vezme z ceníku nebo z minulé faktury.
+- Faktury podle smlouvy. Když máte s odběratelem v aplikaci uloženou smlouvu, připraví podle ní koncept faktury: pravidelné položky, splatnost, měnu i období. Smlouvy AI jen čte.
 - Úpravy. Opraví koncept i vystavenou fakturu, dokud není zamčená: text položky, cenu, splatnost nebo odběratele. Zamčené doklady nemění.
 - Odběratelé. Založí nového odběratele podle IČO s údaji z ARES, nebo podle toho, co mu napíšete.
 - Ceník. Přidá položku do ceníku, ať ji příště nemusíte vypisovat. Umí říct, za kolik jste co komu fakturovali.

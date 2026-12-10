@@ -34,7 +34,7 @@ key: mcp
 <div class="box" id="opravneni">
 <p><strong>Povolte čtení i zápis.</strong> Aby AI mohla faktury nejen vyhledat, ale i vystavit, musí mít v aplikaci Claude, ChatGPT nebo jiné AI povolené oba druhy nástrojů iÚčetní:</p>
 <ul>
-<li><strong>Čtení</strong>: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu, export dokladů pro účetní program.</li>
+<li><strong>Čtení</strong>: seznam faktur, neuhrazené faktury, odběratelé, výdaje, přehledy pro daně, PDF dokladu, smlouvy s odběrateli, export dokladů pro účetní program.</li>
 <li><strong>Zápis</strong>: koncept a vystavení faktury, úprava, zapsání úhrady, nový odběratel, výdaj, paragon, import dokladů z jiného programu.</li>
 </ul>
 <p>Když jsou nástroje pro zápis zablokované nebo vypnuté, AI fakturu jen popíše, ale nevytvoří. V Claude to nastavíte v <strong>Nastavení → Konektory → iÚčetní</strong> u oprávnění nástrojů, v ChatGPT v nastavení připojené aplikace a potvrzením akce, když se ChatGPT zeptá. Pokud chcete mít nad zápisem kontrolu, zvolte <em>Vyžaduje schválení</em>: AI se před každým zápisem zeptá.</p>
@@ -73,6 +73,7 @@ key: mcp
 <li><code>list_customers</code>, <code>create_customer</code> – odběratelé</li>
 <li><code>lookup_ares</code> – údaje firmy z ARES podle IČO</li>
 <li><code>list_catalog</code>, <code>create_catalog_item</code> – ceník</li>
+<li><code>list_contracts</code>, <code>get_contract</code> – smlouvy s odběrateli, podle platné smlouvy AI připraví koncept faktury (smlouvy jen čte, zakládáte a měníte je v aplikaci)</li>
 <li><code>list_expenses</code>, <code>create_expense</code>, <code>update_expense</code> – výdaje</li>
 <li><code>read_receipt</code> – přečtení účtenky nebo faktury</li>
 <li><code>export_documents</code> – export dokladů za období pro POHODU, Money S3 a ABRA Flexi (XML) nebo jako ISDOC (ZIP)</li>

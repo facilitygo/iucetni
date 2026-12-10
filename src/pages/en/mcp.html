@@ -34,7 +34,7 @@ key: mcp
 <div class="box" id="permissions">
 <p><strong>Allow both read and write.</strong> For the AI to not just look up invoices but also issue them, both kinds of iÚčetní tools must be allowed in Claude, ChatGPT or your other AI app:</p>
 <ul>
-<li><strong>Read</strong>: invoice list, unpaid invoices, customers, expenses, tax overviews, document PDF, export for accounting software.</li>
+<li><strong>Read</strong>: invoice list, unpaid invoices, customers, expenses, tax overviews, document PDF, customer contracts, export for accounting software.</li>
 <li><strong>Write</strong>: invoice draft and issuing, edits, recording a payment, new customer, expense, cash receipt, importing documents from another program.</li>
 </ul>
 <p>If the write tools are blocked or turned off, the AI will only describe the invoice, not create it. In Claude, set this under <strong>Settings → Connectors → iÚčetní</strong> in the tool permissions; in ChatGPT, in the connected app's settings and by confirming the action when ChatGPT asks. To stay in control of writes, choose <em>Needs approval</em>: the AI will ask before every write.</p>
@@ -74,6 +74,7 @@ key: mcp
 <li><code>list_customers</code>, <code>create_customer</code> – customers</li>
 <li><code>lookup_ares</code> – company details from the Czech ARES registry</li>
 <li><code>list_catalog</code>, <code>create_catalog_item</code> – price list</li>
+<li><code>list_contracts</code>, <code>get_contract</code> – customer contracts; the AI drafts an invoice from a valid contract (read only, you create and change contracts in the app)</li>
 <li><code>list_expenses</code>, <code>create_expense</code>, <code>update_expense</code> – expenses</li>
 <li><code>read_receipt</code> – read a receipt or invoice</li>
 <li><code>export_documents</code> – export documents for a period for POHODA, Money S3 and ABRA Flexi (XML) or as ISDOC (ZIP)</li>
