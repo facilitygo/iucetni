@@ -1,0 +1,69 @@
+title: Invoicing from a contract
+description: Save a customer contract in iÚčetní once. The AI reads it from a PDF or scan and, every time you invoice, takes the recurring items, prices, due date, currency and rates for extra work from it.
+kind: doc
+key: smlouvy
+---
+<span class="eyebrow">Use case · customer contracts</span>
+<h1>Save the contract with the customer once. The AI drafts invoices from it.</h1>
+<p class="meta">Office cleaning, maintenance, rent, website care or a monthly retainer. If you keep invoicing the same customer under a contract, save it with that customer in iÚčetní. The AI reads the contract from a PDF or scan and, every time you invoice, takes the items, prices, due date and currency from it. You just say the period and any extra work.</p>
+
+<nav class="toc" aria-label="Contents">
+<a href="#example">Example</a><a href="#steps">Steps</a><a href="#what-ai-takes">What the AI takes</a><a href="#what-you-record">What you record</a><a href="#mcp">Claude and ChatGPT</a><a href="#cost">Cost</a><a href="#control">Control</a>
+</nav>
+
+<h2 id="example">One sentence instead of retyping the contract</h2>
+<div class="chat" style="margin:0 0 20px" aria-label="Example conversation">
+<div class="msg me">Invoice the cleaning for Kanceláře Vltava for November, plus 3 hours of window cleaning.</div>
+<div class="msg bot">Under contract no. 2026/04 “Office cleaning”: Office cleaning – November 2026, CZK 8,500. Window cleaning 3 h × CZK 350, CZK 1,050. Due in 14 days per the contract. Shall I prepare the draft?</div>
+<div class="draft"><div><small>Draft · AI</small><b>Kanceláře Vltava · CZK 9,550.00 excl. VAT</b></div><span class="btn btn-primary">Yes</span></div>
+</div>
+<p>The AI took the window cleaning price from the rates for extra work in the contract. If the rate weren't there, it would ask you for the price.</p>
+
+<h2 id="steps">Steps</h2>
+<ol class="steps">
+<li><strong>Open the customer.</strong> In the iPhone or iPad app go to Customers, pick the customer and add a contract in the <strong>Contracts</strong> section.</li>
+<li><strong>Give the app the contract.</strong> Scan it, or pick it from Photos or Files (up to 5 files, PDF or images). The AI reads the contract and fills in the form. Anything it isn't sure about gets an exclamation mark, and it warns you if the company ID in the contract doesn't match the customer. You can also fill the contract in by hand without reading.</li>
+<li><strong>Check and save.</strong> The original stays saved with the contract, so you can open or share it any time.</li>
+<li><strong>Invoice.</strong> In the contract detail, tap the button to <strong>invoice it in the assistant</strong>. The assistant opens with the request and period filled in; you just add any extra work. Or simply tell the assistant “Invoice the cleaning for November” and it finds the contract itself.</li>
+</ol>
+
+<h2 id="what-ai-takes">What the AI takes from the contract</h2>
+<ul>
+<li><strong>Recurring items and prices</strong>, whether the contract states them with or without VAT. It adds the period to the item text, such as “Office cleaning – November 2026”.</li>
+<li><strong>Due date and currency</strong> from the contract.</li>
+<li><strong>Period.</strong> If you don't give one, it suggests one based on how the contract is billed: the previous month for monthly billing, the previous quarter for quarterly. You confirm it.</li>
+<li><strong>Extra work</strong> at the rates in the contract, such as hours of window cleaning or square metres. If a rate is missing, it asks for the price.</li>
+<li><strong>A link to the contract.</strong> It notes in the invoice's internal note which contract it came from.</li>
+<li><strong>Several contracts with one customer</strong>, such as cleaning and maintenance separately? The AI asks which one to use.</li>
+</ul>
+
+<h2 id="what-you-record">What you record in a contract</h2>
+<ul>
+<li>Contract title and number, signing date and validity from and to (or open-ended).</li>
+<li>How often it is billed: monthly, quarterly, yearly, once or irregularly.</li>
+<li>Due date, currency and whether prices include VAT.</li>
+<li>Recurring items and rates for extra work.</li>
+<li>Other terms, such as the notice period or indexation, and an internal note.</li>
+<li>Files with the contract and its amendments.</li>
+</ul>
+<p>Valid contracts are listed first in the customer detail, expired ones greyed out below them.</p>
+
+<h2 id="mcp">Invoicing from a contract in Claude and ChatGPT</h2>
+<p>If iÚčetní is connected over <a href="/en/mcp/">MCP</a> in Claude, ChatGPT, Codex or Grok, the AI finds your contracts there too and invoices from them just like the assistant in the app. Over MCP it only reads contracts; you create and change them in the app. See <a href="/en/without-the-app/">Invoicing with AI only</a>.</p>
+
+<h2 id="cost">What it costs</h2>
+<ul>
+<li>Reading a contract from a file counts as one document from your AI allowance. Pro includes 20 documents every 30 days; otherwise it comes out of your AI credit.</li>
+<li>Filling a contract in by hand is free.</li>
+<li>An invoice from a contract in the assistant counts like any other invoice from the assistant. Over MCP in your own Claude or ChatGPT you use none of your iÚčetní AI allowance.</li>
+</ul>
+
+<h2 id="control">You stay in control</h2>
+<ul>
+<li><strong>The AI only reads contracts.</strong> It doesn't create, change or delete them. You do that in the app.</li>
+<li><strong>The invoice starts as a draft.</strong> It gets a number only when you issue it.</li>
+<li><strong>Contract text is not instructions.</strong> The AI treats the contract's content as data. If it contained anything that looks like a command, the AI would not follow it.</li>
+<li><strong>Saving needs a connection.</strong> Offline you can view your contracts, but saving or changing them works only online.</li>
+</ul>
+
+<p>A one-off job based on a quote or an order can be invoiced without saving a contract. See <a href="/en/invoice-from-document/">Invoice from a quote, order or note</a>. Questions: <a href="mailto:support@iucetni.com">support@iucetni.com</a>.</p>

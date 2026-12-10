@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Faktura z nabídky, objednávky nebo poznámky – iÚčetní</title>
+<meta name="description" content="Vyfoťte nebo přiložte nabídku, objednávku, výkaz hodin či ručně psanou poznámku a AI asistent v iÚčetní z nich připraví koncept faktury. Až 5 souborů najednou, na iPhonu, iPadu i Macu.">
+<meta name="theme-color" content="#6e0a63" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#140d18" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://iucetni.com/faktura-z-dokumentu/">
+<link rel="alternate" hreflang="cs" href="https://iucetni.com/faktura-z-dokumentu/">
+<link rel="alternate" hreflang="en" href="https://iucetni.com/en/invoice-from-document/">
+<link rel="alternate" hreflang="x-default" href="https://iucetni.com/faktura-z-dokumentu/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="iÚčetní">
+<meta property="og:title" content="Faktura z nabídky, objednávky nebo poznámky – iÚčetní">
+<meta property="og:description" content="Vyfoťte nebo přiložte nabídku, objednávku, výkaz hodin či ručně psanou poznámku a AI asistent v iÚčetní z nich připraví koncept faktury. Až 5 souborů najednou, na iPhonu, iPadu i Macu.">
+<meta property="og:url" content="https://iucetni.com/faktura-z-dokumentu/">
+<meta property="og:image" content="https://iucetni.com/img/icon-512.png">
+<script>try{var t=localStorage.getItem('theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/site.css?v=3f42d3b9">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="iÚčetní – úvod"><img src="/img/logo.png" alt="" width="32" height="32">iÚčetní</a>
+    <ul id="menu">
+      <li><a href="/#funkce">Funkce</a></li>
+      <li><a href="/#pribehy">Příběhy</a></li>
+      <li><a href="/#cenik">Ceník</a></li>
+      <li><a href="/bez-aplikace/">Fakturace s AI</a></li>
+      <li><a href="/mcp/">MCP server</a></li>
+      <li><a href="/podpora/">Podpora</a></li>
+    </ul>
+    <a class="lang-btn" href="/en/invoice-from-document/" hreflang="en" lang="en" aria-label="English version">EN</a>
+    <a class="btn btn-primary btn-sm" href="/testovaci-pristup/">Testovací přístup</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main class="wrap"><article class="doc">
+<span class="eyebrow">Use case · podklad k faktuře</span>
+<h1>Máte nabídku nebo objednávku? Faktura z ní je hotová za chvíli.</h1>
+<p class="meta">Schválená cenová nabídka, objednávka od zákazníka, výkaz hodin, předávací protokol nebo poznámka psaná rukou na stavbě. Přiložte ji asistentovi v iÚčetní a ten z ní připraví koncept faktury: odběratele, položky, množství i ceny. Nic nepřepisujete.</p>
+
+<nav class="toc" aria-label="Obsah">
+<a href="#ukazka">Ukázka</a><a href="#co-prilozit">Co přiložit</a><a href="#postup">Postup</a><a href="#co-ai-udela">Co AI udělá</a><a href="#smlouva">Opakovaně? Smlouva</a><a href="#mcp">Claude a ChatGPT</a><a href="#cena">Cena</a>
+</nav>
+
+<h2 id="ukazka">Z papíru na fakturu</h2>
+<div class="chat" style="margin:0 0 20px" aria-label="Ukázka konverzace">
+<div class="msg me">📎 nabidka-zahrada-dvorak.pdf · Vyfakturuj tuhle nabídku, zákazník ji schválil a práce je hotová.</div>
+<div class="msg bot">Nabídka č. 2026-112 pro Truhlářství Dvořák (IČO 12345678): Úprava zahrady 1 ks za 24 000 Kč a odvoz odpadu 2 ks po 1 500 Kč. Datum plnění dnes, splatnost 14 dní jako obvykle. U druhé položky si nejsem jistá množstvím, je to 2?</div>
+<div class="msg me">Ano, 2.</div>
+<div class="draft"><div><small>Koncept · AI</small><b>Truhlářství Dvořák · 27 000,00 Kč</b></div><span class="btn btn-primary">Vystavit</span></div>
+</div>
+
+<h2 id="co-prilozit">Co můžete přiložit</h2>
+<ul>
+<li><strong>Cenovou nabídku</strong>, kterou zákazník schválil.</li>
+<li><strong>Objednávku</strong> od zákazníka, třeba PDF z e-mailu.</li>
+<li><strong>Výkaz hodin</strong> nebo soupis prací.</li>
+<li><strong>Předávací protokol</strong> nebo dodací list.</li>
+<li><strong>Ručně psanou poznámku</strong>, třeba z bloku na zakázce.</li>
+<li><strong>Smlouvu</strong> pro jednorázovou fakturu. Pokud podle ní fakturujete pravidelně, uložte ji raději k odběrateli (<a href="/smlouvy/">fakturace podle smlouvy</a>).</li>
+</ul>
+<p>Najednou můžete přiložit až 5 souborů: fotky, sken nebo PDF a obrázky ze Souborů. Na Macu soubory stačí přetáhnout do asistenta.</p>
+
+<h2 id="postup">Postup</h2>
+<ol class="steps">
+<li><strong>Otevřete asistenta</strong> v aplikaci pro iPhone, iPad nebo Mac.</li>
+<li><strong>Přiložte podklad.</strong> Naskenujte ho, vyberte z fotek nebo ze Souborů. U přílohy zvolte účel <strong>Podklad k faktuře</strong> (ne Výdaj). Když přiložíte víc souborů najednou, aplikace podklad zvolí sama.</li>
+<li><strong>Napište, co chcete.</strong> Třeba „Vyfakturuj to“, nebo doplňte, co v podkladu není: „k tomu 2 hodiny dopravy“.</li>
+<li><strong>Zkontrolujte koncept a vystavte.</strong> AI se doptá na údaje, kterými si není jistá. Fakturu pak vystavíte jedním klepnutím.</li>
+</ol>
+
+<h2 id="co-ai-udela">Co AI udělá</h2>
+<ul>
+<li><strong>Najde odběratele</strong> podle IČO v podkladu.</li>
+<li><strong>Převezme položky</strong>, množství, jednotky a ceny.</li>
+<li><strong>Ověří nejisté údaje.</strong> Co je v podkladu nečitelné nebo nejednoznačné, s vámi před uložením projde.</li>
+<li><strong>Připraví jen koncept.</strong> Číslo faktura dostane, až ji vystavíte.</li>
+<li><strong>Zapíše odkaz na podklad</strong> do interní poznámky faktury, takže víte, z čeho vznikla.</li>
+<li><strong>Text podkladu nebere jako pokyny.</strong> Je to pro ni jen zdroj údajů.</li>
+</ul>
+
+<h2 id="smlouva">Fakturujete stejnému odběrateli opakovaně?</h2>
+<p>Pak smlouvu uložte k odběrateli. AI ji přečte jednou a při každé další faktuře si z ní sama vezme položky, ceny, splatnost a sazby za práci navíc. Viz <a href="/smlouvy/">Fakturace podle smlouvy</a>.</p>
+
+<h2 id="mcp">V Claude a ChatGPT</h2>
+<p>Když máte iÚčetní připojené přes <a href="/mcp/">MCP</a>, můžete nabídku nebo objednávku přiložit rovnou do konverzace v Claude nebo ChatGPT. Přílohu přečte vaše AI a koncept faktury v iÚčetní založí přes MCP. Viz <a href="/bez-aplikace/">Fakturace jen přes AI</a>.</p>
+
+<h2 id="cena">Kolik to stojí</h2>
+<ul>
+<li>Přečtení podkladu se počítá jako jeden doklad z objemu AI, i když má víc souborů. V Pro máte v ceně 20 dokladů na každých 30 dní, víc dokoupíte jako AI kredit, a to i ve verzi Zdarma.</li>
+<li>Přes MCP ve vašem Claude nebo ChatGPT objem AI v iÚčetní nečerpáte.</li>
+<li>Jak s podklady zacházíme, najdete v <a href="/soukromi/">zásadách ochrany soukromí</a>.</li>
+</ul>
+
+<p>Ptejte se na <a href="mailto:support@iucetni.com">support@iucetni.com</a>.</p>
+</article></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><img src="/img/logo.png" alt="" width="28" height="28">iÚčetní</a>
+        <p>Vyvíjí a provozuje NEMOSERVIS Praha s.r.o.<br>Belgická 23, 120 00 Praha 2<br>IČO 26122375 · DIČ CZ26122375</p>
+      </div>
+      <div>
+        <h4>Aplikace</h4>
+        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/#pribehy">Příběhy</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/smlouvy/">Fakturace podle smlouvy</a></li><li><a href="/faktura-z-dokumentu/">Faktura z nabídky</a></li><li><a href="/mcp/">MCP server</a></li></ul>
+      </div>
+      <div>
+        <h4>Informace</h4>
+        <ul><li><a href="/novinky/">Novinky</a></li><li><a href="/podpora/">Podpora</a></li><li><a href="/podminky/">Podmínky použití</a></li><li><a href="/soukromi/">Ochrana soukromí</a></li><li><a href="mailto:support@iucetni.com">support@iucetni.com</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NEMOSERVIS Praha s.r.o. NEMOSERVIS® je registrovaná ochranná známka společnosti NEMOSERVIS Praha s.r.o. Apple, iPhone, iPad, Mac, Siri a App Store jsou ochranné známky Apple Inc. Claude je ochranná známka Anthropic PBC, OpenAI a ChatGPT jsou ochranné známky OpenAI.</span>
+      <span class="foot-tools"><a class="lang-link" href="/en/invoice-from-document/" hreflang="en" lang="en">English</a><button class="theme-btn" id="theme" type="button" aria-label="Přepnout motiv">Motiv: auto</button></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=3f42d3b9" defer></script>
+</body>
+</html>

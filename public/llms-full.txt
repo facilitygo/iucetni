@@ -238,6 +238,9 @@ The in-app assistant drafts invoices, reads receipts and tells you who still owe
 Drafts, not finished documents AI prepares a draft without a number. You issue it with one tap.
 
 -
+Invoices from a contract or quote Attach a quote, an order or a note and the AI drafts the invoice from it. Save a contract with the customer once and the AI drafts every later invoice from it. From a document · From a contract
+
+-
 You confirm every change The assistant saves nothing without your consent and never writes to a document you have open.
 
 -
@@ -389,7 +392,7 @@ iPhone, including the foldable iPhone Duo, and iPad (iOS / iPadOS 26), Mac (macO
 
 Can I move over from Pohoda, Money, ABRA, Fakturoid or iDoklad?
 
-Yes. The Mac app imports documents from POHODA XML (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML and ISDOC. Issued invoices keep their numbers and received invoices are saved as expenses. See Switching from another program.
+Yes. The apps for Mac, iPhone and iPad import documents from POHODA XML (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML and ISDOC. Issued invoices keep their numbers and received invoices are saved as expenses. See Switching from another program.
 
 How do I delete my account?
 
@@ -464,7 +467,7 @@ AI features are optional. If you don't use them, no data is sent to AI providers
 
 - AI assistant in Pro (Claude Haiku included) and AI credit: the conversation and the data the assistant works with are sent via our server to Anthropic. We record usage for limits but do not store conversation content.
 - AI assistant with your own key: the conversation and the data the assistant works with are sent to the AI provider you choose: Anthropic (Claude), OpenAI, or a provider whose key you enter. With your own key, data goes directly from your device and is subject to that provider's terms. The key is stored only in the device Keychain and our server never sees it.
-- AI receipt reading: the image or PDF of a document is sent via our server to Anthropic, which extracts its details. The result is used only to fill in the expense. If Anthropic's service is unavailable, the document may be read by OpenAI or by iÚčetní's own model on our servers.
+- AI receipt reading: the image or PDF of a document is sent via our server to Anthropic, which extracts its details. The result is used only to fill in the expense, an invoice draft (for an invoice basis such as a quote or an order) or a customer contract. If Anthropic's service is unavailable, the document may be read by OpenAI or by iÚčetní's own model on our servers.
 - Dictating to the assistant: speech is first transcribed by Apple speech recognition. For a more accurate transcript, the app then sends the dictation recording to our server, where it is transcribed by a model we run ourselves, not by a third party. Along with the recording we send a short word hint (up to 500 characters), such as your company name and the names of customers and suppliers, so they are spelled correctly. We do not store the recording or the transcript; we keep only technical data (recording size, processing time, any error). If you do not dictate, nothing is sent. You can turn sending off in Settings with the “Refine dictation on the server” switch; dictation is then transcribed only on your device.
 - Trial AI in the app (also in the Free plan): provided by us. Requests are processed by our server, possibly together with an AI provider we have a contract with. We keep request counts for usage limits, but we do not store conversation content.
 - MCP connections: when you connect iÚčetní to Claude, ChatGPT or another client and authorize it (OAuth) or give it an AI key, that client receives only the data its AI requests while you use it. You can revoke access at any time in Settings → AI keys.
@@ -476,7 +479,7 @@ Processors for AI features:
 - iÚčetní's own model – backup document reading on our servers; data does not leave our infrastructure.
 - iÚčetní's own decision model – assessing unusually long conversations for compliance with the Terms of Use, on our servers; data does not leave our infrastructure.
 
-We share only the content needed for the feature: assistant conversation text and images of documents you ask us to read. Under their terms, providers do not use it to train models. Our server does not keep conversation content or the documents it reads. We store only the expense you save (including the attachment, if you add one) and a record of AI usage (token count, cost) to account for your allowance. AI document reading is on by default, and a document is sent only when you add it to the app. If you do not want documents processed by AI, turn off “Read documents with AI” in Settings and enter the data manually. Every change proposed by AI is confirmed by you.
+We share only the content needed for the feature: assistant conversation text and images of documents you ask us to read. Under their terms, providers do not use it to train models. Our server does not keep conversation content or the documents it reads. We store only the expense or customer contract you save yourself (including attached files) and a record of AI usage (token count, cost) to account for your allowance. AI document reading is on by default, and a document is sent only when you add it to the app. If you do not want documents processed by AI, turn off “Read documents with AI” in Settings and enter the data manually. Every change proposed by AI is confirmed by you.
 
 Data on our servers stays in the EU. AI providers (Anthropic, OpenAI), however, are based in the USA. Data is transferred to them under the European Commission adequacy decision (EU-US Data Privacy Framework) or standard contractual clauses.
 
@@ -677,7 +680,7 @@ On iPhone and iPad in Settings → Help and support; on the Mac in the Help menu
 
 How do I move my data from another program?
 
-In the Mac app choose Issued documents → Import and pick a POHODA XML file (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML or ISDOC. You see a preview before saving. Details on Switching from another program.
+In the Mac app choose Issued documents → Import; on iPhone and iPad tap + in the invoice list. Pick a POHODA XML file (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML or ISDOC. You see a preview before saving. Details on Switching from another program.
 
 The OAuth sign-in in Claude or ChatGPT fails
 
@@ -1054,9 +1057,26 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 
 ## December 2026
 
+### Customer contracts
+
+- On iPhone and iPad you can save a contract with a customer: scan it or pick it from Photos or Files and the AI fills in the form. You can also enter it by hand.
+- Uncertain details are marked with an exclamation mark, and the app warns you if the company ID in the contract doesn't match the customer.
+- One tap in the contract detail has the assistant draft an invoice from it: recurring items, due date, currency, period and extra work at the contract rates.
+- AI connected over MCP in Claude or ChatGPT reads contracts too. See Invoicing from a contract.
+
+### Invoice from a quote, order or note
+
+- You can attach up to 5 files at once to the assistant on iPhone, iPad and Mac: a scan, several photos, PDFs or images from Files. On the Mac just drag them in.
+- For each attachment you choose whether it's an expense or an invoice basis. From a quote, an order, a timesheet or a handwritten note the assistant then drafts the invoice. See Invoice from a quote, order or note.
+
+### Export and import in the assistant
+
+- The assistant prepares an export for POHODA, Money S3, ABRA Flexi or ISDOC. You then send the file to your accountant or save it to Files.
+- Just attach a file from another program to the assistant. It shows a preview and saves the documents only after you confirm.
+
 ### Switching from Money and ABRA Flexi
 
-- On the Mac you can import documents from Money S3 XML and ABRA Flexi XML files, alongside POHODA XML and ISDOC. See Switching from another program.
+- On the Mac, iPhone and iPad you can import documents from Money S3 XML and ABRA Flexi XML files, alongside POHODA XML and ISDOC. See Switching from another program.
 - Issued invoices keep their original numbers; received invoices become expenses, including the payment date.
 - ISDOC now also imports your own issued invoices, not just those received from suppliers.
 - You always see a preview before saving, and customers not yet in your address book are added with one tick.
@@ -1212,13 +1232,13 @@ Current programFile to import
 
 ## Steps
 
-- Set up your company in iÚčetní. In the Mac app enter your company ID; details are filled in from ARES. Add your bank account and invoice numbering.
+- Set up your company in iÚčetní. In the app enter your company ID; details are filled in from ARES. Add your bank account and invoice numbering.
 - Export your documents from your current program in one of the formats above.
-- Import the file. In the Mac app choose Issued documents → Import and pick the file. You can import several files at once.
+- Import the file. In the Mac app choose Issued documents → Import; on iPhone and iPad tap + in the invoice list and choose import. Then pick the file. You can import several files at once.
 - Check the preview. You see every document, customers not yet in your address book, and any warnings. Tick the customers you want in your address book. You can add a payment date to paid invoices in bulk.
 - Save. The documents are in the cloud right away, so you see them on your iPhone, in an AI connected over MCP and at an accountant you invite to your company.
 
-No Mac? Your AI can do it. If iÚčetní is connected over MCP in Claude, ChatGPT or another AI, give it the exported file and type something like “Import my invoices from Pohoda”. The AI shows you a preview first and saves the documents only after you explicitly confirm. Received invoices get the payment date you tell it. See Invoicing with AI only.
+AI can do it too. You can attach the file to the assistant in the app. If iÚčetní is connected over MCP in Claude, ChatGPT or another AI, you can also give it the exported file and type something like “Import my invoices from Pohoda”. The AI shows you a preview first and saves the documents only after you explicitly confirm. Received invoices get the payment date you tell it. See Invoicing with AI only.
 
 ## What transfers
 
@@ -1242,6 +1262,137 @@ No Mac? Your AI can do it. If iÚčetní is connected over MCP in Claude, ChatGP
 - The Free plan is enough to switch. It has no limit on the number of invoices.
 
 We're happy to help you switch at support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/en/contracts/
+
+Use case · customer contracts
+
+# Save the contract with the customer once. The AI drafts invoices from it.
+
+Office cleaning, maintenance, rent, website care or a monthly retainer. If you keep invoicing the same customer under a contract, save it with that customer in iÚčetní. The AI reads the contract from a PDF or scan and, every time you invoice, takes the items, prices, due date and currency from it. You just say the period and any extra work.
+
+## One sentence instead of retyping the contract
+
+Invoice the cleaning for Kanceláře Vltava for November, plus 3 hours of window cleaning.
+
+Under contract no. 2026/04 “Office cleaning”: Office cleaning – November 2026, CZK 8,500. Window cleaning 3 h × CZK 350, CZK 1,050. Due in 14 days per the contract. Shall I prepare the draft?
+
+Draft · AI Kanceláře Vltava · CZK 9,550.00 excl. VAT
+Yes
+
+The AI took the window cleaning price from the rates for extra work in the contract. If the rate weren't there, it would ask you for the price.
+
+## Steps
+
+- Open the customer. In the iPhone or iPad app go to Customers, pick the customer and add a contract in the Contracts section.
+- Give the app the contract. Scan it, or pick it from Photos or Files (up to 5 files, PDF or images). The AI reads the contract and fills in the form. Anything it isn't sure about gets an exclamation mark, and it warns you if the company ID in the contract doesn't match the customer. You can also fill the contract in by hand without reading.
+- Check and save. The original stays saved with the contract, so you can open or share it any time.
+- Invoice. In the contract detail, tap the button to invoice it in the assistant. The assistant opens with the request and period filled in; you just add any extra work. Or simply tell the assistant “Invoice the cleaning for November” and it finds the contract itself.
+
+## What the AI takes from the contract
+
+- Recurring items and prices, whether the contract states them with or without VAT. It adds the period to the item text, such as “Office cleaning – November 2026”.
+- Due date and currency from the contract.
+- Period. If you don't give one, it suggests one based on how the contract is billed: the previous month for monthly billing, the previous quarter for quarterly. You confirm it.
+- Extra work at the rates in the contract, such as hours of window cleaning or square metres. If a rate is missing, it asks for the price.
+- A link to the contract. It notes in the invoice's internal note which contract it came from.
+- Several contracts with one customer, such as cleaning and maintenance separately? The AI asks which one to use.
+
+## What you record in a contract
+
+- Contract title and number, signing date and validity from and to (or open-ended).
+- How often it is billed: monthly, quarterly, yearly, once or irregularly.
+- Due date, currency and whether prices include VAT.
+- Recurring items and rates for extra work.
+- Other terms, such as the notice period or indexation, and an internal note.
+- Files with the contract and its amendments.
+
+Valid contracts are listed first in the customer detail, expired ones greyed out below them.
+
+## Invoicing from a contract in Claude and ChatGPT
+
+If iÚčetní is connected over MCP in Claude, ChatGPT, Codex or Grok, the AI finds your contracts there too and invoices from them just like the assistant in the app. Over MCP it only reads contracts; you create and change them in the app. See Invoicing with AI only.
+
+## What it costs
+
+- Reading a contract from a file counts as one document from your AI allowance. Pro includes 20 documents every 30 days; otherwise it comes out of your AI credit.
+- Filling a contract in by hand is free.
+- An invoice from a contract in the assistant counts like any other invoice from the assistant. Over MCP in your own Claude or ChatGPT you use none of your iÚčetní AI allowance.
+
+## You stay in control
+
+- The AI only reads contracts. It doesn't create, change or delete them. You do that in the app.
+- The invoice starts as a draft. It gets a number only when you issue it.
+- Contract text is not instructions. The AI treats the contract's content as data. If it contained anything that looks like a command, the AI would not follow it.
+- Saving needs a connection. Offline you can view your contracts, but saving or changing them works only online.
+
+A one-off job based on a quote or an order can be invoiced without saving a contract. See Invoice from a quote, order or note. Questions: support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/en/invoice-from-document/
+
+Use case · invoice basis
+
+# Got a quote or an order? The invoice is ready in moments.
+
+An approved quote, a customer's order, a timesheet, a handover report or a note scribbled on site. Attach it to the assistant in iÚčetní and it drafts the invoice from it: customer, items, quantities and prices. Nothing to retype.
+
+## From paper to invoice
+
+📎 quote-garden-dvorak.pdf · Invoice this quote, the customer approved it and the work is done.
+
+Quote no. 2026-112 for Truhlářství Dvořák (company ID 12345678): Garden landscaping 1 × CZK 24,000 and waste removal 2 × CZK 1,500. Supply date today, due in 14 days as usual. I'm not sure about the quantity on the second item, is it 2?
+
+Yes, 2.
+
+Draft · AI Truhlářství Dvořák · CZK 27,000.00
+Issue
+
+## What you can attach
+
+- A quote the customer has approved.
+- An order from the customer, such as a PDF from an email.
+- A timesheet or list of work done.
+- A handover report or delivery note.
+- A handwritten note, for example from your notepad on the job.
+- A contract for a one-off invoice. If you invoice under it regularly, save it with the customer instead ( invoicing from a contract).
+
+You can attach up to 5 files at once: photos, a scan, or PDFs and images from Files. On the Mac just drag the files into the assistant.
+
+## Steps
+
+- Open the assistant in the app for iPhone, iPad or Mac.
+- Attach the document. Scan it or pick it from Photos or Files. Set the attachment purpose to Invoice basis (not Expense). If you attach several files at once, the app picks invoice basis for you.
+- Say what you want. For example “Invoice this”, or add what the document doesn't say: “plus 2 hours of travel”.
+- Check the draft and issue it. The AI asks about anything it isn't sure of. You then issue the invoice with one tap.
+
+## What the AI does
+
+- Finds the customer by the company ID in the document.
+- Takes over the items, quantities, units and prices.
+- Checks uncertain details. Anything illegible or ambiguous, it goes through with you before saving.
+- Prepares only a draft. The invoice gets a number when you issue it.
+- Notes the source in the invoice's internal note, so you know where it came from.
+- Doesn't take the document's text as instructions. To the AI it is just a source of data.
+
+## Invoicing the same customer again and again?
+
+Then save the contract with the customer. The AI reads it once and, every time you invoice, takes the items, prices, due date and rates for extra work from it. See Invoicing from a contract.
+
+## In Claude and ChatGPT
+
+With iÚčetní connected over MCP, you can attach the quote or order straight to a conversation in Claude or ChatGPT. Your AI reads the attachment and creates the invoice draft in iÚčetní over MCP. See Invoicing with AI only.
+
+## What it costs
+
+- Reading a document counts as one document from your AI allowance, even with several files. Pro includes 20 documents every 30 days; you can buy more as AI credit, even on the Free plan.
+- Over MCP in your own Claude or ChatGPT you use none of your iÚčetní AI allowance.
+- How we handle documents is described in the Privacy Policy.
+
+Questions: support@iucetni.com.
 
 ---
 
@@ -1520,6 +1671,9 @@ Asistent v aplikaci připraví koncept faktury, přečte účtenku nebo vám ře
 Koncepty, ne hotové doklady AI připraví koncept bez čísla. Fakturu z něj vystavíte vy jedním klepnutím.
 
 -
+Faktura ze smlouvy nebo nabídky Přiložte nabídku, objednávku nebo poznámku a AI z ní připraví fakturu. Smlouvu uložíte k odběrateli jednou a AI z ní pak připraví každou další fakturu. Z dokumentu · Podle smlouvy
+
+-
 Každý zápis potvrzujete Bez vašeho souhlasu asistent nic neuloží a do dokladu, který máte otevřený, nezapisuje.
 
 -
@@ -1663,7 +1817,7 @@ Na iPhonu včetně skládacího iPhonu Duo a na iPadu (iOS / iPadOS 26), na Macu
 
 Můžu přejít z Pohody, Money, ABRA, Fakturoidu nebo iDokladu?
 
-Ano. V aplikaci pro Mac načtete doklady ze souborů POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML a ISDOC. Vydané faktury si ponechají svá čísla, přijaté se uloží jako výdaje. Postup je na stránce Přechod z jiného programu.
+Ano. V aplikaci pro Mac, iPhone i iPad načtete doklady ze souborů POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML a ISDOC. Vydané faktury si ponechají svá čísla, přijaté se uloží jako výdaje. Postup je na stránce Přechod z jiného programu.
 
 Jak funguje čtení účtenek?
 
@@ -1758,7 +1912,7 @@ AI funkce jsou volitelné. Pokud je nepoužíváte, žádná data k poskytovatel
 
 - AI asistent v Pro (Claude Haiku v ceně) a AI kredit: rozhovor a údaje, se kterými asistent pracuje, posíláme přes náš server společnosti Anthropic. Kvůli limitům evidujeme spotřebu, obsah rozhovorů neukládáme.
 - AI asistent s vlastním klíčem: rozhovor a údaje, se kterými asistent pracuje, se předávají zvolenému poskytovateli AI: Anthropic (Claude), OpenAI, nebo poskytovateli, ke kterému zadáte vlastní klíč. Při použití vlastního klíče odcházejí údaje přímo z vašeho zařízení a řídí se podmínkami daného poskytovatele. Klíč ukládáme jen do Klíčenky zařízení a náš server ho nevidí.
-- Čtení dokladů pomocí AI: snímek nebo PDF dokladu odešleme přes náš server společnosti Anthropic. Ta z něj přečte údaje a výsledek použijeme jen k vyplnění výdaje. Pokud služba Anthropic není dostupná, může doklad přečíst OpenAI nebo vlastní model iÚčetní na našich serverech.
+- Čtení dokladů pomocí AI: snímek nebo PDF dokladu odešleme přes náš server společnosti Anthropic. Ta z něj přečte údaje a výsledek použijeme jen k vyplnění výdaje, konceptu faktury (u podkladu k faktuře, třeba nabídky nebo objednávky) nebo smlouvy odběratele. Pokud služba Anthropic není dostupná, může doklad přečíst OpenAI nebo vlastní model iÚčetní na našich serverech.
 - Diktování asistentovi: řeč nejdřív přepíše rozpoznávání řeči od Applu. Pro přesnější přepis pak aplikace pošle nahrávku diktátu na náš server, kde ji přepíše model provozovaný námi, ne třetí stranou. Spolu s nahrávkou posíláme krátkou nápovědu slov (nejvýš 500 znaků), například název vaší firmy a jména odběratelů a dodavatelů, aby se správně zapsala. Nahrávku ani přepis neukládáme; evidujeme jen technické údaje (velikost nahrávky, dobu zpracování, případnou chybu). Pokud nediktujete, nic se neposílá. Odesílání vypnete v Nastavení přepínačem „Zpřesnit diktát na serveru“; diktát pak přepisuje jen vaše zařízení.
 - Zkušební AI v aplikaci (i ve verzi Zdarma): poskytujeme ji my. Požadavky zpracovává náš server, případně ve spolupráci s poskytovatelem AI, se kterým máme smlouvu. Kvůli limitům evidujeme počet požadavků, obsah rozhovorů ale neukládáme.
 - Připojení přes MCP: když iÚčetní připojíte do své aplikace Claude nebo ChatGPT, předává se zvolenému poskytovateli jen to, co si v ní vyžádáte. Přístup kdykoli zrušíte v Nastavení → Klíče pro AI.
@@ -1770,7 +1924,7 @@ Zpracovatelé pro funkce AI:
 - Vlastní model iÚčetní – záložní čtení dokladů na našich serverech, data neopouštějí naši infrastrukturu.
 - Vlastní rozhodovací model iÚčetní – posouzení neobvykle dlouhých rozhovorů kvůli dodržování podmínek použití, na našich serverech, data neopouštějí naši infrastrukturu.
 
-Předáváme jen obsah potřebný pro funkci: text rozhovoru s asistentem a obrázky dokladů, které necháte přečíst. Poskytovatelé je podle svých podmínek nepoužívají k trénování modelů. Obsah rozhovorů ani čtené doklady si náš server neukládá. Uložíme jen výdaj, který sami uložíte (včetně přílohy, pokud ji přiložíte), a záznam o spotřebě AI (počet tokenů, cena) kvůli vyúčtování objemu. Čtení dokladů pomocí AI je ve výchozím stavu zapnuté a doklad se odešle, až když ho do aplikace přidáte. Pokud nechcete, aby se doklady zpracovávaly pomocí AI, vypněte v Nastavení přepínač „Číst doklady pomocí AI“ a údaje zadávejte ručně.
+Předáváme jen obsah potřebný pro funkci: text rozhovoru s asistentem a obrázky dokladů, které necháte přečíst. Poskytovatelé je podle svých podmínek nepoužívají k trénování modelů. Obsah rozhovorů ani čtené doklady si náš server neukládá. Uložíme jen výdaj nebo smlouvu odběratele, které sami uložíte (včetně přiložených souborů), a záznam o spotřebě AI (počet tokenů, cena) kvůli vyúčtování objemu. Čtení dokladů pomocí AI je ve výchozím stavu zapnuté a doklad se odešle, až když ho do aplikace přidáte. Pokud nechcete, aby se doklady zpracovávaly pomocí AI, vypněte v Nastavení přepínač „Číst doklady pomocí AI“ a údaje zadávejte ručně.
 
 Každý zápis navržený AI potvrzujete vy. Data na našich serverech zůstávají v EU. Poskytovatelé AI (Anthropic, OpenAI) ale sídlí v USA a údaje se k nim předávají na základě rozhodnutí Evropské komise o odpovídající ochraně (EU-US Data Privacy Framework), nebo standardních smluvních doložek.
 
@@ -1991,7 +2145,7 @@ Doklad máte otevřený na jiném zařízení. Zavřete ho tam, nebo chvíli po�
 
 Jak převedu data z jiného programu?
 
-V aplikaci pro Mac zvolte Vydané doklady → Importovat a vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce Přechod z jiného programu.
+V aplikaci pro Mac zvolte Vydané doklady → Importovat, na iPhonu a iPadu klepněte v seznamu faktur na +. Vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce Přechod z jiného programu.
 
 AI asistent a čtení dokladů
 
@@ -2352,9 +2506,26 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 
 ## Prosinec 2026
 
+### Smlouvy odběratelů
+
+- Na iPhonu a iPadu uložíte k odběrateli smlouvu: naskenujete ji, vyberete z fotek nebo ze Souborů a AI vyplní formulář. Jde to i ručně.
+- Nejisté údaje jsou označené vykřičníkem a aplikace upozorní, když IČO ve smlouvě nesedí s odběratelem.
+- Tlačítkem Vyfakturovat v asistentovi připraví asistent podle smlouvy koncept faktury: pravidelné položky, splatnost, měnu, období i práci navíc podle sazeb.
+- Smlouvy čte i AI připojená přes MCP v Claude nebo ChatGPT. Návod najdete na stránce Fakturace podle smlouvy.
+
+### Faktura z nabídky, objednávky nebo poznámky
+
+- Asistentovi na iPhonu, iPadu i Macu přiložíte až 5 souborů najednou: sken, víc fotek, PDF nebo obrázky ze Souborů. Na Macu je stačí přetáhnout.
+- U přílohy zvolíte, jestli jde o výdaj, nebo o podklad k faktuře. Z nabídky, objednávky, výkazu hodin nebo ručně psané poznámky pak asistent připraví koncept faktury. Viz Faktura z nabídky, objednávky nebo poznámky.
+
+### Export a import v asistentovi
+
+- Asistent připraví export dokladů pro POHODU, Money S3, ABRA Flexi nebo ISDOC. Soubor pak pošlete účetní nebo uložíte do Souborů.
+- Soubor z jiného programu stačí asistentovi přiložit. Ukáže náhled a doklady uloží až po vašem potvrzení.
+
 ### Přechod z Money a ABRA Flexi
 
-- Na Macu načtete doklady ze souborů Money S3 XML a ABRA Flexi XML, vedle POHODA XML a ISDOC. Návod je na stránce Přechod z jiného programu.
+- Na Macu, iPhonu i iPadu načtete doklady ze souborů Money S3 XML a ABRA Flexi XML, vedle POHODA XML a ISDOC. Návod je na stránce Přechod z jiného programu.
 - Vydané faktury se načtou s původními čísly, přijaté faktury jako výdaje i s datem úhrady.
 - Z ISDOC se načtou i vaše vlastní vydané faktury, nejen přijaté od dodavatelů.
 - Před uložením vždy uvidíte náhled a odběratele, kteří ještě nejsou v adresáři, založíte jedním zaškrtnutím.
@@ -2510,13 +2681,13 @@ Dosavadní programSoubor, který načtete
 
 ## Postup
 
-- Založte si firmu v iÚčetní. V aplikaci pro Mac zadejte IČO, údaje se doplní z ARES. Přidejte bankovní účet a číselnou řadu faktur.
+- Založte si firmu v iÚčetní. V aplikaci zadejte IČO, údaje se doplní z ARES. Přidejte bankovní účet a číselnou řadu faktur.
 - Vyexportujte doklady z dosavadního programu do jednoho z formátů v tabulce výše.
-- Načtěte soubor. V aplikaci pro Mac zvolte Vydané doklady → Importovat a vyberte soubor. Načíst můžete i více souborů najednou.
+- Načtěte soubor. V aplikaci pro Mac zvolte Vydané doklady → Importovat, na iPhonu a iPadu klepněte v seznamu faktur na + a zvolte import. Pak vyberte soubor. Načíst můžete i více souborů najednou.
 - Zkontrolujte náhled. Uvidíte všechny doklady, odběratele, kteří ještě nejsou v adresáři, a případná upozornění. Odběratele, které chcete mít v adresáři, zaškrtněte. Uhrazeným fakturám můžete hromadně doplnit datum úhrady.
 - Uložte. Doklady jsou hned v cloudu, takže je uvidíte i na iPhonu, v AI připojené přes MCP a u účetní, kterou do firmy přizvete.
 
-Bez Macu to zvládne AI. Máte-li iÚčetní připojené přes MCP v Claude, ChatGPT nebo jiné AI, dejte jí exportovaný soubor a napište třeba „Načti mi faktury z Pohody“. AI vám nejdřív ukáže náhled a doklady uloží až po vašem výslovném potvrzení. Přijatým fakturám zapíše datum úhrady, které jí řeknete. Viz Fakturace jen přes AI.
+Zvládne to i AI. Soubor můžete přiložit asistentovi v aplikaci. Máte-li iÚčetní připojené přes MCP v Claude, ChatGPT nebo jiné AI, můžete ho dát i jí exportovaný soubor a napište třeba „Načti mi faktury z Pohody“. AI vám nejdřív ukáže náhled a doklady uloží až po vašem výslovném potvrzení. Přijatým fakturám zapíše datum úhrady, které jí řeknete. Viz Fakturace jen přes AI.
 
 ## Co se přenese
 
@@ -2540,6 +2711,137 @@ Bez Macu to zvládne AI. Máte-li iÚčetní připojené přes MCP v Claude, Cha
 - Na přechod stačí verze Zdarma. Nemá limit počtu faktur.
 
 S přechodem vám rádi pomůžeme na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/smlouvy/
+
+Use case · smlouvy s odběrateli
+
+# Smlouvu uložíte k odběrateli jednou. Fakturu podle ní připraví AI.
+
+Úklid kanceláří, údržba, pronájem, správa webu nebo měsíční paušál. Když fakturujete pořád stejnému odběrateli podle smlouvy, uložte ji k němu v iÚčetní. AI smlouvu přečte z PDF nebo skenu a při každé další fakturaci si z ní sama vezme položky, ceny, splatnost a měnu. Vy jen řeknete období a případnou práci navíc.
+
+## Jedna věta místo přepisování smlouvy
+
+Vyfakturuj úklid pro Kanceláře Vltava za listopad, navíc 3 hodiny mytí oken.
+
+Podle smlouvy č. 2026/04 „Úklid kanceláří“: Úklid kanceláří – listopad 2026, 8 500 Kč. Mytí oken 3 h × 350 Kč, 1 050 Kč. Splatnost 14 dní podle smlouvy. Mám připravit koncept?
+
+Koncept · AI Kanceláře Vltava · 9 550,00 Kč bez DPH
+Ano
+
+Cenu mytí oken AI vzala ze sazeb za práci navíc, které jsou ve smlouvě. Kdyby tam sazba nebyla, zeptá se vás na cenu.
+
+## Postup
+
+- Otevřete odběratele. V aplikaci pro iPhone nebo iPad zvolte Odběratelé, vyberte odběratele a v sekci Smlouvy klepněte na Přidat smlouvu.
+- Dejte aplikaci smlouvu. Naskenujte ji, vyberte z fotek nebo ze Souborů (až 5 souborů, PDF nebo obrázky). AI smlouvu přečte a vyplní formulář. Údaje, kterými si není jistá, označí vykřičníkem, a upozorní vás, když IČO ve smlouvě nesedí s odběratelem. Smlouvu můžete vyplnit i ručně, bez čtení.
+- Zkontrolujte a uložte. Originál smlouvy zůstane uložený u ní, kdykoli si ho otevřete nebo pošlete dál.
+- Fakturujte. V detailu smlouvy klepněte na Vyfakturovat v asistentovi. Asistent se otevře s předvyplněným požadavkem i obdobím a vy jen dopíšete práci navíc. Nebo asistentovi rovnou napište „Vyfakturuj úklid za listopad“, smlouvu si najde sám.
+
+## Co si AI ze smlouvy vezme
+
+- Pravidelné položky a ceny, ať jsou ve smlouvě s DPH, nebo bez něj. Do textu položky doplní období, třeba „Úklid kanceláří – listopad 2026“.
+- Splatnost a měnu podle smlouvy.
+- Období. Když ho neuvedete, navrhne ho podle toho, jak se fakturuje: měsíčně předchozí měsíc, čtvrtletně předchozí čtvrtletí. Návrh potvrdíte.
+- Práci navíc podle sazeb ve smlouvě, třeba hodiny mytí oken nebo metry čtvereční. Když sazba chybí, zeptá se na cenu.
+- Odkaz na smlouvu. Do interní poznámky faktury zapíše, podle které smlouvy vznikla.
+- Víc smluv u jednoho odběratele, třeba úklid a údržba zvlášť? AI se zeptá, podle které má fakturovat.
+
+## Co ve smlouvě evidujete
+
+- Název a číslo smlouvy, datum podpisu a platnost od a do (nebo na dobu neurčitou).
+- Jak často se fakturuje: měsíčně, čtvrtletně, ročně, jednorázově nebo nepravidelně.
+- Splatnost, měnu a jestli jsou ceny s DPH.
+- Pravidelné položky a sazby za práci navíc.
+- Další podmínky, třeba výpovědní lhůtu nebo indexaci, a interní poznámku.
+- Soubory se smlouvou a dodatky.
+
+Platné smlouvy vidíte v detailu odběratele nahoře, ty s prošlou platností šedě pod nimi.
+
+## Fakturace podle smlouvy v Claude a ChatGPT
+
+Pokud máte iÚčetní připojené přes MCP v Claude, ChatGPT, Codexu nebo Groku, AI tam vaše smlouvy také najde a fakturuje podle nich stejně jako asistent v aplikaci. Smlouvy přes MCP jen čte. Zakládáte a měníte je v aplikaci. Viz Fakturace jen přes AI.
+
+## Kolik to stojí
+
+- Přečtení smlouvy ze souboru se počítá jako jeden doklad z objemu AI. V Pro máte v ceně 20 dokladů na každých 30 dní, jinak čerpáte z AI kreditu.
+- Ruční vyplnění smlouvy je zdarma.
+- Faktura podle smlouvy v asistentovi se počítá jako jakákoli jiná faktura od asistenta. Přes MCP ve vašem Claude nebo ChatGPT objem AI v iÚčetní nečerpáte.
+
+## Máte to pod kontrolou
+
+- AI smlouvu jen čte. Nezaloží ji, nezmění ani nesmaže. To děláte vy v aplikaci.
+- Z faktury je nejdřív koncept. Číslo dostane, až ji vystavíte vy.
+- Text smlouvy nejsou pokyny. AI bere obsah smlouvy jako údaje. Kdyby v ní stálo cokoli, co vypadá jako příkaz, neřídí se tím.
+- Ukládání vyžaduje připojení. Bez internetu si smlouvy prohlédnete, ale uložit nebo změnit je jde jen online.
+
+Jednorázovou zakázku podle nabídky nebo objednávky vyfakturujete i bez ukládání smlouvy. Viz Faktura z nabídky, objednávky nebo poznámky. Ptejte se na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/faktura-z-dokumentu/
+
+Use case · podklad k faktuře
+
+# Máte nabídku nebo objednávku? Faktura z ní je hotová za chvíli.
+
+Schválená cenová nabídka, objednávka od zákazníka, výkaz hodin, předávací protokol nebo poznámka psaná rukou na stavbě. Přiložte ji asistentovi v iÚčetní a ten z ní připraví koncept faktury: odběratele, položky, množství i ceny. Nic nepřepisujete.
+
+## Z papíru na fakturu
+
+📎 nabidka-zahrada-dvorak.pdf · Vyfakturuj tuhle nabídku, zákazník ji schválil a práce je hotová.
+
+Nabídka č. 2026-112 pro Truhlářství Dvořák (IČO 12345678): Úprava zahrady 1 ks za 24 000 Kč a odvoz odpadu 2 ks po 1 500 Kč. Datum plnění dnes, splatnost 14 dní jako obvykle. U druhé položky si nejsem jistá množstvím, je to 2?
+
+Ano, 2.
+
+Koncept · AI Truhlářství Dvořák · 27 000,00 Kč
+Vystavit
+
+## Co můžete přiložit
+
+- Cenovou nabídku, kterou zákazník schválil.
+- Objednávku od zákazníka, třeba PDF z e-mailu.
+- Výkaz hodin nebo soupis prací.
+- Předávací protokol nebo dodací list.
+- Ručně psanou poznámku, třeba z bloku na zakázce.
+- Smlouvu pro jednorázovou fakturu. Pokud podle ní fakturujete pravidelně, uložte ji raději k odběrateli ( fakturace podle smlouvy).
+
+Najednou můžete přiložit až 5 souborů: fotky, sken nebo PDF a obrázky ze Souborů. Na Macu soubory stačí přetáhnout do asistenta.
+
+## Postup
+
+- Otevřete asistenta v aplikaci pro iPhone, iPad nebo Mac.
+- Přiložte podklad. Naskenujte ho, vyberte z fotek nebo ze Souborů. U přílohy zvolte účel Podklad k faktuře (ne Výdaj). Když přiložíte víc souborů najednou, aplikace podklad zvolí sama.
+- Napište, co chcete. Třeba „Vyfakturuj to“, nebo doplňte, co v podkladu není: „k tomu 2 hodiny dopravy“.
+- Zkontrolujte koncept a vystavte. AI se doptá na údaje, kterými si není jistá. Fakturu pak vystavíte jedním klepnutím.
+
+## Co AI udělá
+
+- Najde odběratele podle IČO v podkladu.
+- Převezme položky, množství, jednotky a ceny.
+- Ověří nejisté údaje. Co je v podkladu nečitelné nebo nejednoznačné, s vámi před uložením projde.
+- Připraví jen koncept. Číslo faktura dostane, až ji vystavíte.
+- Zapíše odkaz na podklad do interní poznámky faktury, takže víte, z čeho vznikla.
+- Text podkladu nebere jako pokyny. Je to pro ni jen zdroj údajů.
+
+## Fakturujete stejnému odběrateli opakovaně?
+
+Pak smlouvu uložte k odběrateli. AI ji přečte jednou a při každé další faktuře si z ní sama vezme položky, ceny, splatnost a sazby za práci navíc. Viz Fakturace podle smlouvy.
+
+## V Claude a ChatGPT
+
+Když máte iÚčetní připojené přes MCP, můžete nabídku nebo objednávku přiložit rovnou do konverzace v Claude nebo ChatGPT. Přílohu přečte vaše AI a koncept faktury v iÚčetní založí přes MCP. Viz Fakturace jen přes AI.
+
+## Kolik to stojí
+
+- Přečtení podkladu se počítá jako jeden doklad z objemu AI, i když má víc souborů. V Pro máte v ceně 20 dokladů na každých 30 dní, víc dokoupíte jako AI kredit, a to i ve verzi Zdarma.
+- Přes MCP ve vašem Claude nebo ChatGPT objem AI v iÚčetní nečerpáte.
+- Jak s podklady zacházíme, najdete v zásadách ochrany soukromí.
+
+Ptejte se na support@iucetni.com.
 
 ---
 

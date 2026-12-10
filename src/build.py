@@ -24,6 +24,8 @@ ROUTES = {  # klíč: (cesta cs, cesta en)
     "zdarma-s-ai": ("/zdarma-s-ai/", "/en/free-with-ai/"),
     "novinky": ("/novinky/", "/en/whats-new/"),
     "prechod": ("/prechod/", "/en/switching/"),
+    "smlouvy": ("/smlouvy/", "/en/contracts/"),
+    "faktura-z-dokumentu": ("/faktura-z-dokumentu/", "/en/invoice-from-document/"),
     "platba": ("/platba/", "/en/payment/"),
     "platba-hotovo": ("/platba/hotovo/", "/en/payment/done/"),
     "platba-zruseno": ("/platba/zruseno/", "/en/payment/cancelled/"),
@@ -46,7 +48,7 @@ L = {
       </div>
       <div>
         <h4>Aplikace</h4>
-        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/#pribehy">Příběhy</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/mcp/">MCP server</a></li></ul>
+        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/#pribehy">Příběhy</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/smlouvy/">Fakturace podle smlouvy</a></li><li><a href="/faktura-z-dokumentu/">Faktura z nabídky</a></li><li><a href="/mcp/">MCP server</a></li></ul>
       </div>
       <div>
         <h4>Informace</h4>
@@ -75,7 +77,7 @@ L = {
       </div>
       <div>
         <h4>Product</h4>
-        <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/#use-cases">Use cases</a></li><li><a href="/en/#pricing">Pricing</a></li><li><a href="/en/without-the-app/">Invoicing with AI</a></li><li><a href="/en/free-with-ai/">Free with AI</a></li><li><a href="/en/switching/">Switching from another program</a></li><li><a href="/en/mcp/">MCP server</a></li></ul>
+        <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/#use-cases">Use cases</a></li><li><a href="/en/#pricing">Pricing</a></li><li><a href="/en/without-the-app/">Invoicing with AI</a></li><li><a href="/en/free-with-ai/">Free with AI</a></li><li><a href="/en/switching/">Switching from another program</a></li><li><a href="/en/contracts/">Invoicing from a contract</a></li><li><a href="/en/invoice-from-document/">Invoice from a quote</a></li><li><a href="/en/mcp/">MCP server</a></li></ul>
       </div>
       <div>
         <h4>Information</h4>
@@ -218,6 +220,10 @@ Key facts:
 - [Fakturace jen přes AI, bez instalace (CS)]({SITE}/bez-aplikace/)
 - [Switching from another program (EN)]({SITE}/en/switching/): import issued and received invoices in the Mac app (or through AI over MCP: import_preview, then import_documents after explicit confirmation) from POHODA XML (Pohoda, Fakturoid, iDoklad), Money S3 XML, ABRA Flexi XML and ISDOC with a preview; issued invoices keep original numbers (an already used number becomes a draft), payments are not carried over, received invoices become expenses with payment date, credit notes are matched by number, customers matched by company ID; non-domestic VAT regimes and Money/Flexi advance deductions are not converted (warning).
 - [Přechod z jiného programu (CS)]({SITE}/prechod/)
+- [Invoicing from a contract (EN)]({SITE}/en/contracts/): save a customer contract once (iPhone/iPad app: scan, photos or Files, up to 5 files read by AI into a form with uncertain fields flagged, or entered by hand); the in-app assistant and AI over MCP (read-only list_contracts/get_contract) draft invoices from it with recurring items, prices with or without VAT, due date, currency, period and extra work at contract rates; contracts are created and changed only in the app
+- [Fakturace podle smlouvy (CS)]({SITE}/smlouvy/)
+- [Invoice from a quote, order or note (EN)]({SITE}/en/invoice-from-document/): attach up to 5 files (scan, photos, PDF/images) to the assistant on iPhone, iPad or Mac with the purpose \"invoice basis\"; the AI drafts an invoice (customer by company ID, items, quantities, prices), asks about uncertain details, counts as one document from the AI allowance
+- [Faktura z nabídky, objednávky nebo poznámky (CS)]({SITE}/faktura-z-dokumentu/)
 - [Free app with AI (EN)]({SITE}/en/free-with-ai/): the Free plan (one device: iPhone, iPad, Mac, Android, Windows or Linux; no limit on the number of invoices) combined with Claude, ChatGPT or Grok connected over MCP at no charge; the connected AI doesn't count as a device; app and AI share the same data
 - [Aplikace zdarma s AI (CS)]({SITE}/zdarma-s-ai/)
 - [What's new (EN)]({SITE}/en/whats-new/): December 2026: import from Money S3 XML and ABRA Flexi XML (Mac) and own issued ISDOC invoices, invoice overview with due/overdue/paid totals, search in item text, in-app help with ten topics, in-app alert and email on every new AI (OAuth) connection, the assistant never writes to a document open for editing or over a newer version, optional server-side dictation refinement switch; November 2026: cash register and receipts (returns, receipt-to-invoice, CZK/EUR/USD), AI document reading with line items and VAT rates, duplicate warnings, expenses with VAT details and tax deductibility, flat-rate tax option, expense export, POHODA XML/ISDOC import, English UI with a language setting, expense rebilling with markup, two-step sign-in (TOTP) with backup codes, several advances per final invoice, document search by date and amount, offline work (Free: cash register only; Pro: all documents) with device codes in document numbers, drafts checked before issuing, cancellation instead of deletion, daily cash close-out on iPhone and iPad, export and import on iPhone and iPad, Grok and Mistral over MCP
