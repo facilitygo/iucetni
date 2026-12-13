@@ -302,6 +302,7 @@ Everything in Free with no device limit, for your whole team and with the in-app
 - Unlimited devices with sync: iPhone, iPad, Mac, Windows and Android
 - Up to 5 more people per company, e.g. a colleague or your accountant, with edit or read-only access. The owner's subscription covers them
 - AI assistant included: Claude Haiku for 10 invoices and 20 receipts every 30 days
+- Web price search: the assistant looks up current prices, 3 searches per invoice included
 - The app shows how many invoices and receipts are left
 - More AI with AI credit, or at no extra charge with your own Claude or OpenAI key
 - Local data on your device
@@ -466,6 +467,7 @@ We never use your customers' data for our own purposes and never share it, excep
 AI features are optional. If you don't use them, no data is sent to AI providers. The in-app AI assistant is part of Pro, and in Free it is available with AI credit; MCP connections are available in Free as well.
 
 - AI assistant in Pro (Claude Haiku included) and AI credit: the conversation and the data the assistant works with are sent via our server to Anthropic. We record usage for limits but do not store conversation content.
+- Web price search (Pro only): when the assistant looks up a price on the internet, the AI composes the search query and Anthropic runs the search as part of processing the conversation. Results are only suggestions.
 - AI assistant with your own key: the conversation and the data the assistant works with are sent to the AI provider you choose: Anthropic (Claude), OpenAI, or a provider whose key you enter. With your own key, data goes directly from your device and is subject to that provider's terms. The key is stored only in the device Keychain and our server never sees it.
 - AI receipt reading: the image or PDF of a document is sent via our server to Anthropic, which extracts its details. The result is used only to fill in the expense, an invoice draft (for an invoice basis such as a quote or an order) or a customer contract. If Anthropic's service is unavailable, the document may be read by OpenAI or by iÚčetní's own model on our servers.
 - Dictating to the assistant: speech is first transcribed by Apple speech recognition. For a more accurate transcript, the app then sends the dictation recording to our server, where it is transcribed by a model we run ourselves, not by a third party. Along with the recording we send a short word hint (up to 500 characters), such as your company name and the names of customers and suppliers, so they are spelled correctly. We do not store the recording or the transcript; we keep only technical data (recording size, processing time, any error). If you do not dictate, nothing is sent. You can turn sending off in Settings with the “Refine dictation on the server” switch; dictation is then transcribed only on your device.
@@ -700,7 +702,7 @@ The device can't reach the server. You can still see your data and changes are s
 
 AI assistant and document reading
 
-- What it does: issues an invoice from your instructions, creates an expense, reads a receipt or invoice (photo, PDF) and answers questions about your documents. The assistant shows every change first and saves it only after you confirm.
+- What it does: issues an invoice from your instructions, creates an expense, reads a receipt or invoice (photo, PDF) and answers questions about your documents. In Pro it can look up current prices on the web: 3 searches per invoice are included, more count as another invoice, and prices it finds are only suggestions. The assistant shows every change first and saves it only after you confirm.
 - Allowance: Pro includes 10 invoices and 20 receipts every 30 days from when you bought Pro. An invoice counts when the assistant saves it; a receipt counts when the assistant creates an expense or AI reads a receipt. With Sonnet each counts as 10; iÚčetní's own model uses none. A conversation without a saved invoice or receipt uses no allowance, and unused items do not carry over. The app shows “N invoices and M receipts left”. When it runs out, buy AI credit (Small, Medium, or Large with the option of the smarter Sonnet model; it lasts until used up) or enter your own Claude or OpenAI key.
 - Who processes data: conversations by Anthropic (Claude); documents by Anthropic, or if it is down, by OpenAI or iÚčetní's own model. Only the conversation and document images are sent, nothing else from your account.
 - Check the result: AI can make mistakes. Check the amount, VAT, date and supplier ID before saving.
@@ -1057,6 +1059,12 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 
 ## December 2026
 
+### The assistant looks up prices on the web
+
+- In Pro, the AI assistant can look up current prices on the internet while preparing an invoice, for example for material or a service not yet in your price list.
+- Each invoice includes 3 searches. If the assistant needs more, they count as another invoice from your AI allowance. It searches at most nine times per request unless you tell it otherwise.
+- Prices it finds are only suggestions. Whether to use them is up to you.
+
 ### Customer contracts
 
 - You can save a contract with a customer: scan it, photograph it or pick the file and the AI fills in the form. You can also enter it by hand.
@@ -1098,13 +1106,19 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 
 - When a new AI (Claude, ChatGPT and others) is connected to your account, the app alerts you and you get an email.
 - The assistant never writes to a document you have open for editing and never overwrites a change someone else made in the meantime.
-- The assistant's confirmation shows the amount in the invoice currency.
+- The assistant's confirmation shows the amount in the invoice currency, exactly and without rounding. When editing an invoice it warns you if the new items will replace all existing ones, and for an import it shows the file's contents. If you like, you can expand the exact data that will be sent.
+- The assistant works only with the company you have open, and reads only contracts and attachments from the current conversation.
+- Assistant conversation history is deleted when you sign out on a phone or computer.
+- The app checks the details the AI reads from a contract. A nonsensical quantity, price, VAT rate, due date or currency is replaced with the default and marked as uncertain.
 - The “Refine dictation on the server” switch in Settings stops the dictation recording from being sent to our server. Dictation is then transcribed only on your phone or Mac.
 
 ### Small things
 
 - A document's internal note is visible to everyone with access to the document, and the app now says so.
 - An issued document can no longer be saved back as a draft by mistake.
+- If one person marks a document as paid while another changes its amount or currency, the app flags it. You save the document once you choose whether to load their version or confirm your changes.
+- After you send an export for your accountant or save it to Files, the documents are marked as exported automatically. After copying or printing, the app asks.
+- Tables in the assistant's answers are shown neatly as a list.
 - If you choose to send email without encryption, the app clearly warns that your password and emails travel over the network in readable form.
 
 ## November 2026
@@ -1735,6 +1749,7 @@ Všechno z verze Zdarma bez omezení zařízení, pro celý tým a s AI asistent
 - Neomezeně zařízení se synchronizací: iPhone, iPad, Mac, Windows i Android
 - Až 5 dalších lidí ve firmě, třeba kolega nebo účetní, s rolí úpravy nebo jen čtení. Stačí jedno předplatné vlastníka
 - AI asistent v ceně: Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní
+- Hledání cen na webu: asistent dohledá aktuální ceny, 3 hledání na fakturu v ceně
 - Kolik faktur a dokladů zbývá, vidíte v aplikaci
 - Víc AI s AI kreditem, nebo bez příplatku s vlastním klíčem Claude či OpenAI
 - Data i lokálně v zařízení
@@ -1911,6 +1926,7 @@ Do aplikace zadáváte údaje o svých odběratelích a dodavatelích, napříkl
 AI funkce jsou volitelné. Pokud je nepoužíváte, žádná data k poskytovatelům AI neodcházejí. AI asistent v aplikaci je součástí verze Pro, ve verzi Zdarma ho zpřístupní AI kredit, a připojení přes MCP je dostupné i ve verzi Zdarma.
 
 - AI asistent v Pro (Claude Haiku v ceně) a AI kredit: rozhovor a údaje, se kterými asistent pracuje, posíláme přes náš server společnosti Anthropic. Kvůli limitům evidujeme spotřebu, obsah rozhovorů neukládáme.
+- Hledání cen na webu (jen Pro): když asistent dohledává cenu na internetu, hledací dotaz sestaví AI a vyhledávání provede Anthropic v rámci zpracování rozhovoru. Nalezené výsledky jsou jen návrh.
 - AI asistent s vlastním klíčem: rozhovor a údaje, se kterými asistent pracuje, se předávají zvolenému poskytovateli AI: Anthropic (Claude), OpenAI, nebo poskytovateli, ke kterému zadáte vlastní klíč. Při použití vlastního klíče odcházejí údaje přímo z vašeho zařízení a řídí se podmínkami daného poskytovatele. Klíč ukládáme jen do Klíčenky zařízení a náš server ho nevidí.
 - Čtení dokladů pomocí AI: snímek nebo PDF dokladu odešleme přes náš server společnosti Anthropic. Ta z něj přečte údaje a výsledek použijeme jen k vyplnění výdaje, konceptu faktury (u podkladu k faktuře, třeba nabídky nebo objednávky) nebo smlouvy odběratele. Pokud služba Anthropic není dostupná, může doklad přečíst OpenAI nebo vlastní model iÚčetní na našich serverech.
 - Diktování asistentovi: řeč nejdřív přepíše rozpoznávání řeči od Applu. Pro přesnější přepis pak aplikace pošle nahrávku diktátu na náš server, kde ji přepíše model provozovaný námi, ne třetí stranou. Spolu s nahrávkou posíláme krátkou nápovědu slov (nejvýš 500 znaků), například název vaší firmy a jména odběratelů a dodavatelů, aby se správně zapsala. Nahrávku ani přepis neukládáme; evidujeme jen technické údaje (velikost nahrávky, dobu zpracování, případnou chybu). Pokud nediktujete, nic se neposílá. Odesílání vypnete v Nastavení přepínačem „Zpřesnit diktát na serveru“; diktát pak přepisuje jen vaše zařízení.
@@ -2149,7 +2165,7 @@ V aplikaci pro Mac zvolte Vydané doklady → Importovat, na iPhonu a iPadu klep
 
 AI asistent a čtení dokladů
 
-- Co umí: vystavit fakturu podle zadání, založit výdaj, přečíst účtenku nebo fakturu (foto, PDF) a odpovědět na dotazy k vašim dokladům. Každý zápis vám asistent nejdřív ukáže a uloží ho až po potvrzení.
+- Co umí: vystavit fakturu podle zadání, založit výdaj, přečíst účtenku nebo fakturu (foto, PDF) a odpovědět na dotazy k vašim dokladům. V Pro umí dohledat aktuální ceny na webu: 3 hledání na fakturu jsou v ceně, další se počítají jako další faktura a nalezené ceny jsou jen návrh. Každý zápis vám asistent nejdřív ukáže a uloží ho až po potvrzení.
 - Objem: Pro obsahuje 10 faktur a 20 dokladů na každých 30 dní od zakoupení Pro. Faktura se odečte, když ji asistent uloží, doklad, když asistent založí výdaj nebo když AI přečte účtenku. Se Sonnetem se počítá 10 kusů, vlastní model iÚčetní nic neodečítá. Rozhovor bez uložené faktury nebo dokladu objem nečerpá a nevyčerpané se nepřevádí. Aplikace ukazuje „Zbývá N faktur a M dokladů“. Když objem dojde, můžete koupit AI kredit (Malý, Střední, nebo Velký s možností chytřejšího modelu Sonnet; platí do vyčerpání), nebo zadat vlastní klíč Claude či OpenAI.
 - Kdo data zpracovává: rozhovory Anthropic (Claude), doklady Anthropic, při jeho výpadku OpenAI nebo vlastní model iÚčetní. Posílá se jen obsah rozhovoru a obrázky dokladu, nic dalšího z účtu.
 - Kontrola: AI se může splést. Před uložením zkontrolujte částku, DPH, datum a IČO dodavatele.
@@ -2506,6 +2522,12 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 
 ## Prosinec 2026
 
+### Asistent dohledá ceny na webu
+
+- V Pro umí AI asistent při přípravě faktury dohledat aktuální ceny na internetu, třeba materiálu nebo služby, kterou ještě nemáte v ceníku.
+- Na jednu fakturu jsou v ceně 3 hledání. Když jich asistent potřebuje víc, počítají se jako další faktura z objemu AI. V jednom dotazu hledá nejvýš devětkrát, pokud mu neřeknete jinak.
+- Nalezené ceny jsou jen návrh. Jestli je použijete, rozhodujete vy.
+
 ### Smlouvy odběratelů
 
 - K odběrateli uložíte smlouvu: naskenujete ji, vyfotíte nebo vyberete soubor a AI vyplní formulář. Jde to i ručně.
@@ -2547,13 +2569,19 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 
 - Když se k vašemu účtu připojí nová AI (Claude, ChatGPT a další), aplikace vás upozorní a přijde vám e-mail.
 - Asistent nezapíše nic do dokladu, který máte otevřený k úpravám, a nepřepíše změnu, kterou mezitím udělal někdo jiný.
-- Potvrzení od asistenta ukazuje částku v měně faktury.
+- Potvrzení od asistenta ukazuje částku v měně faktury, a to přesně, bez zaokrouhlení. U úpravy faktury upozorní, když nové položky nahradí všechny dosavadní, a u importu ukáže obsah souboru. Kdo chce, rozbalí si přesné údaje, které se odešlou.
+- Asistent pracuje jen s firmou, kterou máte otevřenou, a čte jen smlouvy a přílohy z aktuálního rozhovoru.
+- Historie rozhovorů s asistentem se při odhlášení z telefonu nebo počítače smaže.
+- Údaje, které AI přečte ze smlouvy, aplikace kontroluje. Nesmyslné množství, cenu, sazbu DPH, splatnost nebo měnu nahradí výchozí hodnotou a označí jako nejistou.
 - Přepínačem „Zpřesnit diktát na serveru“ v Nastavení vypnete odesílání nahrávky diktátu na náš server. Diktát pak přepisuje jen telefon nebo Mac.
 
 ### Drobnosti
 
 - Interní poznámku dokladu vidí všichni, kdo mají k dokladu přístup. Aplikace to u poznámky uvádí.
 - Vystavený doklad už nejde omylem uložit zpět jako koncept.
+- Když jeden člověk doklad uhradí a druhý mezitím změní jeho částku nebo měnu, aplikace na to upozorní. Doklad uložíte, až zvolíte, jestli načíst jeho verzi, nebo potvrdit své změny.
+- Po odeslání exportu pro účetní nebo jeho uložení do Souborů se doklady označí jako exportované samy. Po kopírování nebo tisku se aplikace zeptá.
+- Tabulky v odpovědích asistenta se zobrazují přehledně jako seznam.
 - Když v nastavení e-mailu zvolíte odesílání bez šifrování, aplikace výrazně upozorní, že heslo i e-maily jdou sítí čitelně.
 
 ## Listopad 2026

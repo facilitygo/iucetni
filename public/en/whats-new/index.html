@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>What&#x27;s new – iÚčetní</title>
-<meta name="description" content="What&#x27;s new in iÚčetní: customer contracts and invoices from them, invoices from a quote or an order, export and import in the assistant; What&#x27;s new in iÚčetní: import from Money S3 and ABRA Flexi, a new invoice overview with totals, search in line items, help in the app, alerts for new AI connections, expense rebilling, two-step sign-in, document search by date and amount, several advances per final invoice, language setting, cash register and receipts, document reading with line items and VAT rates, expenses with tax deductibility, the flat-rate tax, expense export, English and more AI apps over MCP.">
+<meta name="description" content="What&#x27;s new in iÚčetní: web price search in the assistant (Pro), customer contracts and invoices from them, invoices from a quote or an order, export and import in the assistant; What&#x27;s new in iÚčetní: import from Money S3 and ABRA Flexi, a new invoice overview with totals, search in line items, help in the app, alerts for new AI connections, expense rebilling, two-step sign-in, document search by date and amount, several advances per final invoice, language setting, cash register and receipts, document reading with line items and VAT rates, expenses with tax deductibility, the flat-rate tax, expense export, English and more AI apps over MCP.">
 <meta name="theme-color" content="#6e0a63" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#140d18" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://iucetni.com/en/whats-new/">
@@ -18,7 +18,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="iÚčetní">
 <meta property="og:title" content="What&#x27;s new – iÚčetní">
-<meta property="og:description" content="What&#x27;s new in iÚčetní: customer contracts and invoices from them, invoices from a quote or an order, export and import in the assistant; What&#x27;s new in iÚčetní: import from Money S3 and ABRA Flexi, a new invoice overview with totals, search in line items, help in the app, alerts for new AI connections, expense rebilling, two-step sign-in, document search by date and amount, several advances per final invoice, language setting, cash register and receipts, document reading with line items and VAT rates, expenses with tax deductibility, the flat-rate tax, expense export, English and more AI apps over MCP.">
+<meta property="og:description" content="What&#x27;s new in iÚčetní: web price search in the assistant (Pro), customer contracts and invoices from them, invoices from a quote or an order, export and import in the assistant; What&#x27;s new in iÚčetní: import from Money S3 and ABRA Flexi, a new invoice overview with totals, search in line items, help in the app, alerts for new AI connections, expense rebilling, two-step sign-in, document search by date and amount, several advances per final invoice, language setting, cash register and receipts, document reading with line items and VAT rates, expenses with tax deductibility, the flat-rate tax, expense export, English and more AI apps over MCP.">
 <meta property="og:url" content="https://iucetni.com/en/whats-new/">
 <meta property="og:image" content="https://iucetni.com/img/icon-512.png">
 <script>try{var t=localStorage.getItem('theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
@@ -48,6 +48,13 @@
 <p class="meta">An overview of what's new in the app and in connecting to AI. You can try the app through <a href="/en/test-access/">test access</a>.</p>
 
 <h2 id="december-2026">December 2026</h2>
+
+<h3>The assistant looks up prices on the web</h3>
+<ul>
+<li>In Pro, the AI assistant can look up current prices on the internet while preparing an invoice, for example for material or a service not yet in your price list.</li>
+<li>Each invoice includes 3 searches. If the assistant needs more, they count as another invoice from your AI allowance. It searches at most nine times per request unless you tell it otherwise.</li>
+<li>Prices it finds are only suggestions. Whether to use them is up to you.</li>
+</ul>
 
 <h3>Customer contracts</h3>
 <ul>
@@ -96,7 +103,10 @@
 <ul>
 <li>When a new AI (Claude, ChatGPT and others) is connected to your account, the app alerts you and you get an email.</li>
 <li>The assistant never writes to a document you have open for editing and never overwrites a change someone else made in the meantime.</li>
-<li>The assistant's confirmation shows the amount in the invoice currency.</li>
+<li>The assistant's confirmation shows the amount in the invoice currency, exactly and without rounding. When editing an invoice it warns you if the new items will replace all existing ones, and for an import it shows the file's contents. If you like, you can expand the exact data that will be sent.</li>
+<li>The assistant works only with the company you have open, and reads only contracts and attachments from the current conversation.</li>
+<li>Assistant conversation history is deleted when you sign out on a phone or computer.</li>
+<li>The app checks the details the AI reads from a contract. A nonsensical quantity, price, VAT rate, due date or currency is replaced with the default and marked as uncertain.</li>
 <li>The “Refine dictation on the server” switch in Settings stops the dictation recording from being sent to our server. Dictation is then transcribed only on your phone or Mac.</li>
 </ul>
 
@@ -104,6 +114,9 @@
 <ul>
 <li>A document's internal note is visible to everyone with access to the document, and the app now says so.</li>
 <li>An issued document can no longer be saved back as a draft by mistake.</li>
+<li>If one person marks a document as paid while another changes its amount or currency, the app flags it. You save the document once you choose whether to load their version or confirm your changes.</li>
+<li>After you send an export for your accountant or save it to Files, the documents are marked as exported automatically. After copying or printing, the app asks.</li>
+<li>Tables in the assistant's answers are shown neatly as a list.</li>
 <li>If you choose to send email without encryption, the app clearly warns that your password and emails travel over the network in readable form.</li>
 </ul>
 
