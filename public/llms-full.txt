@@ -798,8 +798,6 @@ Main tools exposed by the server:
 - list_catalog, create_catalog_item – price list
 - list_contracts, get_contract – customer contracts; the AI drafts an invoice from a valid contract (read only, you create and change contracts in the app)
 - list_expenses, create_expense, update_expense – expenses
-- read_receipt – read a receipt or invoice as a suggested expense
-- read_document – read an invoice basis (quote, order, note)
 - lock_invoice, split_invoice – lock or split a document
 - create_receipt – cash or card sales receipt
 - delete_draft, delete_expense – delete a draft or an expense created by AI
@@ -819,9 +817,9 @@ Main tools exposed by the server:
 
 Over MCP the AI cannot send email, delete an issued document, unlock a document, cancel a payment, pay anything or change access. Email invoices from the app, or let the AI send them through its own connected mailbox, such as namailu.cz.
 
-## Which tools send a file to another AI model
+## No AI model on the server side
 
-Only two: read_receipt (a receipt or invoice as an expense) and read_document (an invoice basis). The file is read by Claude from Anthropic; if it is unavailable, by OpenAI's GPT model as a fallback or by iÚčetní's own model (Qwen) on servers run by NEMOSERVIS Praha s.r.o. The result is only a suggestion the AI goes through with you. No other tool sends data to an AI model. lookup_ares queries the public ARES registry by company ID only.
+The iÚčetní server calls no AI model of its own for AI connected over MCP; everything is done by the AI you connect. It reads a photo or PDF of a receipt, invoice or quote in the conversation itself and creates the expense or invoice draft from it. lookup_ares queries the public ARES registry by company ID only.
 
 ## Security and control
 
@@ -2283,8 +2281,6 @@ Hlavní nástroje serveru:
 - list_catalog, create_catalog_item – ceník
 - list_contracts, get_contract – smlouvy s odběrateli, podle platné smlouvy AI připraví koncept faktury (smlouvy jen čte, zakládáte a měníte je v aplikaci)
 - list_expenses, create_expense, update_expense – výdaje
-- read_receipt – přečtení účtenky nebo faktury jako návrh výdaje
-- read_document – přečtení podkladu k faktuře (nabídka, objednávka, poznámka)
 - lock_invoice, split_invoice – zamčení a rozdělení dokladu
 - create_receipt – paragon za hotovost nebo kartu
 - delete_draft, delete_expense – smazání konceptu a výdaje založeného AI
@@ -2304,9 +2300,9 @@ Hlavní nástroje serveru:
 
 Přes MCP nejde odeslat e-mail, smazat vystavený doklad, odemknout doklad, zrušit úhradu, nic zaplatit ani změnit přístupy. Fakturu e-mailem odešlete z aplikace, nebo ji AI pošle přes vlastní připojenou schránku, třeba namailu.cz.
 
-## Které nástroje posílají soubor jinému AI modelu
+## Žádný AI model na straně serveru
 
-Jen dva: read_receipt (účtenka nebo faktura jako výdaj) a read_document (podklad k faktuře). Soubor přečte Claude od společnosti Anthropic, při jeho výpadku záložně model GPT od OpenAI nebo vlastní model iÚčetní (Qwen) na serverech provozovatele NEMOSERVIS Praha s.r.o. Výsledek je jen návrh, který s vámi AI projde. Žádný jiný nástroj data AI modelu neposílá. lookup_ares se ptá veřejného registru ARES jen podle IČO.
+Server iÚčetní pro AI připojenou přes MCP nevolá žádný vlastní AI model. Všechno dělá AI, kterou připojíte. Fotku nebo PDF účtenky, faktury či nabídky v rozhovoru přečte sama a podle nich založí výdaj nebo koncept faktury. lookup_ares se ptá veřejného registru ARES jen podle IČO.
 
 ## Bezpečnost a kontrola
 
