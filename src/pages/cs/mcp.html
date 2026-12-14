@@ -75,11 +75,30 @@ key: mcp
 <li><code>list_catalog</code>, <code>create_catalog_item</code> – ceník</li>
 <li><code>list_contracts</code>, <code>get_contract</code> – smlouvy s odběrateli, podle platné smlouvy AI připraví koncept faktury (smlouvy jen čte, zakládáte a měníte je v aplikaci)</li>
 <li><code>list_expenses</code>, <code>create_expense</code>, <code>update_expense</code> – výdaje</li>
-<li><code>read_receipt</code> – přečtení účtenky nebo faktury</li>
+<li><code>read_receipt</code> – přečtení účtenky nebo faktury jako návrh výdaje</li>
+<li><code>read_document</code> – přečtení podkladu k faktuře (nabídka, objednávka, poznámka)</li>
+<li><code>lock_invoice</code>, <code>split_invoice</code> – zamčení a rozdělení dokladu</li>
+<li><code>create_receipt</code> – paragon za hotovost nebo kartu</li>
+<li><code>delete_draft</code>, <code>delete_expense</code> – smazání konceptu a výdaje založeného AI</li>
 <li><code>export_documents</code> – export dokladů za období pro POHODU, Money S3 a ABRA Flexi (XML) nebo jako ISDOC (ZIP)</li>
 <li><code>import_preview</code>, <code>import_documents</code> – import dokladů z jiného programu, vždy nejdřív náhled a zápis až po vašem potvrzení</li>
 <li><code>list_companies</code>, <code>list_bank_accounts</code> – firmy a účty</li>
 </ul>
+
+<h2 id="co-meni">Co nástroje mění a co ne</h2>
+<ul>
+<li><code>issue_invoice</code> vystaví koncept s dalším číslem z řady. Nikam ho neposílá.</li>
+<li><code>mark_invoice_paid</code> zapíše úhradu. Nepohybuje penězi a úhradu nezruší ani nezmění.</li>
+<li><code>lock_invoice</code> doklad zamkne. Odemknout ho můžete jen vy v aplikaci.</li>
+<li><code>split_invoice</code> rozdělí doklad.</li>
+<li><code>create_receipt</code> vystaví paragon. Se zapnutou EET ho odešle do EET Finanční správy (zatím jen testovací prostředí).</li>
+<li><code>import_documents</code> ukládá až po náhledu a vašem potvrzení.</li>
+<li><code>delete_draft</code> smaže jen koncept, <code>delete_expense</code> jen výdaj, který založila AI.</li>
+</ul>
+<p>Přes MCP nejde odeslat e-mail, smazat vystavený doklad, odemknout doklad, zrušit úhradu, nic zaplatit ani změnit přístupy. Fakturu e-mailem odešlete z aplikace, nebo ji AI pošle přes vlastní připojenou schránku, třeba <a href="https://namailu.cz" rel="noopener">namailu.cz</a>.</p>
+
+<h2 id="jiny-model">Které nástroje posílají soubor jinému AI modelu</h2>
+<p>Jen dva: <code>read_receipt</code> (účtenka nebo faktura jako výdaj) a <code>read_document</code> (podklad k faktuře). Soubor přečte Claude od společnosti Anthropic, při jeho výpadku záložně model GPT od OpenAI nebo vlastní model iÚčetní (Qwen) na serverech provozovatele NEMOSERVIS Praha s.r.o. Výsledek je jen návrh, který s vámi AI projde. Žádný jiný nástroj data AI modelu neposílá. <code>lookup_ares</code> se ptá veřejného registru ARES jen podle IČO.</p>
 
 <h2 id="bezpecnost">Bezpečnost a kontrola</h2>
 <ul>
