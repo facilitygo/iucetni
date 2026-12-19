@@ -136,7 +136,7 @@
 <p>Přes MCP nejde odeslat e-mail, smazat vystavený doklad, odemknout doklad, zrušit úhradu, nic zaplatit ani změnit přístupy. Fakturu e-mailem odešlete z aplikace, nebo ji AI pošle přes vlastní připojenou schránku, třeba <a href="https://namailu.cz" rel="noopener">namailu.cz</a>.</p>
 
 <h2 id="jiny-model">Žádný AI model na straně serveru</h2>
-<p>Server iÚčetní pro AI připojenou přes MCP nevolá žádný vlastní AI model. Všechno dělá AI, kterou připojíte. Fotku nebo PDF účtenky, faktury či nabídky v rozhovoru přečte sama a podle nich založí výdaj nebo koncept faktury. <code>lookup_ares</code> se ptá veřejného registru ARES jen podle IČO.</p>
+<p>Server iÚčetní pro AI připojenou přes MCP nevolá žádný vlastní AI model. Všechno dělá AI, kterou připojíte. Fotku nebo PDF účtenky, faktury či nabídky v rozhovoru přečte sama a podle nich založí výdaj nebo koncept faktury. <code>lookup_ares</code> se ptá veřejného registru ARES jen podle IČO. U dokladů v cizí měně si nástroje pro fakturu a úhradu (<code>create_draft</code>, <code>update_invoice</code>, <code>issue_invoice</code>, <code>split_invoice</code>, <code>mark_invoice_paid</code>) můžou stáhnout kurz z cnb.cz, když ho ještě nemáme v naší denní kopii. České národní bance se posílá jen datum.</p>
 
 <h2 id="bezpecnost">Bezpečnost a kontrola</h2>
 <ul>
