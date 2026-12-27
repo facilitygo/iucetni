@@ -30,7 +30,7 @@
     <a class="brand" href="/en/" aria-label="iÚčetní – home"><img src="/img/logo.png" alt="" width="32" height="32">iÚčetní</a>
     <ul id="menu">
       <li><a href="/en/#features">Features</a></li>
-      <li><a href="/en/#use-cases">Use cases</a></li>
+      <li><a href="/en/examples/">Examples</a></li>
       <li><a href="/en/#pricing">Pricing</a></li>
       <li><a href="/en/without-the-app/">Invoicing with AI</a></li>
       <li><a href="/en/mcp/">MCP server</a></li>
@@ -116,6 +116,7 @@
 <li><code>list_catalog</code>, <code>create_catalog_item</code> – price list</li>
 <li><code>list_contracts</code>, <code>get_contract</code> – customer contracts; the AI drafts an invoice from a valid contract (read only, you create and change contracts in the app)</li>
 <li><code>list_expenses</code>, <code>create_expense</code>, <code>update_expense</code> – expenses</li>
+<li><code>request_upload</code> – a one-time link where you upload a photo or PDF of the receipt for an expense (Pro only)</li>
 <li><code>lock_invoice</code>, <code>split_invoice</code> – lock or split a document</li>
 <li><code>create_receipt</code> – cash or card sales receipt</li>
 <li><code>delete_draft</code>, <code>delete_expense</code> – delete a draft or an expense created by AI</li>
@@ -137,7 +138,7 @@
 <p>Over MCP the AI cannot send email, delete an issued document, unlock a document, cancel a payment, pay anything or change access. Email invoices from the app, or let the AI send them through its own connected mailbox, such as <a href="https://namailu.cz" rel="noopener">namailu.cz</a>.</p>
 
 <h2 id="other-model">No AI model on the server side</h2>
-<p>The iÚčetní server calls no AI model of its own for AI connected over MCP; everything is done by the AI you connect. It reads a photo or PDF of a receipt, invoice or quote in the conversation itself and creates the expense or invoice draft from it. <code>lookup_ares</code> queries the public ARES registry by company ID only. For documents in a foreign currency, the invoice and payment tools (<code>create_draft</code>, <code>update_invoice</code>, <code>issue_invoice</code>, <code>split_invoice</code>, <code>mark_invoice_paid</code>) may fetch the exchange rate from cnb.cz if it is missing from our daily copy. Only the date is sent to the Czech National Bank.</p>
+<p>The iÚčetní server calls no AI model of its own for AI connected over MCP; everything is done by the AI you connect. It reads a photo or PDF of a receipt, invoice or quote in the conversation itself and creates the expense or invoice draft from it. The tools that query the public ARES registry (<code>lookup_ares</code>, <code>create_customer</code>, <code>create_expense</code>, <code>update_expense</code>) do so by company ID only. For documents in a foreign currency, the invoice and payment tools (<code>create_draft</code>, <code>update_invoice</code>, <code>issue_invoice</code>, <code>split_invoice</code>, <code>mark_invoice_paid</code>) may fetch the exchange rate from cnb.cz if it is missing from our daily copy. Only the date is sent to the Czech National Bank.</p>
 
 <h2 id="security">Security and control</h2>
 <ul>
@@ -162,7 +163,7 @@
       </div>
       <div>
         <h4>Product</h4>
-        <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/#use-cases">Use cases</a></li><li><a href="/en/#pricing">Pricing</a></li><li><a href="/en/without-the-app/">Invoicing with AI</a></li><li><a href="/en/free-with-ai/">Free with AI</a></li><li><a href="/en/switching/">Switching from another program</a></li><li><a href="/en/contracts/">Invoicing from a contract</a></li><li><a href="/en/invoice-from-document/">Invoice from a quote</a></li><li><a href="/en/mcp/">MCP server</a></li></ul>
+        <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/examples/">Everyday examples</a></li><li><a href="/en/#pricing">Pricing</a></li><li><a href="/en/without-the-app/">Invoicing with AI</a></li><li><a href="/en/free-with-ai/">Free with AI</a></li><li><a href="/en/switching/">Switching from another program</a></li><li><a href="/en/contracts/">Invoicing from a contract</a></li><li><a href="/en/invoice-from-document/">Invoice from a quote</a></li><li><a href="/en/mcp/">MCP server</a></li></ul>
       </div>
       <div>
         <h4>Information</h4>

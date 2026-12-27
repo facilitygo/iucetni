@@ -1,6 +1,6 @@
 title: iÚčetní – invoicing and tax records for iPhone, iPad, Mac, Windows and Android
 fulltitle: 1
-description: Invoicing app for iPhone, iPad, Mac, Windows and Android, built for Czech businesses: QR payments, ISDOC e-invoices, receipts from photos, exports for accounting software and an MCP server for Claude and ChatGPT. Free with data in the cloud, hosted in the EU.
+description: Tell the AI what to invoice and check the result. Czech invoices with QR payment, receipts from photos and tax records. Free, on phone and computer.
 kind: home
 key: index
 ---
@@ -13,7 +13,7 @@ key: index
     <div>
       <span class="eyebrow">Invoicing in a conversation with AI</span>
       <h1>Just talk. <span class="grad">The AI handles your invoices.</span></h1>
-      <p class="lead">Tell Claude, ChatGPT or another AI what you need and, over MCP, it issues the invoice, emails it, sends records to your accountant and prepares your tax return figures. Nothing to learn, built for Czech legislation and <strong>free with your data in the cloud</strong>. And when you want it, there's an app for iPhone, iPad, Mac, Android, Windows and Linux, in Czech and English.</p>
+      <p class="lead">Say something like “invoice Novák for 3 hours of work and travel” and the AI prepares the invoice. It keeps an eye on who hasn't paid and gets the figures ready for your accountant and taxes. Already use Claude or ChatGPT? Connect iÚčetní to it and work right there. Nothing to learn, built for Czech legislation and <strong>free with your data in the cloud</strong>. And when you want it, there's an app for iPhone, iPad, Mac, Android, Windows and Linux, in Czech and English.</p>
       <div class="cta">
         <a class="btn btn-primary" href="/en/test-access/">Test access</a>
         <a class="btn btn-ghost" href="/en/without-the-app/">How it works</a>
@@ -65,10 +65,12 @@ key: index
     <div class="sec-head reveal">
       <span class="eyebrow">Use cases</span>
       <h2>Invoice wherever you are</h2>
-      <p class="lead">On a building site, behind a café counter, at the farm gate, or through an AI agent that handles your email. Four examples of how iÚčetní fits into an ordinary day.</p>
+      <p class="lead">On a building site, in a garden, between two cleaning jobs or behind a café counter. Six examples of how iÚčetní fits into an ordinary day.</p>
     </div>
     <div class="case-tabs reveal" role="tablist" aria-label="Use cases">
       <button class="case-tab" role="tab" id="tab-trades" aria-controls="case-trades" aria-selected="true">{{ill:i-eeba49}}Tradesperson</button>
+      <button class="case-tab" role="tab" id="tab-cleaning" aria-controls="case-cleaning" aria-selected="false">{{ill:i-smlouva}}Cleaning company</button>
+      <button class="case-tab" role="tab" id="tab-gardener" aria-controls="case-gardener" aria-selected="false">{{ill:i-zahrada}}Gardener</button>
       <button class="case-tab" role="tab" id="tab-cafe" aria-controls="case-cafe" aria-selected="false">{{ill:i-ae8825}}Café</button>
       <button class="case-tab" role="tab" id="tab-farm" aria-controls="case-farm" aria-selected="false">{{ill:i-fca9e8}}Small farmer</button>
       <button class="case-tab" role="tab" id="tab-creative" aria-controls="case-creative" aria-selected="false">{{ill:i-b83063}}Creative with an AI agent</button>
@@ -102,6 +104,58 @@ key: index
             <li class="add"><span>Travel · 38 km × CZK 12</span><b>CZK 456</b></li>
           </ul>
           <div class="mock-total"><span class="mock-qr"></span><div><small>Invoice 20260143 · Novák family</small><b>CZK 6,488</b></div><span class="mock-pill ok">Issued</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="case-cleaning" role="tabpanel" aria-labelledby="tab-cleaning" hidden>
+      <div class="case-text">
+        <div class="case-tags"><span>Office cleaning</span><span>Contract saved with the customer</span><span class="pro">AI assistant · Pro</span></div>
+        <h3>The same invoice every month. One sentence is enough.</h3>
+        <p>Hana cleans offices for several companies. Each has a contract with a fixed price and a rate for extra work. At the end of the month she used to dig out papers and copy old invoices.</p>
+        <ol class="steps">
+          <li>She photographs the contract once and saves it with the customer. The AI picks out the price, due date and rates.</li>
+          <li>At the end of the month she just says what to invoice and what was extra.</li>
+          <li>The AI prepares the invoice from the contract. Hana checks it and issues it.</li>
+          <li>Next company, next sentence. <a href="/en/contracts/">How it works</a></li>
+        </ol>
+      </div>
+      <div class="case-mock" aria-hidden="true">
+        <div class="mock-card">
+          <div class="mock-msg me">Invoice the cleaning for Kanceláře Vltava for December, plus 3 hours of window cleaning.</div>
+          <div class="mock-msg bot">Done per the contract, due in 14 days. Window cleaning is CZK 350 an hour.</div>
+          <ul class="mock-items">
+            <li class="on"><span>Office cleaning – December 2026</span><b>CZK 8,500</b></li>
+            <li class="add"><span>Window cleaning · 3 h × CZK 350</span><b>CZK 1,050</b></li>
+          </ul>
+          <div class="mock-total"><span class="mock-qr"></span><div><small>Kanceláře Vltava</small><b>CZK 9,550</b></div><span class="mock-pill ai">Draft · AI</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="case-gardener" role="tabpanel" aria-labelledby="tab-gardener" hidden>
+      <div class="case-text">
+        <div class="case-tags"><span>Gardener</span><span>Photo of a note</span><span class="pro">AI assistant · Pro</span></div>
+        <h3>He photographs a page from his notepad and has an invoice</h3>
+        <p>Martin writes his work down in pencil. At the Dvořáks' he trimmed the hedge, took away the branches and delivered bark mulch. He doesn't know offhand what mulch costs now.</p>
+        <ol class="steps">
+          <li>He photographs the page and sends it to the assistant.</li>
+          <li>The AI reads the hours and material and turns them into items.</li>
+          <li>It finds the mulch price on the internet and suggests it. Martin confirms or changes it.</li>
+          <li>He issues the invoice before leaving the gate. <a href="/en/invoice-from-document/">How it works</a></li>
+        </ol>
+      </div>
+      <div class="case-mock" aria-hidden="true">
+        <div class="mock-card">
+          <div class="mock-msg me">📎 notepad.jpg · Make an invoice from this. Find the mulch price on the web.</div>
+          <div class="mock-msg bot">A 70 l bag sells for roughly CZK 139. Shall I add it at this price?</div>
+          <div class="mock-msg me">Yes.</div>
+          <ul class="mock-items">
+            <li class="on"><span>Hedge trimming · 4 h × CZK 450</span><b>CZK 1,800</b></li>
+            <li class="on"><span>Branch removal</span><b>CZK 600</b></li>
+            <li class="add"><span>Bark mulch · 6 × CZK 139</span><b>CZK 834</b></li>
+          </ul>
+          <div class="mock-total"><span class="mock-qr"></span><div><small>Dvořák family</small><b>CZK 3,234</b></div><span class="mock-pill ai">Draft · AI</span></div>
         </div>
       </div>
     </article>
@@ -187,6 +241,7 @@ key: index
         </div>
       </div>
     </article>
+    <p style="text-align:center;margin-top:22px"><a class="btn btn-ghost" href="/en/examples/">More everyday examples</a></p>
   </div>
 </section>
 
@@ -387,7 +442,7 @@ key: index
           <li><b>Unlimited devices</b> with sync: iPhone, iPad, Mac, Windows and Android</li>
           <li><b>Up to 5 more people per company</b>, e.g. a colleague or your accountant, with edit or read-only access. The owner's subscription covers them</li>
           <li><b>AI assistant included</b>: Claude Haiku for 10 invoices and 20 receipts every 30 days</li>
-          <li><b>Web price search</b>: the assistant looks up current prices, 3 searches per invoice included</li>
+          <li><b>Web price search</b>: for when you don't know what something costs. 3 searches per invoice included</li>
           <li>The app shows how many invoices and receipts are left</li>
           <li>More AI with AI credit, or at no extra charge with your own Claude or OpenAI key</li>
           <li><b>Local data</b> on your device</li>

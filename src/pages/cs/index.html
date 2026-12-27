@@ -1,6 +1,6 @@
 title: iÚčetní – fakturace a daňová evidence pro iPhone, iPad, Mac, Windows i Android
 fulltitle: 1
-description: Aplikace pro iPhone, iPad, Mac, Windows i Android: faktury s QR Platbou a ISDOC, čtení účtenek z fotek, export do Pohody a Money, daňová evidence, MCP pro Claude a ChatGPT. Zdarma s daty v cloudu na serverech v EU.
+description: Řekněte AI, co fakturovat, a zkontrolujte výsledek. Faktury s QR Platbou, účtenky z fotek a daňová evidence. Zdarma, pro mobil i počítač.
 kind: home
 key: index
 ---
@@ -13,7 +13,7 @@ key: index
     <div>
       <span class="eyebrow">Fakturace v rozhovoru s AI</span>
       <h1>Stačí si popovídat. <span class="grad">Faktury vyřídí AI.</span></h1>
-      <p class="lead">Napíšete Claude, ChatGPT nebo jiné AI, co potřebujete, a ta přes MCP vystaví fakturu, odešle ji e-mailem, pošle podklady účetní a připraví podklady pro daňové přiznání. Nic se neučíte, vše podle české legislativy a <strong>zdarma s daty v cloudu</strong>. A když chcete, máte k tomu aplikaci pro iPhone, iPad, Mac, Android, Windows i Linux, česky i anglicky.</p>
+      <p class="lead">Řeknete třeba „vyfakturuj Novákovi 3 hodiny práce a dopravu“ a AI fakturu připraví. Pohlídá, kdo nezaplatil, a nachystá podklady pro účetní i daně. Používáte Claude nebo ChatGPT? Připojíte k nim iÚčetní a pracujete rovnou tam. Nic se neučíte, vše podle české legislativy a <strong>zdarma s daty v cloudu</strong>. A když chcete, máte k tomu aplikaci pro iPhone, iPad, Mac, Android, Windows i Linux, česky i anglicky.</p>
       <div class="cta">
         <a class="btn btn-primary" href="/testovaci-pristup/">Testovací přístup</a>
         <a class="btn btn-ghost" href="/bez-aplikace/">Jak to funguje</a>
@@ -90,10 +90,12 @@ key: index
     <div class="sec-head reveal">
       <span class="eyebrow">Příběhy z praxe</span>
       <h2>Faktura tam, kde zrovna jste</h2>
-      <p class="lead">Na stavbě, za pultem kavárny, na dvoře nebo přes AI agenta, který za vás vyřizuje poštu. Čtyři ukázky, jak iÚčetní zapadne do běžného dne.</p>
+      <p class="lead">Na stavbě, na zahradě, mezi dvěma úklidy nebo za pultem kavárny. Šest ukázek, jak iÚčetní zapadne do běžného dne.</p>
     </div>
     <div class="case-tabs reveal" role="tablist" aria-label="Příběhy">
       <button class="case-tab" role="tab" id="tab-remeslnik" aria-controls="case-remeslnik" aria-selected="true">{{ill:i-eeba49}}Řemeslník</button>
+      <button class="case-tab" role="tab" id="tab-uklid" aria-controls="case-uklid" aria-selected="false">{{ill:i-smlouva}}Úklidová firma</button>
+      <button class="case-tab" role="tab" id="tab-zahradnik" aria-controls="case-zahradnik" aria-selected="false">{{ill:i-zahrada}}Zahradník</button>
       <button class="case-tab" role="tab" id="tab-kavarna" aria-controls="case-kavarna" aria-selected="false">{{ill:i-ae8825}}Kavárna</button>
       <button class="case-tab" role="tab" id="tab-farma" aria-controls="case-farma" aria-selected="false">{{ill:i-fca9e8}}Malý farmář</button>
       <button class="case-tab" role="tab" id="tab-umelec" aria-controls="case-umelec" aria-selected="false">{{ill:i-b83063}}Kreativec s AI agentem</button>
@@ -127,6 +129,58 @@ key: index
             <li class="add"><span>Doprava · 38 km × 12 Kč</span><b>456 Kč</b></li>
           </ul>
           <div class="mock-total"><span class="mock-qr"></span><div><small>Faktura 20260143 · Novákovi</small><b>6 488 Kč</b></div><span class="mock-pill ok">Vystaveno</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="case-uklid" role="tabpanel" aria-labelledby="tab-uklid" hidden>
+      <div class="case-text">
+        <div class="case-tags"><span>Úklid kanceláří</span><span>Smlouva u odběratele</span><span class="pro">AI asistent · Pro</span></div>
+        <h3>Každý měsíc stejná faktura. Stačí jedna věta.</h3>
+        <p>Hana uklízí kanceláře pro několik firem. S každou má smlouvu s pevnou cenou a sazbou za práci navíc. Dřív na konci měsíce hledala papíry a opisovala staré faktury.</p>
+        <ol class="steps">
+          <li>Smlouvu jednou vyfotí a uloží k zákazníkovi. AI z ní vyčte cenu, splatnost i sazby.</li>
+          <li>Na konci měsíce jen řekne, za co fakturuje a co bylo navíc.</li>
+          <li>AI připraví fakturu podle smlouvy. Hana ji zkontroluje a vystaví.</li>
+          <li>Další firma, další věta. <a href="/smlouvy/">Jak to funguje</a></li>
+        </ol>
+      </div>
+      <div class="case-mock" aria-hidden="true">
+        <div class="mock-card">
+          <div class="mock-msg me">Vyfakturuj úklid pro Kanceláře Vltava za prosinec, navíc 3 hodiny mytí oken.</div>
+          <div class="mock-msg bot">Mám to podle smlouvy, splatnost 14 dní. Mytí oken počítám po 350 Kč za hodinu.</div>
+          <ul class="mock-items">
+            <li class="on"><span>Úklid kanceláří – prosinec 2026</span><b>8 500 Kč</b></li>
+            <li class="add"><span>Mytí oken · 3 h × 350 Kč</span><b>1 050 Kč</b></li>
+          </ul>
+          <div class="mock-total"><span class="mock-qr"></span><div><small>Kanceláře Vltava</small><b>9 550 Kč</b></div><span class="mock-pill ai">Koncept · AI</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="case-zahradnik" role="tabpanel" aria-labelledby="tab-zahradnik" hidden>
+      <div class="case-text">
+        <div class="case-tags"><span>Zahradník</span><span>Fotka poznámky</span><span class="pro">AI asistent · Pro</span></div>
+        <h3>Vyfotí papír z bloku a má fakturu</h3>
+        <p>Martin si práci píše tužkou do bloku. U Dvořákových stříhal živý plot, odvezl větve a dovezl mulčovací kůru. Kolik teď kůra stojí, z hlavy neví.</p>
+        <ol class="steps">
+          <li>Stránku z bloku vyfotí a pošle asistentovi.</li>
+          <li>AI přečte hodiny i materiál a udělá z nich položky.</li>
+          <li>Cenu kůry najde na internetu a navrhne ji. Martin ji potvrdí, nebo změní.</li>
+          <li>Fakturu vystaví ještě u branky. <a href="/faktura-z-dokumentu/">Jak to funguje</a></li>
+        </ol>
+      </div>
+      <div class="case-mock" aria-hidden="true">
+        <div class="mock-card">
+          <div class="mock-msg me">📎 blok.jpg · Udělej z toho fakturu. Cenu kůry najdi na webu.</div>
+          <div class="mock-msg bot">Kůra 70 l se prodává zhruba za 139 Kč za pytel. Mám ji s touto cenou přidat?</div>
+          <div class="mock-msg me">Ano.</div>
+          <ul class="mock-items">
+            <li class="on"><span>Stříhání živého plotu · 4 h × 450 Kč</span><b>1 800 Kč</b></li>
+            <li class="on"><span>Odvoz větví</span><b>600 Kč</b></li>
+            <li class="add"><span>Mulčovací kůra · 6 × 139 Kč</span><b>834 Kč</b></li>
+          </ul>
+          <div class="mock-total"><span class="mock-qr"></span><div><small>Dvořákovi</small><b>3 234 Kč</b></div><span class="mock-pill ai">Koncept · AI</span></div>
         </div>
       </div>
     </article>
@@ -212,6 +266,7 @@ key: index
         </div>
       </div>
     </article>
+    <p style="text-align:center;margin-top:22px"><a class="btn btn-ghost" href="/priklady/">Další příklady ze života</a></p>
   </div>
 </section>
 
@@ -458,7 +513,7 @@ key: index
           <li><b>Neomezeně zařízení</b> se synchronizací: iPhone, iPad, Mac, Windows i Android</li>
           <li><b>Až 5 dalších lidí ve firmě</b>, třeba kolega nebo účetní, s rolí úpravy nebo jen čtení. Stačí jedno předplatné vlastníka</li>
           <li><b>AI asistent v ceně</b>: Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní</li>
-          <li><b>Hledání cen na webu</b>: asistent dohledá aktuální ceny, 3 hledání na fakturu v ceně</li>
+          <li><b>Hledání cen na webu</b>: když nevíte, kolik co stojí. 3 hledání na fakturu v ceně</li>
           <li>Kolik faktur a dokladů zbývá, vidíte v aplikaci</li>
           <li>Víc AI s AI kreditem, nebo bez příplatku s vlastním klíčem Claude či OpenAI</li>
           <li><b>Data i lokálně</b> v zařízení</li>

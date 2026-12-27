@@ -11,7 +11,7 @@ Invoicing in a conversation with AI
 
 # Just talk. The AI handles your invoices.
 
-Tell Claude, ChatGPT or another AI what you need and, over MCP, it issues the invoice, emails it, sends records to your accountant and prepares your tax return figures. Nothing to learn, built for Czech legislation and free with your data in the cloud. And when you want it, there's an app for iPhone, iPad, Mac, Android, Windows and Linux, in Czech and English.
+Say something like “invoice Novák for 3 hours of work and travel” and the AI prepares the invoice. It keeps an eye on who hasn't paid and gets the figures ready for your accountant and taxes. Already use Claude or ChatGPT? Connect iÚčetní to it and work right there. Nothing to learn, built for Czech legislation and free with your data in the cloud. And when you want it, there's an app for iPhone, iPad, Mac, Android, Windows and Linux, in Czech and English.
 
 Test access
 How it works
@@ -65,7 +65,7 @@ Use cases
 
 ## Invoice wherever you are
 
-On a building site, behind a café counter, at the farm gate, or through an AI agent that handles your email. Four examples of how iÚčetní fits into an ordinary day.
+On a building site, in a garden, between two cleaning jobs or behind a café counter. Six examples of how iÚčetní fits into an ordinary day.
 
 Plumber iPhone · dictation AI assistant · Pro
 
@@ -77,6 +77,28 @@ Petr has just finished a bathroom for the Nováks. In the morning he bought mate
 - At the customer's he dictates what he used, how many hours he spent and how far he drove. The AI knows his usual markup from his earlier invoices.
 - The AI picks the pipe, elbows and valves from the receipt and asks about the rest: the sealant and gloves? Petr says that's everything.
 - The AI issues the invoice. Petr emails it, or shows the customer the QR code so they can pay on the spot.
+
+Office cleaning Contract saved with the customer AI assistant · Pro
+
+### The same invoice every month. One sentence is enough.
+
+Hana cleans offices for several companies. Each has a contract with a fixed price and a rate for extra work. At the end of the month she used to dig out papers and copy old invoices.
+
+- She photographs the contract once and saves it with the customer. The AI picks out the price, due date and rates.
+- At the end of the month she just says what to invoice and what was extra.
+- The AI prepares the invoice from the contract. Hana checks it and issues it.
+- Next company, next sentence. How it works
+
+Gardener Photo of a note AI assistant · Pro
+
+### He photographs a page from his notepad and has an invoice
+
+Martin writes his work down in pencil. At the Dvořáks' he trimmed the hedge, took away the branches and delivered bark mulch. He doesn't know offhand what mulch costs now.
+
+- He photographs the page and sends it to the assistant.
+- The AI reads the hours and material and turns them into items.
+- It finds the mulch price on the internet and suggests it. Martin confirms or changes it.
+- He issues the invoice before leaving the gate. How it works
 
 Café iPhone and Mac · 2 users Pro
 
@@ -110,6 +132,8 @@ Eva wrote advertising copy for Kavárna U Mostu. An AI agent in Claude handles h
 - The agent reads the email, finds the customer through the iÚčetní MCP server and prepares a draft invoice.
 - Eva approves the draft with a single word and the agent issues the invoice.
 - The agent sends the invoice from umelec-agent@namailu.cz through the namailu.cz MCP server and keeps an eye on payment.
+
+More everyday examples
 
 Made for Apple
 
@@ -302,7 +326,7 @@ Everything in Free with no device limit, for your whole team and with the in-app
 - Unlimited devices with sync: iPhone, iPad, Mac, Windows and Android
 - Up to 5 more people per company, e.g. a colleague or your accountant, with edit or read-only access. The owner's subscription covers them
 - AI assistant included: Claude Haiku for 10 invoices and 20 receipts every 30 days
-- Web price search: the assistant looks up current prices, 3 searches per invoice included
+- Web price search: for when you don't know what something costs. 3 searches per invoice included
 - The app shows how many invoices and receipts are left
 - More AI with AI credit, or at no extra charge with your own Claude or OpenAI key
 - Local data on your device
@@ -798,6 +822,7 @@ Main tools exposed by the server:
 - list_catalog, create_catalog_item – price list
 - list_contracts, get_contract – customer contracts; the AI drafts an invoice from a valid contract (read only, you create and change contracts in the app)
 - list_expenses, create_expense, update_expense – expenses
+- request_upload – a one-time link where you upload a photo or PDF of the receipt for an expense (Pro only)
 - lock_invoice, split_invoice – lock or split a document
 - create_receipt – cash or card sales receipt
 - delete_draft, delete_expense – delete a draft or an expense created by AI
@@ -819,7 +844,7 @@ Over MCP the AI cannot send email, delete an issued document, unlock a document,
 
 ## No AI model on the server side
 
-The iÚčetní server calls no AI model of its own for AI connected over MCP; everything is done by the AI you connect. It reads a photo or PDF of a receipt, invoice or quote in the conversation itself and creates the expense or invoice draft from it. lookup_ares queries the public ARES registry by company ID only. For documents in a foreign currency, the invoice and payment tools ( create_draft, update_invoice, issue_invoice, split_invoice, mark_invoice_paid) may fetch the exchange rate from cnb.cz if it is missing from our daily copy. Only the date is sent to the Czech National Bank.
+The iÚčetní server calls no AI model of its own for AI connected over MCP; everything is done by the AI you connect. It reads a photo or PDF of a receipt, invoice or quote in the conversation itself and creates the expense or invoice draft from it. The tools that query the public ARES registry ( lookup_ares, create_customer, create_expense, update_expense) do so by company ID only. For documents in a foreign currency, the invoice and payment tools ( create_draft, update_invoice, issue_invoice, split_invoice, mark_invoice_paid) may fetch the exchange rate from cnb.cz if it is missing from our daily copy. Only the date is sent to the Czech National Bank.
 
 ## Security and control
 
@@ -882,7 +907,7 @@ It's the same data everywhere. Whatever the AI creates or corrects in a conversa
 - Price list. Adds an item to your price list so you don't have to type it next time, and can tell you what you've charged whom for what.
 - Payments. Tells you who has paid, who hasn't and who is overdue. When you tell it a payment came in, it records it.
 - Email. Sends the invoice with its PDF to your client from your namailu.cz mailbox. It can also read an order that arrives there and invoice it.
-- Expenses and cash receipts. Records an expense from a photo of a receipt, and issues a receipt for a cash or card sale.
+- Expenses and cash receipts. Records an expense from a photo of a receipt (in Pro you can also upload the photo itself through a link), and issues a receipt for a cash or card sale.
 - Switching from another program. Imports your existing invoices from a Pohoda, Money S3, ABRA Flexi or ISDOC export. It shows a preview first and saves only after you confirm. See Switching from another program.
 - Records for your accountant and taxes. Sends your accountant invoices and an overview for the month, quarter or year, or prepares an export for POHODA, Money S3, ABRA Flexi or ISDOC. At year end it prepares your book of income and expenses and compares actual expenses with the flat rate.
 
@@ -1080,7 +1105,7 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 ### The assistant looks up prices on the web
 
 - In Pro, the AI assistant can look up current prices on the internet while preparing an invoice, for example for material or a service not yet in your price list.
-- Each invoice includes 3 searches. If the assistant needs more, they count as another invoice from your AI allowance. It searches at most nine times per request unless you tell it otherwise.
+- Each invoice includes 3 searches. If the assistant needs more, they count as another invoice from your AI allowance. It goes beyond 3 searches only if you ask for it, up to 9 per request.
 - Prices it finds are only suggestions. Whether to use them is up to you.
 
 ### Customer contracts
@@ -1099,6 +1124,14 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 
 - The assistant prepares an export for POHODA, Money S3, ABRA Flexi or ISDOC. You then send the file to your accountant or save it to Files.
 - Just attach a file from another program to the assistant. It shows a preview and saves the documents only after you confirm.
+
+### Invoicing through Claude and ChatGPT
+
+- For an invoice in euros or another foreign currency, the Czech National Bank rate is filled in for you. A credit note takes the rate of the original invoice.
+- In Pro you can add a photo or PDF of the receipt to an expense created through AI. The AI gives you a link where you upload the file.
+- Material bought for a particular customer can't end up on someone else's invoice by mistake.
+
+Not sure what AI could do for you? See everyday examples.
 
 ### Switching from Money and ABRA Flexi
 
@@ -1297,6 +1330,131 @@ We're happy to help you switch at support@iucetni.com.
 
 ---
 
+URL: https://iucetni.com/en/examples/
+
+Everyday examples
+
+# Sending invoices? It can be this easy.
+
+You don't need to understand accounting or learn a new program. Find a situation you know and see what you need to say. The AI prepares the invoice; you check it and confirm.
+
+## What suits you
+
+What you doStart here
+
+| Tradesperson, fitter, repairer | Job done, material for a customer, advance payment
+
+| Cleaning, maintenance, property care, rentals | Same every month
+
+| Gardener, handyman | Note on paper, unknown price
+
+| Hairdresser, café, market stall, workshop | Cash sales
+
+| Designer, developer, translator, tutor | Customer abroad, customer hasn't paid
+
+## The job is done and I want the invoice off my mind
+
+You're sitting in the car outside the customer's house. By evening you'd forget half of it, so you say it now.
+
+Invoice Novák for the boiler repair, 3 hours at 650 and 400 for travel.
+
+Boiler repair 3 h × CZK 650 and travel CZK 400, CZK 2,350 in total, due in 14 days. Shall I prepare the draft?
+
+The invoice has a QR code. The customer scans it with their banking app and can pay on the spot.
+
+## I have it written on a piece of paper
+
+Do you note hours and material in a notepad? Take a photo of the page. The AI reads handwriting too, turns it into invoice items and asks about anything it can't read.
+
+📎 notepad photo · Make an invoice for the Dvořáks from this.
+
+I can read: hedge trimming 4 h, branch removal 1×. There's no price for the removal. How much do you charge?
+
+It works the same with a quote, an order or a timesheet. Invoice from a document
+
+## I invoice almost the same thing every month
+
+Cleaning, maintenance, rent, a retainer. Save the contract with the customer once. Then just say the month and any extras.
+
+Invoice the cleaning for Kanceláře Vltava for December, plus 3 hours of windows.
+
+Per the contract: December cleaning CZK 8,500, window cleaning 3 h × CZK 350. CZK 9,550 in total, due in 14 days.
+
+Invoicing from a contract. No contract? Just say “same as last month” and the AI starts from the last invoice.
+
+## I bought material and want it back on the invoice
+
+Take a photo of the receipt. It's saved as an expense and you choose what the customer pays for: everything or only some items, with a markup if you like.
+
+From today's receipt, put the pipes and valves on Novák's invoice, 15% markup.
+
+Pipes CZK 1,140 and valves CZK 418, CZK 1,791.70 in total with the 15% markup. Shall I add them to Novák's open draft?
+
+The expense then shows that it has been invoiced. Nothing gets forgotten and nothing is charged twice.
+
+## I don't know what it costs now
+
+Supplied something that isn't in your price list? The assistant in the app checks current prices on the internet and suggests an amount. Whether you use it is up to you.
+
+Add 6 bags of bark mulch, find the price on the web.
+
+A 70 l bag sells for roughly CZK 139. That's CZK 834 for 6 bags. Shall I add them at this price?
+
+Price search is part of Pro.
+
+## I want an advance payment
+
+Before a bigger job, send an advance invoice. When you finish, issue the final one and the advance already paid is deducted.
+
+The Svobodas' kitchen is done, 80,000. They've already paid the 30,000 advance.
+
+An invoice for CZK 80,000 with the CZK 30,000 advance deducted. CZK 50,000 left to pay. Shall I prepare the draft?
+
+## A customer hasn't paid
+
+The app shows at a glance how much money you're waiting for and what's overdue. Or just ask, and the AI will suggest a polite reminder.
+
+Who hasn't paid me yet?
+
+You're waiting for 3 invoices, CZK 48,300 in total. One is 9 days overdue. Shall I write a reminder for it?
+
+Send the text from your own email. If your AI is connected to your mailbox too, it sends it once you approve.
+
+## I sell for cash or by card
+
+At a stall or in a workshop, tap items from your price list and the receipt is done. In the evening you see how much you took. If a customer remembers they need a company invoice, you make it from the receipt.
+
+## I invoice abroad in euros
+
+Choose the currency and the Czech National Bank rate is filled in for you. Nothing to look up or convert.
+
+Invoice for Studio Berlin, website translation, 600 euros.
+
+Website translation EUR 600, I'll fill in the CNB rate. Shall I prepare the draft?
+
+## My accountant wants the paperwork
+
+Instead of a box of receipts, they get a file they can load into their program: POHODA, Money S3 or ABRA Flexi. In Pro you can invite them straight into your company and they open the documents themselves.
+
+Prepare everything for December for my accountant, for Pohoda.
+
+The POHODA file with your December documents is ready. You can send it to your accountant.
+
+## What it costs
+
+Invoices are free, with no limit on their number. You can issue them yourself on one device, without AI. With AI you have a choice:
+
+- Already use Claude or ChatGPT? Connect iÚčetní to it, free of charge from us. How to do it
+- Want AI right in the app? The assistant is part of Pro for CZK 99 a month, with the first 7 days free. Without Pro you can try it to a limited extent or buy AI credit. Pricing
+
+The AI only ever prepares a suggestion. You check it, and the assistant in the app saves nothing without your consent. Names and amounts on this page are examples only.
+
+Try iÚčetní
+
+Is your situation different? Write to support@iucetni.com and we'll help.
+
+---
+
 URL: https://iucetni.com/en/contracts/
 
 Use case · customer contracts
@@ -1476,7 +1634,7 @@ Fakturace v rozhovoru s AI
 
 # Stačí si popovídat. Faktury vyřídí AI.
 
-Napíšete Claude, ChatGPT nebo jiné AI, co potřebujete, a ta přes MCP vystaví fakturu, odešle ji e-mailem, pošle podklady účetní a připraví podklady pro daňové přiznání. Nic se neučíte, vše podle české legislativy a zdarma s daty v cloudu. A když chcete, máte k tomu aplikaci pro iPhone, iPad, Mac, Android, Windows i Linux, česky i anglicky.
+Řeknete třeba „vyfakturuj Novákovi 3 hodiny práce a dopravu“ a AI fakturu připraví. Pohlídá, kdo nezaplatil, a nachystá podklady pro účetní i daně. Používáte Claude nebo ChatGPT? Připojíte k nim iÚčetní a pracujete rovnou tam. Nic se neučíte, vše podle české legislativy a zdarma s daty v cloudu. A když chcete, máte k tomu aplikaci pro iPhone, iPad, Mac, Android, Windows i Linux, česky i anglicky.
 
 Testovací přístup
 Jak to funguje
@@ -1530,7 +1688,7 @@ Příběhy z praxe
 
 ## Faktura tam, kde zrovna jste
 
-Na stavbě, za pultem kavárny, na dvoře nebo přes AI agenta, který za vás vyřizuje poštu. Čtyři ukázky, jak iÚčetní zapadne do běžného dne.
+Na stavbě, na zahradě, mezi dvěma úklidy nebo za pultem kavárny. Šest ukázek, jak iÚčetní zapadne do běžného dne.
 
 Instalatér iPhone · diktování AI asistent · Pro
 
@@ -1542,6 +1700,28 @@ Petr dokončil koupelnu u Novákových. Ráno nakoupil ve velkoobchodu materiál
 - U zákazníka nadiktuje, co použil, kolik hodin tu byl a kolik najel. Obvyklou marži AI zná z jeho dřívějších faktur.
 - AI vybere z dokladu trubku, kolena a ventily a doptá se na zbytek: silikon a rukavice? Petr odpoví, že to je vše.
 - AI fakturu vystaví. Petr ji pošle e-mailem, nebo zákazníkovi ukáže QR kód a ten zaplatí hned.
+
+Úklid kanceláří Smlouva u odběratele AI asistent · Pro
+
+### Každý měsíc stejná faktura. Stačí jedna věta.
+
+Hana uklízí kanceláře pro několik firem. S každou má smlouvu s pevnou cenou a sazbou za práci navíc. Dřív na konci měsíce hledala papíry a opisovala staré faktury.
+
+- Smlouvu jednou vyfotí a uloží k zákazníkovi. AI z ní vyčte cenu, splatnost i sazby.
+- Na konci měsíce jen řekne, za co fakturuje a co bylo navíc.
+- AI připraví fakturu podle smlouvy. Hana ji zkontroluje a vystaví.
+- Další firma, další věta. Jak to funguje
+
+Zahradník Fotka poznámky AI asistent · Pro
+
+### Vyfotí papír z bloku a má fakturu
+
+Martin si práci píše tužkou do bloku. U Dvořákových stříhal živý plot, odvezl větve a dovezl mulčovací kůru. Kolik teď kůra stojí, z hlavy neví.
+
+- Stránku z bloku vyfotí a pošle asistentovi.
+- AI přečte hodiny i materiál a udělá z nich položky.
+- Cenu kůry najde na internetu a navrhne ji. Martin ji potvrdí, nebo změní.
+- Fakturu vystaví ještě u branky. Jak to funguje
 
 Kavárna iPhone a Mac · 2 uživatelé Pro
 
@@ -1575,6 +1755,8 @@ Eva napsala pro Kavárnu U Mostu reklamní text. Poštu za ni vyřizuje AI agent
 - Agent e-mail přečte, přes MCP iÚčetní najde odběratele a připraví koncept faktury.
 - Eva koncept jedním slovem schválí a agent fakturu vystaví.
 - Agent fakturu odešle z umelec-agent@namailu.cz přes MCP server namailu.cz a pohlídá úhradu.
+
+Další příklady ze života
 
 Pro Apple
 
@@ -1767,7 +1949,7 @@ Všechno z verze Zdarma bez omezení zařízení, pro celý tým a s AI asistent
 - Neomezeně zařízení se synchronizací: iPhone, iPad, Mac, Windows i Android
 - Až 5 dalších lidí ve firmě, třeba kolega nebo účetní, s rolí úpravy nebo jen čtení. Stačí jedno předplatné vlastníka
 - AI asistent v ceně: Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní
-- Hledání cen na webu: asistent dohledá aktuální ceny, 3 hledání na fakturu v ceně
+- Hledání cen na webu: když nevíte, kolik co stojí. 3 hledání na fakturu v ceně
 - Kolik faktur a dokladů zbývá, vidíte v aplikaci
 - Víc AI s AI kreditem, nebo bez příplatku s vlastním klíčem Claude či OpenAI
 - Data i lokálně v zařízení
@@ -2281,6 +2463,7 @@ Hlavní nástroje serveru:
 - list_catalog, create_catalog_item – ceník
 - list_contracts, get_contract – smlouvy s odběrateli, podle platné smlouvy AI připraví koncept faktury (smlouvy jen čte, zakládáte a měníte je v aplikaci)
 - list_expenses, create_expense, update_expense – výdaje
+- request_upload – jednorázový odkaz, přes který k výdaji nahrajete fotku nebo PDF účtenky (jen Pro)
 - lock_invoice, split_invoice – zamčení a rozdělení dokladu
 - create_receipt – paragon za hotovost nebo kartu
 - delete_draft, delete_expense – smazání konceptu a výdaje založeného AI
@@ -2302,7 +2485,7 @@ Přes MCP nejde odeslat e-mail, smazat vystavený doklad, odemknout doklad, zru�
 
 ## Žádný AI model na straně serveru
 
-Server iÚčetní pro AI připojenou přes MCP nevolá žádný vlastní AI model. Všechno dělá AI, kterou připojíte. Fotku nebo PDF účtenky, faktury či nabídky v rozhovoru přečte sama a podle nich založí výdaj nebo koncept faktury. lookup_ares se ptá veřejného registru ARES jen podle IČO. U dokladů v cizí měně si nástroje pro fakturu a úhradu ( create_draft, update_invoice, issue_invoice, split_invoice, mark_invoice_paid) můžou stáhnout kurz z cnb.cz, když ho ještě nemáme v naší denní kopii. České národní bance se posílá jen datum.
+Server iÚčetní pro AI připojenou přes MCP nevolá žádný vlastní AI model. Všechno dělá AI, kterou připojíte. Fotku nebo PDF účtenky, faktury či nabídky v rozhovoru přečte sama a podle nich založí výdaj nebo koncept faktury. Veřejného registru ARES se nástroje ( lookup_ares, create_customer, create_expense, update_expense) ptají jen podle IČO. U dokladů v cizí měně si nástroje pro fakturu a úhradu ( create_draft, update_invoice, issue_invoice, split_invoice, mark_invoice_paid) můžou stáhnout kurz z cnb.cz, když ho ještě nemáme v naší denní kopii. České národní bance se posílá jen datum.
 
 ## Bezpečnost a kontrola
 
@@ -2363,7 +2546,7 @@ Všude jsou stejná data. Co AI v rozhovoru vytvoří nebo opraví, uvidí v apl
 - Ceník. Přidá položku do ceníku, ať ji příště nemusíte vypisovat. Umí říct, za kolik jste co komu fakturovali.
 - Úhrady. Řekne, kdo zaplatil, kdo ne a kdo je po splatnosti. Když mu napíšete, že platba přišla, zapíše úhradu.
 - Odeslání e-mailem. Přes schránku na namailu.cz pošle fakturu klientovi i s PDF. Umí přečíst objednávku, která do schránky přijde, a připravit podle ní fakturu.
-- Výdaje a paragony. Z fotky účtenky zapíše výdaj, při prodeji za hotovost nebo kartou vystaví paragon.
+- Výdaje a paragony. Z fotky účtenky zapíše výdaj (v Pro k němu přes odkaz nahrajete i samotnou fotku), při prodeji za hotovost nebo kartou vystaví paragon.
 - Přechod z jiného programu. Načte vaše dosavadní faktury z exportu Pohody, Money S3, ABRA Flexi nebo ISDOC. Nejdřív ukáže náhled, uloží až po vašem potvrzení. Viz Přechod z jiného programu.
 - Podklady pro účetní a daně. Pošle účetní faktury a přehled za měsíc, čtvrtletí nebo rok, nebo jí připraví export pro POHODU, Money S3, ABRA Flexi či ISDOC. Na konci roku připraví knihu příjmů a výdajů a porovná skutečné výdaje s paušálem.
 
@@ -2561,7 +2744,7 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 ### Asistent dohledá ceny na webu
 
 - V Pro umí AI asistent při přípravě faktury dohledat aktuální ceny na internetu, třeba materiálu nebo služby, kterou ještě nemáte v ceníku.
-- Na jednu fakturu jsou v ceně 3 hledání. Když jich asistent potřebuje víc, počítají se jako další faktura z objemu AI. V jednom dotazu hledá nejvýš devětkrát, pokud mu neřeknete jinak.
+- Na jednu fakturu jsou v ceně 3 hledání. Když jich asistent potřebuje víc, počítají se jako další faktura z objemu AI. Víc než 3 hledání udělá, jen když si o ně řeknete, a to nejvýš 9 v jednom dotazu.
 - Nalezené ceny jsou jen návrh. Jestli je použijete, rozhodujete vy.
 
 ### Smlouvy odběratelů
@@ -2580,6 +2763,14 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 
 - Asistent připraví export dokladů pro POHODU, Money S3, ABRA Flexi nebo ISDOC. Soubor pak pošlete účetní nebo uložíte do Souborů.
 - Soubor z jiného programu stačí asistentovi přiložit. Ukáže náhled a doklady uloží až po vašem potvrzení.
+
+### Fakturace přes Claude a ChatGPT
+
+- U faktury v eurech nebo jiné cizí měně se kurz České národní banky doplní sám. Opravný doklad převezme kurz původní faktury.
+- V Pro k výdaji založenému přes AI přidáte i fotku nebo PDF účtenky. AI vám dá odkaz, přes který soubor nahrajete.
+- Materiál koupený pro konkrétního zákazníka se nedostane omylem na fakturu někomu jinému.
+
+Nevíte, k čemu by se vám AI hodila? Podívejte se na příklady ze života.
 
 ### Přechod z Money a ABRA Flexi
 
@@ -2775,6 +2966,131 @@ Zvládne to i AI. Soubor můžete přiložit asistentovi v aplikaci. Máte-li i�
 - Na přechod stačí verze Zdarma. Nemá limit počtu faktur.
 
 S přechodem vám rádi pomůžeme na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/priklady/
+
+Příklady ze života
+
+# Faktura může být takhle snadná.
+
+Nemusíte rozumět účetnictví ani se učit nový program. Najděte situaci, kterou znáte, a podívejte se, co stačí říct. AI fakturu připraví, vy ji zkontrolujete a potvrdíte.
+
+## Co se hodí právě vám
+
+Čím se živíteZačněte tady
+
+| Řemeslník, montér, opravář | Hotová zakázka, materiál pro zákazníka, záloha předem
+
+| Úklid, údržba, správa domů, pronájem | Každý měsíc totéž
+
+| Zahradník, hodinový manžel | Poznámka na papíře, nevím cenu
+
+| Kadeřnice, kavárna, stánek, dílna | Prodej za hotové
+
+| Grafik, programátor, překladatel, lektor | Zákazník z ciziny, zákazník neplatí
+
+## Zakázka je hotová a chci mít fakturu z krku
+
+Sedíte v autě před domem zákazníka. Večer už byste půlku zapomněli, tak to řeknete hned.
+
+Vyfakturuj Novákovi opravu kotle, 3 hodiny po 650 a dopravu 400.
+
+Oprava kotle 3 h × 650 Kč a doprava 400 Kč, celkem 2 350 Kč se splatností 14 dní. Mám připravit koncept?
+
+Na faktuře je QR kód. Zákazník ho naskenuje v bankovní aplikaci a zaplatí třeba na místě.
+
+## Mám to napsané na kusu papíru
+
+Hodiny a materiál si píšete do bloku? Stránku vyfoťte. AI přečte i ruční písmo, udělá z ní položky faktury a zeptá se na to, co nepřečte.
+
+📎 fotka z bloku · Udělej z toho fakturu pro Dvořákovy.
+
+Čtu: stříhání živého plotu 4 h, odvoz větví 1×. U odvozu nevidím cenu. Kolik si účtujete?
+
+Stejně to jde z nabídky, objednávky nebo výkazu hodin. Jak na fakturu z dokumentu
+
+## Každý měsíc fakturuju skoro totéž
+
+Úklid, údržba, nájem, paušál. Smlouvu uložíte k zákazníkovi jednou. Pak už jen řeknete měsíc a co bylo navíc.
+
+Vyfakturuj úklid pro Kanceláře Vltava za prosinec, navíc 3 hodiny oken.
+
+Podle smlouvy: úklid za prosinec 8 500 Kč, mytí oken 3 h × 350 Kč. Celkem 9 550 Kč, splatnost 14 dní.
+
+Jak na fakturaci podle smlouvy. Nemáte smlouvu? Stačí říct „stejně jako minulý měsíc“ a AI vyjde z poslední faktury.
+
+## Koupil jsem materiál a chci ho zpátky na faktuře
+
+Účtenku ze stavebnin vyfotíte. Uloží se jako výdaj a vy vyberete, co z ní zaplatí zákazník: všechno, nebo jen některé položky, i s přirážkou.
+
+Z dnešní účtenky dej Novákovi na fakturu trubky a ventily, přirážka 15 %.
+
+Trubky 1 140 Kč a ventily 418 Kč, s přirážkou 15 % celkem 1 791,70 Kč. Přidám je do rozpracované faktury pro Nováka?
+
+U výdaje pak vidíte, že už je vyfakturovaný. Nic nezapomenete a nic nenaúčtujete dvakrát.
+
+## Nevím, kolik to teď stojí
+
+Dodali jste něco, co nemáte v ceníku? Asistent v aplikaci se podívá na aktuální ceny na internetu a navrhne částku. Jestli ji použijete, je na vás.
+
+Přidej 6 pytlů mulčovací kůry, cenu najdi na webu.
+
+Pytel 70 l se prodává zhruba za 139 Kč. Za 6 pytlů je to 834 Kč. Mám je s touto cenou přidat?
+
+Hledání cen je součástí Pro.
+
+## Chci zálohu předem
+
+Před větší zakázkou pošlete zálohovou fakturu. Po dokončení vystavíte konečnou a zaplacená záloha se na ní odečte.
+
+Kuchyň u Svobodových je hotová za 80 000. Zálohu 30 000 už zaplatili.
+
+Faktura na 80 000 Kč s odečtenou zálohou 30 000 Kč. K úhradě zbývá 50 000 Kč. Mám připravit koncept?
+
+## Zákazník neplatí
+
+V aplikaci hned vidíte, kolik peněz čeká a co je po splatnosti. Nebo se zeptáte a AI vám rovnou navrhne slušnou připomínku.
+
+Kdo mi ještě nezaplatil?
+
+Čekáte na 3 faktury za 48 300 Kč. Jedna je 9 dní po splatnosti. Mám k ní napsat připomínku?
+
+Text pošlete ze svého e-mailu. Když máte k AI připojenou i poštu, po vašem schválení ho odešle sama.
+
+## Prodávám za hotové nebo na kartu
+
+Na stánku nebo v dílně klepnete na položky z ceníku a paragon je hotový. Večer vidíte, kolik jste utržili. Když si zákazník vzpomene, že chce fakturu na firmu, uděláte ji z paragonu.
+
+## Fakturuju do zahraničí v eurech
+
+Vyberete měnu a kurz České národní banky se doplní sám. Nic nehledáte ani nepřepočítáváte.
+
+Faktura pro Studio Berlin, překlad webu, 600 eur.
+
+Překlad webu 600 EUR, kurz doplním podle ČNB. Mám připravit koncept?
+
+## Účetní chce podklady
+
+Místo krabice účtenek dostane soubor, který načte do svého programu: POHODA, Money S3 nebo ABRA Flexi. V Pro ji můžete pozvat přímo do firmy a doklady si otevře sama.
+
+Připrav účetní všechno za prosinec do Pohody.
+
+Mám připravený soubor pro POHODU s doklady za prosinec. Můžete ho poslat účetní.
+
+## Kolik to stojí
+
+Faktury jsou zdarma a bez omezení počtu. Na jednom zařízení je vystavíte sami, bez AI. S AI máte na výběr:
+
+- Už používáte Claude nebo ChatGPT? Připojte k nim iÚčetní, od nás zdarma. Jak na to
+- Chcete AI rovnou v aplikaci? Asistent je v Pro za 99 Kč měsíčně, prvních 7 dní zdarma. Bez Pro si ho vyzkoušíte v omezeném rozsahu nebo si dokoupíte AI kredit. Ceník
+
+AI vždy připraví jen návrh. Zkontrolujete ho a bez vašeho souhlasu asistent v aplikaci nic neuloží. Jména a částky na této stránce jsou jen ukázky.
+
+Vyzkoušet iÚčetní
+
+Máte jinou situaci? Napište nám na support@iucetni.com, poradíme.
 
 ---
 

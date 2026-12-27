@@ -30,7 +30,7 @@
     <a class="brand" href="/" aria-label="iÚčetní – úvod"><img src="/img/logo.png" alt="" width="32" height="32">iÚčetní</a>
     <ul id="menu">
       <li><a href="/#funkce">Funkce</a></li>
-      <li><a href="/#pribehy">Příběhy</a></li>
+      <li><a href="/priklady/">Příklady</a></li>
       <li><a href="/#cenik">Ceník</a></li>
       <li><a href="/bez-aplikace/">Fakturace s AI</a></li>
       <li><a href="/mcp/">MCP server</a></li>
@@ -115,6 +115,7 @@
 <li><code>list_catalog</code>, <code>create_catalog_item</code> – ceník</li>
 <li><code>list_contracts</code>, <code>get_contract</code> – smlouvy s odběrateli, podle platné smlouvy AI připraví koncept faktury (smlouvy jen čte, zakládáte a měníte je v aplikaci)</li>
 <li><code>list_expenses</code>, <code>create_expense</code>, <code>update_expense</code> – výdaje</li>
+<li><code>request_upload</code> – jednorázový odkaz, přes který k výdaji nahrajete fotku nebo PDF účtenky (jen Pro)</li>
 <li><code>lock_invoice</code>, <code>split_invoice</code> – zamčení a rozdělení dokladu</li>
 <li><code>create_receipt</code> – paragon za hotovost nebo kartu</li>
 <li><code>delete_draft</code>, <code>delete_expense</code> – smazání konceptu a výdaje založeného AI</li>
@@ -136,7 +137,7 @@
 <p>Přes MCP nejde odeslat e-mail, smazat vystavený doklad, odemknout doklad, zrušit úhradu, nic zaplatit ani změnit přístupy. Fakturu e-mailem odešlete z aplikace, nebo ji AI pošle přes vlastní připojenou schránku, třeba <a href="https://namailu.cz" rel="noopener">namailu.cz</a>.</p>
 
 <h2 id="jiny-model">Žádný AI model na straně serveru</h2>
-<p>Server iÚčetní pro AI připojenou přes MCP nevolá žádný vlastní AI model. Všechno dělá AI, kterou připojíte. Fotku nebo PDF účtenky, faktury či nabídky v rozhovoru přečte sama a podle nich založí výdaj nebo koncept faktury. <code>lookup_ares</code> se ptá veřejného registru ARES jen podle IČO. U dokladů v cizí měně si nástroje pro fakturu a úhradu (<code>create_draft</code>, <code>update_invoice</code>, <code>issue_invoice</code>, <code>split_invoice</code>, <code>mark_invoice_paid</code>) můžou stáhnout kurz z cnb.cz, když ho ještě nemáme v naší denní kopii. České národní bance se posílá jen datum.</p>
+<p>Server iÚčetní pro AI připojenou přes MCP nevolá žádný vlastní AI model. Všechno dělá AI, kterou připojíte. Fotku nebo PDF účtenky, faktury či nabídky v rozhovoru přečte sama a podle nich založí výdaj nebo koncept faktury. Veřejného registru ARES se nástroje (<code>lookup_ares</code>, <code>create_customer</code>, <code>create_expense</code>, <code>update_expense</code>) ptají jen podle IČO. U dokladů v cizí měně si nástroje pro fakturu a úhradu (<code>create_draft</code>, <code>update_invoice</code>, <code>issue_invoice</code>, <code>split_invoice</code>, <code>mark_invoice_paid</code>) můžou stáhnout kurz z cnb.cz, když ho ještě nemáme v naší denní kopii. České národní bance se posílá jen datum.</p>
 
 <h2 id="bezpecnost">Bezpečnost a kontrola</h2>
 <ul>
@@ -159,7 +160,7 @@
       </div>
       <div>
         <h4>Aplikace</h4>
-        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/#pribehy">Příběhy</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/smlouvy/">Fakturace podle smlouvy</a></li><li><a href="/faktura-z-dokumentu/">Faktura z nabídky</a></li><li><a href="/mcp/">MCP server</a></li></ul>
+        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/priklady/">Příklady ze života</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/smlouvy/">Fakturace podle smlouvy</a></li><li><a href="/faktura-z-dokumentu/">Faktura z nabídky</a></li><li><a href="/mcp/">MCP server</a></li></ul>
       </div>
       <div>
         <h4>Informace</h4>
