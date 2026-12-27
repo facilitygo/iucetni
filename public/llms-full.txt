@@ -241,7 +241,7 @@ A complete office
 - Apple Mail and Thunderbird
 - Custom columns in the document list
 
-### Windows and Android
+### Windows, Android and Linux
 
 Invoicing on your PC and Android phone
 
@@ -323,7 +323,7 @@ or CZK 749 a year save 37%
 Everything in Free with no device limit, for your whole team and with the in-app AI assistant.
 
 - Everything in Free
-- Unlimited devices with sync: iPhone, iPad, Mac, Windows and Android
+- Unlimited devices with sync: iPhone, iPad, Mac, Windows, Android and Linux
 - Up to 5 more people per company, e.g. a colleague or your accountant, with edit or read-only access. The owner's subscription covers them
 - AI assistant included: Claude Haiku for 10 invoices and 20 receipts every 30 days
 - Web price search: for when you don't know what something costs. 3 searches per invoice included
@@ -332,7 +332,7 @@ Everything in Free with no device limit, for your whole team and with the in-app
 - Local data on your device
 - 7-day free trial
 
-The yearly plan works out at CZK 62 a month. The subscription is billed through your Apple ID and renews automatically until you cancel it. AI with your own key and AI apps connected over MCP are paid to their provider. See the Terms of Use.
+The yearly plan works out at CZK 62 a month. You buy the subscription in the app on iPhone, iPad or Mac through your Apple ID and it applies to your whole account, including Windows, Android and Linux. It renews automatically until you cancel it. AI with your own key and AI apps connected over MCP are paid to their provider. See the Terms of Use.
 
 ### AI credit
 
@@ -397,7 +397,7 @@ On one device, invoicing and tax records with data in the cloud are free, includ
 
 Can I use iÚčetní on several devices or with a colleague?
 
-Yes, with Pro. The Free plan is for one user on one device. To switch to another device, sign out on the original one. Claude or ChatGPT connected over MCP doesn't count towards the limit. With Pro you get iPhone, iPad, Mac, Windows and Android with the same data, and you can invite up to 5 more people to your company, such as a colleague or your accountant, with edit or read-only access. The company owner's subscription covers them too, and their AI use is drawn from the owner's allowance.
+Yes, with Pro. The Free plan is for one user on one device. To switch to another device, sign out on the original one. Claude or ChatGPT connected over MCP doesn't count towards the limit. With Pro you get iPhone, iPad, Mac, Windows, Android and Linux with the same data, and you can invite up to 5 more people to your company, such as a colleague or your accountant, with edit or read-only access. The company owner's subscription covers them too, and their AI use is drawn from the owner's allowance.
 
 Where is my data stored?
 
@@ -446,7 +446,7 @@ Legal
 
 # Privacy Policy
 
-Privacy Policy of the iÚčetní app, MCP server and iucetni.com website · effective 7 November 2026
+Privacy Policy of the iÚčetní app, MCP server and iucetni.com website · effective 7 November 2026, updated 27 December 2026
 
 In short: We store your data on servers in the European Union and never sell it. The app has no ads and does not track you across apps or websites. We use what you enter into iÚčetní only to make the service work. You can export or delete it at any time.
 
@@ -494,7 +494,7 @@ AI features are optional. If you don't use them, no data is sent to AI providers
 - Web price search (Pro only): when the assistant looks up a price on the internet, the AI composes the search query and Anthropic runs the search as part of processing the conversation. Results are only suggestions.
 - AI assistant with your own key: the conversation and the data the assistant works with are sent to the AI provider you choose: Anthropic (Claude), OpenAI, or a provider whose key you enter. With your own key, data goes directly from your device and is subject to that provider's terms. The key is stored only in the device Keychain and our server never sees it.
 - AI receipt reading: the image or PDF of a document is sent via our server to Anthropic, which extracts its details. The result is used only to fill in the expense, an invoice draft (for an invoice basis such as a quote or an order) or a customer contract. If Anthropic's service is unavailable, the document may be read by OpenAI or by iÚčetní's own model on our servers.
-- Dictating to the assistant: speech is first transcribed by Apple speech recognition. For a more accurate transcript, the app then sends the dictation recording to our server, where it is transcribed by a model we run ourselves, not by a third party. Along with the recording we send a short word hint (up to 500 characters), such as your company name and the names of customers and suppliers, so they are spelled correctly. We do not store the recording or the transcript; we keep only technical data (recording size, processing time, any error). If you do not dictate, nothing is sent. You can turn sending off in Settings with the “Refine dictation on the server” switch; dictation is then transcribed only on your device.
+- Dictating to the assistant: on iPhone, iPad and Mac, speech is first transcribed by Apple speech recognition. On Windows it is transcribed only by our server. To transcribe it or make the transcript more accurate, the app sends the dictation recording to our server, where it is transcribed by a model we run ourselves, not by a third party. Along with the recording we send a short word hint (up to 500 characters), such as your company name and the names of customers and suppliers, so they are spelled correctly. We do not store the recording or the transcript; we keep only technical data (recording size, processing time, any error). If you do not dictate, nothing is sent. You can turn sending off in Settings with the “Refine dictation on the server” switch; dictation is then transcribed only on your device.
 - Trial AI in the app (also in the Free plan): provided by us. Requests are processed by our server, possibly together with an AI provider we have a contract with. We keep request counts for usage limits, but we do not store conversation content.
 - MCP connections: when you connect iÚčetní to Claude, ChatGPT or another client and authorize it (OAuth) or give it an AI key, that client receives only the data its AI requests while you use it. You can revoke access at any time in Settings → AI keys.
 
@@ -559,15 +559,15 @@ Legal
 
 # Terms of Use
 
-Terms of Use of the iÚčetní app and related services · effective 7 November 2026
+Terms of Use of the iÚčetní app and related services · effective 7 November 2026, updated 27 December 2026
 
 This is an English translation. If it differs from the Czech version, the Czech version prevails.
 
 ## 1. Introduction
 
-These terms govern the use of the iÚčetní app for iPhone, iPad and Mac and related services: the api.iucetni.com server, the mcp.iucetni.com MCP server for AI clients and the iucetni.com website. The provider is NEMOSERVIS Praha s.r.o., Company ID 26122375, registered office Tenisová 956/13, Hostivař, 102 00 Prague 10, Czech Republic, registered in the Commercial Register kept by the Municipal Court in Prague, section C, file 72067. Contact address: Belgická 23, 120 00 Prague 2, email support@iucetni.com (“we”).
+These terms govern the use of the iÚčetní app for iPhone, iPad, Mac, Android, Windows and Linux and related services: the api.iucetni.com server, the mcp.iucetni.com MCP server for AI clients and the iucetni.com website. The provider is NEMOSERVIS Praha s.r.o., Company ID 26122375, registered office Tenisová 956/13, Hostivař, 102 00 Prague 10, Czech Republic, registered in the Commercial Register kept by the Municipal Court in Prague, section C, file 72067. Contact address: Belgická 23, 120 00 Prague 2, email support@iucetni.com (“we”).
 
-The app is distributed through the App Store. In addition to these terms, the Apple Standard Licensed Application End User License Agreement (EULA) applies, and these terms supplement it. By installing or using the app, or by connecting it to an AI client, you agree to both.
+The app for iPhone, iPad and Mac is distributed through the App Store, and test versions through Apple TestFlight. You get the app for Android, Windows and Linux from us as a download link. For the app on iPhone, iPad and Mac, in addition to these terms, the Apple Standard Licensed Application End User License Agreement (EULA) applies, and these terms supplement it. By installing or using the app, or by connecting it to an AI client, you agree to the documents that apply to your device. On Android, Windows and Linux only these terms apply.
 
 The app is intended primarily for businesses. If you use it as a consumer, you keep all rights granted to you by law.
 
@@ -593,14 +593,14 @@ Pro adds unlimited devices, multiple users per company, the in-app AI assistant 
 
 - Free trial: you can try Pro free for 7 days. Unless you cancel during the trial, the subscription becomes paid when the trial ends.
 - The price is CZK 99 per month or CZK 749 per year. This is the final price including VAT; payment and tax are collected and remitted by Apple as the App Store seller. If the price shown in the App Store or in the app before purchase differs, the displayed price applies.
-- The subscription is purchased in the app through the App Store; payment is charged to your Apple ID at confirmation of purchase.
+- The subscription is purchased in the app on iPhone, iPad or Mac through the App Store; payment is charged to your Apple ID at confirmation of purchase.
 - The subscription renews automatically for another period (a month or a year, depending on the option you chose) unless cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the period.
 - Manage and cancel the subscription in Settings → [your name] → Subscriptions or in your App Store account settings. Cancellation takes effect at the end of the paid period.
 - Refunds are handled by Apple under its rules ( reportaproblem.apple.com).
-- The subscription covers iPhone, iPad and Mac with the same Apple ID. Pro is not shared through Apple Family Sharing. To work together, use company members (see above).
+- The subscription applies to your iÚčetní account, so you have Pro on every device where you sign in to it, including Android, Windows and Linux. Pro is not shared through Apple Family Sharing. To work together, use company members (see above).
 - AI included in Pro: the subscription includes AI with the Claude Haiku model for 10 invoices and 20 receipts every 30 days, counted from when you bought Pro. Unused allowance does not carry over to the next period.
 - How AI is counted: AI included in Pro and from AI credit is counted per item. An invoice counts when the assistant saves it; editing or issuing it later counts nothing more. A receipt counts when the assistant creates an expense or AI reads a receipt. A conversation without a saved invoice or receipt (questions, overviews, advice) uses no allowance. With Claude Sonnet, which Large AI credit unlocks, each counts as 10; the model can be switched for future conversations. Processing by iÚčetní's own model is not counted. The app shows how many invoices and receipts you have left.
-- AI credit can be bought in both Free and Pro and lasts until used up. With Pro, it is used only after the allowance included in Pro is exhausted: Small (CZK 49, 10 invoices and 20 receipts), Medium (CZK 299, 80 invoices and 150 receipts) and Large (CZK 999, 300 invoices and 600 receipts with Claude Haiku, or a tenth of that with Claude Sonnet). Unused AI credit does not expire, including after a Pro subscription ends. AI credit is bought in the app through the App Store, charged by Apple, and refunds follow Apple's rules.
+- AI credit can be bought in both Free and Pro and lasts until used up. With Pro, it is used only after the allowance included in Pro is exhausted: Small (CZK 49, 10 invoices and 20 receipts), Medium (CZK 299, 80 invoices and 150 receipts) and Large (CZK 999, 300 invoices and 600 receipts with Claude Haiku, or a tenth of that with Claude Sonnet). Unused AI credit does not expire, including after a Pro subscription ends. AI credit is bought in the app on iPhone, iPad or Mac through the App Store, charged by Apple, and refunds follow Apple's rules.
 - You pay for the AI assistant with your own API key (Anthropic, OpenAI) to the provider according to usage and their terms; it does not count towards the Pro allowance.
 - When the subscription ends, Pro features become unavailable and all devices are signed out. You can then sign in again on one device with the Free plan. Invited users lose access to the company. No data is deleted, and renewing the subscription restores full access.
 
@@ -668,7 +668,7 @@ Send an email to support@iucetni.com. Please include your app version, device mo
 
 ### Subscription
 
-Manage or cancel iÚčetní Pro in Settings → [your name] → Subscriptions or online in the App Store. Request refunds at reportaproblem.apple.com.
+You buy Pro in the app on iPhone, iPad or Mac and it applies to your whole account, including Windows, Android and Linux. Manage or cancel it in Settings → [your name] → Subscriptions or online in the App Store. Request refunds at reportaproblem.apple.com.
 
 ### Claude, ChatGPT and agents
 
@@ -1101,6 +1101,10 @@ What's new
 An overview of what's new in the app and in connecting to AI. You can try the app through test access.
 
 ## December 2026
+
+### Windows, Android and Linux
+
+- iÚčetní is available for Windows, Android and Linux too, with the same data as on iPhone, iPad and Mac. Request test access.
 
 ### The assistant looks up prices on the web
 
@@ -1864,7 +1868,7 @@ Plnohodnotná kancelář
 - Apple Mail i Thunderbird
 - Vlastní sloupce v seznamu dokladů
 
-### Windows a Android
+### Windows, Android a Linux
 
 Fakturace na PC i v telefonu s Androidem
 
@@ -1946,7 +1950,7 @@ nebo 749 Kč ročně ušetříte 37 %
 Všechno z verze Zdarma bez omezení zařízení, pro celý tým a s AI asistentem v aplikaci.
 
 - Vše z verze Zdarma
-- Neomezeně zařízení se synchronizací: iPhone, iPad, Mac, Windows i Android
+- Neomezeně zařízení se synchronizací: iPhone, iPad, Mac, Windows, Android i Linux
 - Až 5 dalších lidí ve firmě, třeba kolega nebo účetní, s rolí úpravy nebo jen čtení. Stačí jedno předplatné vlastníka
 - AI asistent v ceně: Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní
 - Hledání cen na webu: když nevíte, kolik co stojí. 3 hledání na fakturu v ceně
@@ -1955,7 +1959,7 @@ Všechno z verze Zdarma bez omezení zařízení, pro celý tým a s AI asistent
 - Data i lokálně v zařízení
 - 7 dní zdarma na vyzkoušení
 
-Roční předplatné vychází na 62 Kč měsíčně. Předplatné se platí přes Apple ID a automaticky se obnovuje, dokud ho nezrušíte. AI s vlastním klíčem a AI aplikace připojené přes MCP platíte jejich poskytovateli. Podrobnosti najdete v podmínkách použití.
+Roční předplatné vychází na 62 Kč měsíčně. Předplatné si koupíte v aplikaci na iPhonu, iPadu nebo Macu přes Apple ID a platí pro celý váš účet, i na Windows, Androidu a Linuxu. Automaticky se obnovuje, dokud ho nezrušíte. AI s vlastním klíčem a AI aplikace připojené přes MCP platíte jejich poskytovateli. Podrobnosti najdete v podmínkách použití.
 
 ### AI kredit
 
@@ -2020,7 +2024,7 @@ Na jednom zařízení je fakturace a daňová evidence s daty v cloudu zdarma, v
 
 Můžu iÚčetní používat na více zařízeních nebo s kolegou?
 
-Ano, ve verzi Pro. Verze Zdarma je pro jednoho uživatele na jednom zařízení. Pokud chcete přejít na jiné, na původním zařízení se odhlaste. Připojení Claude nebo ChatGPT přes MCP se do limitu nepočítá. S Pro máte iPhone, iPad, Mac, Windows i Android se stejnými daty a do firmy můžete přizvat až 5 dalších lidí, třeba kolegu nebo účetní, s rolí úpravy nebo jen čtení. Předplatné vlastníka firmy platí i pro ně a jejich AI se čerpá z objemu vlastníka.
+Ano, ve verzi Pro. Verze Zdarma je pro jednoho uživatele na jednom zařízení. Pokud chcete přejít na jiné, na původním zařízení se odhlaste. Připojení Claude nebo ChatGPT přes MCP se do limitu nepočítá. S Pro máte iPhone, iPad, Mac, Windows, Android i Linux se stejnými daty a do firmy můžete přizvat až 5 dalších lidí, třeba kolegu nebo účetní, s rolí úpravy nebo jen čtení. Předplatné vlastníka firmy platí i pro ně a jejich AI se čerpá z objemu vlastníka.
 
 Kde jsou moje data?
 
@@ -2081,7 +2085,7 @@ Právní informace
 
 # Ochrana soukromí
 
-Zásady ochrany osobních údajů aplikace iÚčetní a webu iucetni.com · účinné od 7. 11. 2026
+Zásady ochrany osobních údajů aplikace iÚčetní a webu iucetni.com · účinné od 7. 11. 2026, aktualizováno 27. 12. 2026
 
 Stručně: Data ukládáme na serverech v Evropské unii a neprodáváme je. Aplikace nemá reklamy a nesleduje vás napříč aplikacemi ani weby. Údaje, které do iÚčetní zadáte, používáme jen k tomu, aby aplikace fungovala. Kdykoli si je můžete vyexportovat nebo smazat.
 
@@ -2129,7 +2133,7 @@ AI funkce jsou volitelné. Pokud je nepoužíváte, žádná data k poskytovatel
 - Hledání cen na webu (jen Pro): když asistent dohledává cenu na internetu, hledací dotaz sestaví AI a vyhledávání provede Anthropic v rámci zpracování rozhovoru. Nalezené výsledky jsou jen návrh.
 - AI asistent s vlastním klíčem: rozhovor a údaje, se kterými asistent pracuje, se předávají zvolenému poskytovateli AI: Anthropic (Claude), OpenAI, nebo poskytovateli, ke kterému zadáte vlastní klíč. Při použití vlastního klíče odcházejí údaje přímo z vašeho zařízení a řídí se podmínkami daného poskytovatele. Klíč ukládáme jen do Klíčenky zařízení a náš server ho nevidí.
 - Čtení dokladů pomocí AI: snímek nebo PDF dokladu odešleme přes náš server společnosti Anthropic. Ta z něj přečte údaje a výsledek použijeme jen k vyplnění výdaje, konceptu faktury (u podkladu k faktuře, třeba nabídky nebo objednávky) nebo smlouvy odběratele. Pokud služba Anthropic není dostupná, může doklad přečíst OpenAI nebo vlastní model iÚčetní na našich serverech.
-- Diktování asistentovi: řeč nejdřív přepíše rozpoznávání řeči od Applu. Pro přesnější přepis pak aplikace pošle nahrávku diktátu na náš server, kde ji přepíše model provozovaný námi, ne třetí stranou. Spolu s nahrávkou posíláme krátkou nápovědu slov (nejvýš 500 znaků), například název vaší firmy a jména odběratelů a dodavatelů, aby se správně zapsala. Nahrávku ani přepis neukládáme; evidujeme jen technické údaje (velikost nahrávky, dobu zpracování, případnou chybu). Pokud nediktujete, nic se neposílá. Odesílání vypnete v Nastavení přepínačem „Zpřesnit diktát na serveru“; diktát pak přepisuje jen vaše zařízení.
+- Diktování asistentovi: na iPhonu, iPadu a Macu řeč nejdřív přepíše rozpoznávání řeči od Applu. Ve Windows ji přepisuje až náš server. Pro přepis nebo jeho zpřesnění aplikace pošle nahrávku diktátu na náš server, kde ji přepíše model provozovaný námi, ne třetí stranou. Spolu s nahrávkou posíláme krátkou nápovědu slov (nejvýš 500 znaků), například název vaší firmy a jména odběratelů a dodavatelů, aby se správně zapsala. Nahrávku ani přepis neukládáme; evidujeme jen technické údaje (velikost nahrávky, dobu zpracování, případnou chybu). Pokud nediktujete, nic se neposílá. Odesílání vypnete v Nastavení přepínačem „Zpřesnit diktát na serveru“; diktát pak přepisuje jen vaše zařízení.
 - Zkušební AI v aplikaci (i ve verzi Zdarma): poskytujeme ji my. Požadavky zpracovává náš server, případně ve spolupráci s poskytovatelem AI, se kterým máme smlouvu. Kvůli limitům evidujeme počet požadavků, obsah rozhovorů ale neukládáme.
 - Připojení přes MCP: když iÚčetní připojíte do své aplikace Claude nebo ChatGPT, předává se zvolenému poskytovateli jen to, co si v ní vyžádáte. Přístup kdykoli zrušíte v Nastavení → Klíče pro AI.
 
@@ -2194,15 +2198,15 @@ Právní informace
 
 # Podmínky použití
 
-Podmínky používání aplikace iÚčetní a souvisejících služeb · účinné od 7. 11. 2026
+Podmínky používání aplikace iÚčetní a souvisejících služeb · účinné od 7. 11. 2026, aktualizováno 27. 12. 2026
 
 ## 1. Úvodní ustanovení
 
-Tyto podmínky upravují používání aplikace iÚčetní pro iPhone, iPad a Mac a souvisejících služeb (server api.iucetni.com, MCP server mcp.iucetni.com pro AI klienty, web iucetni.com). Poskytovatelem je NEMOSERVIS Praha s.r.o., IČO 26122375, se sídlem Tenisová 956/13, Hostivař, 102 00 Praha 10, zapsaná v obchodním rejstříku vedeném Městským soudem v Praze, oddíl C, vložka 72067. Kontaktní adresa je Belgická 23, 120 00 Praha 2, e-mail support@iucetni.com (dále „my“).
+Tyto podmínky upravují používání aplikace iÚčetní pro iPhone, iPad, Mac, Android, Windows a Linux a souvisejících služeb (server api.iucetni.com, MCP server mcp.iucetni.com pro AI klienty, web iucetni.com). Poskytovatelem je NEMOSERVIS Praha s.r.o., IČO 26122375, se sídlem Tenisová 956/13, Hostivař, 102 00 Praha 10, zapsaná v obchodním rejstříku vedeném Městským soudem v Praze, oddíl C, vložka 72067. Kontaktní adresa je Belgická 23, 120 00 Praha 2, e-mail support@iucetni.com (dále „my“).
 
 English version: Terms of Use.
 
-Aplikace se distribuuje přes App Store. Kromě těchto podmínek platí i standardní licenční smlouva Apple pro koncové uživatele (EULA), kterou tyto podmínky doplňují. Instalací nebo používáním aplikace s oběma dokumenty souhlasíte.
+Aplikace pro iPhone, iPad a Mac se distribuuje přes App Store, testovací verze přes Apple TestFlight. Aplikaci pro Android, Windows a Linux získáte od nás jako odkaz ke stažení. Pro aplikaci na iPhonu, iPadu a Macu platí kromě těchto podmínek i standardní licenční smlouva Apple pro koncové uživatele (EULA), kterou tyto podmínky doplňují. Na Androidu, Windows a Linuxu platí jen tyto podmínky. Instalací nebo používáním aplikace souhlasíte s dokumenty, které pro vaše zařízení platí.
 
 Aplikace je určena především podnikatelům. Pokud ji používáte jako spotřebitel, zůstávají vám zachována všechna práva, která vám dává zákon.
 
@@ -2228,14 +2232,14 @@ Verze Pro navíc obsahuje neomezený počet zařízení, více uživatelů v jed
 
 - Zkušební období: verzi Pro si můžete 7 dní vyzkoušet zdarma. Pokud předplatné během zkušebního období nezrušíte, začne se po jeho skončení platit.
 - Cena je 99 Kč za měsíc nebo 749 Kč za rok. Jde o konečnou cenu včetně DPH. Platbu i daň vybírá a odvádí Apple jako prodejce v App Store. Pokud se cena v App Store nebo v aplikaci před nákupem liší, platí tato zobrazená cena.
-- Předplatné se kupuje v aplikaci přes App Store a platba se strhne z vašeho Apple ID při potvrzení nákupu.
+- Předplatné se kupuje v aplikaci na iPhonu, iPadu nebo Macu přes App Store a platba se strhne z vašeho Apple ID při potvrzení nákupu.
 - Předplatné se automaticky obnovuje na další období (měsíc, nebo rok podle zvolené varianty), pokud ho nezrušíte alespoň 24 hodin před koncem aktuálního období. Platba za obnovení se strhne během 24 hodin před koncem období.
 - Předplatné spravujete a rušíte v Nastavení → [vaše jméno] → Předplatná nebo v nastavení účtu App Store. Zrušení platí od konce zaplaceného období.
 - O vrácení peněz rozhoduje Apple podle svých pravidel ( reportaproblem.apple.com).
-- Předplatné platí pro iPhone, iPad i Mac se stejným Apple ID. Předplatné Pro se nesdílí přes Rodinné sdílení Apple. Ke spolupráci slouží členové firmy (viz výše).
+- Předplatné platí pro váš účet iÚčetní. Funkce Pro proto máte na všech zařízeních, kde se k němu přihlásíte, tedy i na Androidu, Windows a Linuxu. Předplatné Pro se nesdílí přes Rodinné sdílení Apple. Ke spolupráci slouží členové firmy (viz výše).
 - AI v ceně Pro: předplatné zahrnuje AI s modelem Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní, počítáno od zakoupení Pro. Nevyčerpaný objem se do dalšího období nepřevádí.
 - Jak se AI počítá: AI v ceně Pro i z AI kreditu se počítá po kusech. Faktura se odečte, když ji asistent uloží; její pozdější úprava ani vystavení už nic neodečte. Doklad se odečte, když asistent založí výdaj nebo když AI přečte účtenku. Rozhovor bez uložené faktury nebo dokladu (dotazy, přehledy, rady) objem nečerpá. S modelem Claude Sonnet, který zpřístupňuje AI kredit Velký, se počítá 10 kusů; model lze přepnout pro další rozhovory. Zpracování vlastním modelem iÚčetní se nepočítá. Kolik faktur a dokladů zbývá, vidíte v aplikaci.
-- AI kredit lze koupit ve verzi Zdarma i Pro a platí do vyčerpání. V Pro se čerpá až po vyčerpání objemu v ceně Pro: Malý (49 Kč, 10 faktur a 20 dokladů), Střední (299 Kč, 80 faktur a 150 dokladů) a Velký (999 Kč, 300 faktur a 600 dokladů s modelem Claude Haiku, nebo desetinu s modelem Claude Sonnet). Nevyčerpaný AI kredit nepropadá, a to ani po skončení předplatného Pro. AI kredit se kupuje v aplikaci přes App Store, platí ho Apple a vracení peněz se řídí jeho pravidly.
+- AI kredit lze koupit ve verzi Zdarma i Pro a platí do vyčerpání. V Pro se čerpá až po vyčerpání objemu v ceně Pro: Malý (49 Kč, 10 faktur a 20 dokladů), Střední (299 Kč, 80 faktur a 150 dokladů) a Velký (999 Kč, 300 faktur a 600 dokladů s modelem Claude Haiku, nebo desetinu s modelem Claude Sonnet). Nevyčerpaný AI kredit nepropadá, a to ani po skončení předplatného Pro. AI kredit se kupuje v aplikaci na iPhonu, iPadu nebo Macu přes App Store, platí ho Apple a vracení peněz se řídí jeho pravidly.
 - AI asistenta s vlastním API klíčem (Anthropic, OpenAI) platíte poskytovateli podle spotřeby a jeho podmínek, do objemu v ceně Pro se nepočítá.
 - Po skončení předplatného přestanou být funkce verze Pro dostupné a všechna zařízení se odhlásí. Poté se můžete znovu přihlásit na jednom zařízení ve verzi Zdarma. Přizvaní uživatelé ztratí přístup k firmě. Data se nemažou a po obnovení předplatného je máte zpět v plném rozsahu.
 
@@ -2303,7 +2307,7 @@ Pošlete e-mail na support@iucetni.com. Pomůže, když přidáte verzi aplikace
 
 ### Předplatné
 
-Předplatné iÚčetní Pro spravujete a rušíte v Nastavení → [vaše jméno] → Předplatná, nebo online v App Store. O vrácení peněz žádáte na reportaproblem.apple.com.
+Pro si koupíte v aplikaci na iPhonu, iPadu nebo Macu a platí pro celý váš účet, i na Windows, Androidu a Linuxu. Předplatné spravujete a rušíte v Nastavení → [vaše jméno] → Předplatná, nebo online v App Store. O vrácení peněz žádáte na reportaproblem.apple.com.
 
 ### Claude, ChatGPT a agenti
 
@@ -2740,6 +2744,10 @@ Novinky
 Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkoušet přes testovací přístup.
 
 ## Prosinec 2026
+
+### Windows, Android a Linux
+
+- iÚčetní máte i pro Windows, Android a Linux, se stejnými daty jako na iPhonu, iPadu a Macu. Napište si o testovací přístup.
 
 ### Asistent dohledá ceny na webu
 
