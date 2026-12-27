@@ -9,7 +9,7 @@ key: podpora
 
 <div class="help-grid">
   <div class="card"><h3>Napište nám</h3><p>Pošlete e-mail na <a href="mailto:support@iucetni.com">support@iucetni.com</a>. Pomůže, když přidáte verzi aplikace, typ zařízení a případně snímek obrazovky.</p></div>
-  <div class="card"><h3>Předplatné</h3><p>Pro si koupíte v aplikaci na iPhonu, iPadu nebo Macu a platí pro celý váš účet, i na Windows, Androidu a Linuxu. Předplatné spravujete a rušíte v Nastavení → [vaše jméno] → Předplatná, nebo <a href="https://apps.apple.com/account/subscriptions" rel="noopener">online v App Store</a>. O vrácení peněz žádáte na <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p></div>
+  <div class="card"><h3>Předplatné</h3><p>Pro platí pro celý váš účet na všech zařízeních. Koupené přes App Store ho spravujete v Nastavení → [vaše jméno] → Předplatná nebo <a href="https://apps.apple.com/account/subscriptions" rel="noopener">online</a>, o vrácení peněz žádáte na <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Placené kartou ho spravujete v aplikaci a s vrácením peněz se obraťte na nás.</p></div>
   <div class="card"><h3>Claude, ChatGPT a agenti</h3><p>Jak iÚčetní připojit přes MCP, jak funguje přihlášení OAuth a jaké nástroje jsou k dispozici, najdete na stránce <a href="/mcp/">MCP server</a>.</p></div>
   <div class="card"><h3>Soukromí</h3><p>Jak nakládáme s daty, popisují <a href="/soukromi/">zásady ochrany soukromí</a>. Pravidla používání najdete v <a href="/podminky/">podmínkách použití</a>.</p></div>
 </div>
@@ -18,7 +18,7 @@ key: podpora
 <ol>
 <li><strong>Vyexportujte si data.</strong> Účetní a daňové doklady musíte archivovat po dobu, kterou stanoví zákon. Doklady uložíte jako PDF nebo ISDOC a sestavy a knihu příjmů a výdajů jako PDF nebo CSV.</li>
 <li>V aplikaci otevřete <strong>Nastavení → Účet → Smazat účet</strong> a potvrďte smazání.</li>
-<li>Pokud platíte Pro, <strong>zrušte předplatné</strong> v nastavení Apple ID. Smazáním účtu se předplatné samo nezruší.</li>
+<li>Pokud platíte Pro, <strong>zrušte předplatné ještě před smazáním účtu</strong>: v nastavení Apple ID, nebo při platbě kartou ve správě předplatného v aplikaci. Smazáním účtu se předplatné samo nezruší.</li>
 </ol>
 <p>O smazání účtu můžete požádat i e-mailem na <a href="mailto:support@iucetni.com">support@iucetni.com</a> z adresy, kterou máte u účtu.</p>
 
@@ -32,7 +32,9 @@ key: podpora
 <details><summary>Ztracené zařízení – co s přístupem?</summary><p>Napište nám z e-mailu, který máte u účtu, a přístupový klíč ztraceného zařízení zrušíme. Data v zařízení chrání zámek iOS a případně i Face ID v aplikaci.</p></details>
 <details><summary>Aplikace ukazuje „Offline“</summary><p>Zařízení nemá spojení se serverem. Data uvidíte i tak a úpravy se odešlou po připojení. PDF, tisk a odeslání e-mailem fungují, jen když jste online.</p></details>
 <details><summary>Doklad „právě upravuje“ někdo jiný</summary><p>Doklad máte otevřený na jiném zařízení. Zavřete ho tam, nebo chvíli počkejte. Zámek se uvolní sám nejpozději do 90 sekund.</p></details>
-<details><summary>Jak převedu data z jiného programu?</summary><p>V aplikaci pro Mac zvolte Vydané doklady → Importovat, na iPhonu a iPadu klepněte v seznamu faktur na +. Vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce <a href="/prechod/">Přechod z jiného programu</a>.</p></details>
+<details><summary>Jak zaplatím Pro na Windows, Androidu nebo Linuxu?</summary><p>Přímo v aplikaci kartou přes platební bránu Stripe, za stejnou cenu jako v App Store. Daňový doklad vám přijde e-mailem. Pokud už máte Pro z iPhonu, iPadu nebo Macu, nic dalšího neplatíte, stačí se přihlásit stejným účtem.</p></details>
+<details><summary>Nepodařila se platba kartou</summary><p>Stripe ji několikrát zopakuje a Pro mezitím běží do konce zaplaceného období. Ve správě předplatného v aplikaci zkontrolujte nebo změňte kartu.</p></details>
+<details><summary>Jak převedu data z jiného programu?</summary><p>Na počítači zvolte Vydané doklady → Importovat, na telefonu a tabletu klepněte v seznamu faktur na +. Vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce <a href="/prechod/">Přechod z jiného programu</a>.</p></details>
 <details><summary>AI asistent a čtení dokladů</summary><ul>
 <li><strong>Co umí:</strong> vystavit fakturu podle zadání, založit výdaj, přečíst účtenku nebo fakturu (foto, PDF) a odpovědět na dotazy k vašim dokladům. V Pro umí dohledat aktuální ceny na webu: 3 hledání na fakturu jsou v ceně, další se počítají jako další faktura a nalezené ceny jsou jen návrh. Každý zápis vám asistent nejdřív ukáže a uloží ho až po potvrzení.</li>
 <li><strong>Objem:</strong> Pro obsahuje 10 faktur a 20 dokladů na každých 30 dní od zakoupení Pro. Faktura se odečte, když ji asistent uloží, doklad, když asistent založí výdaj nebo když AI přečte účtenku. Se Sonnetem se počítá 10 kusů, vlastní model iÚčetní nic neodečítá. Rozhovor bez uložené faktury nebo dokladu objem nečerpá a nevyčerpané se nepřevádí. Aplikace ukazuje „Zbývá N faktur a M dokladů“. Když objem dojde, můžete koupit AI kredit (Malý, Střední, nebo Velký s možností chytřejšího modelu Sonnet; platí do vyčerpání), nebo zadat vlastní klíč Claude či OpenAI.</li>

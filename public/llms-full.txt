@@ -200,7 +200,7 @@ Export issued invoices for Czech accounting software, and move over from other i
 
 POHODA XML Money S3 XML ABRA Flexi XML ISDOC 6.0.2 PDF CSV
 
-Export and import for accounting software is available in the apps for Mac, iPhone and iPad.
+Export and import for accounting software is available in the app on phone, tablet and computer.
 
 Devices
 
@@ -330,9 +330,9 @@ Everything in Free with no device limit, for your whole team and with the in-app
 - The app shows how many invoices and receipts are left
 - More AI with AI credit, or at no extra charge with your own Claude or OpenAI key
 - Local data on your device
-- 7-day free trial
+- 7-day free trial when bought in the App Store
 
-The yearly plan works out at CZK 62 a month. You buy the subscription in the app on iPhone, iPad or Mac through your Apple ID and it applies to your whole account, including Windows, Android and Linux. It renews automatically until you cancel it. AI with your own key and AI apps connected over MCP are paid to their provider. See the Terms of Use.
+The yearly plan works out at CZK 62 a month. On iPhone, iPad and Mac you pay through the App Store (with a 7-day free trial); on Windows, Android and Linux by card, always at the same price. The subscription works on all your devices. It renews automatically until you cancel it. AI with your own key and AI apps connected over MCP are paid to their provider. See the Terms of Use.
 
 ### AI credit
 
@@ -417,7 +417,7 @@ iPhone, including the foldable iPhone Duo, and iPad (iOS / iPadOS 26), Mac (macO
 
 Can I move over from Pohoda, Money, ABRA, Fakturoid or iDoklad?
 
-Yes. The apps for Mac, iPhone and iPad import documents from POHODA XML (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML and ISDOC. Issued invoices keep their numbers and received invoices are saved as expenses. See Switching from another program.
+Yes. The app imports documents from POHODA XML (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML and ISDOC. Issued invoices keep their numbers and received invoices are saved as expenses. See Switching from another program.
 
 How do I delete my account?
 
@@ -468,11 +468,11 @@ DataPurposeLegal basis
 
 | Technical data: IP address, time and type of request, server error logs | security, abuse prevention, troubleshooting | legitimate interest (Art. 6(1)(f) GDPR)
 
-| Subscription: subscription status from the App Store | unlocking paid features | contract
+| Subscription: subscription status from the App Store or Stripe; for card payments also your email, billing details and invoices | unlocking paid features, issuing tax invoices | contract, legal obligation
 
 | Support: email address and message content | handling your request | contract, legitimate interest
 
-We do not process payment card details. Subscription payments are handled exclusively by Apple.
+We never see or store your card number. Payments on iPhone, iPad and Mac are handled by Apple; card payments on other devices are handled by Stripe.
 
 ## 3. Data about your customers and suppliers
 
@@ -514,6 +514,7 @@ Data on our servers stays in the EU. AI providers (Anthropic, OpenAI), however, 
 - AI providers, only to the extent described above.
 - Public registries: to look up a company in ARES we send the Czech Ministry of Finance only the company ID; for Czech National Bank exchange rates, only the date. These requests contain no data about you.
 - Apple: for App Store purchases and Sign in with Apple, under Apple's privacy policy.
+- Stripe (payment gateway): for card payments. We pass it your email and account identifier; you enter the card details, billing address and any VAT ID directly with Stripe. It issues tax invoices on our behalf and may transfer data to the USA, under its privacy policy.
 - Infrastructure providers (hosting, delivery of sign-in code emails), acting as our processors.
 - Public authorities where required by law.
 
@@ -523,6 +524,7 @@ Documents you send by email go through your own mail app and email provider, not
 
 - Account data and content are kept for as long as your account exists.
 - After you delete your account, we delete your data without undue delay; it disappears from backups as they are rotated.
+- We keep tax invoices for card payments for the period required by law, even after the account is deleted.
 - Technical logs are kept only as long as needed for operational security.
 
 Note: archiving accounting and tax documents for the period required by law is your responsibility. Export your data before deleting your account.
@@ -591,20 +593,21 @@ Pro adds unlimited devices, multiple users per company, the in-app AI assistant 
 - Roles: owner, edit, or read-only. A read-only member cannot change any company data, including through the AI assistant.
 - Members' AI: AI used by company members is drawn from the owner's allowance and credit.
 
-- Free trial: you can try Pro free for 7 days. Unless you cancel during the trial, the subscription becomes paid when the trial ends.
-- The price is CZK 99 per month or CZK 749 per year. This is the final price including VAT; payment and tax are collected and remitted by Apple as the App Store seller. If the price shown in the App Store or in the app before purchase differs, the displayed price applies.
-- The subscription is purchased in the app on iPhone, iPad or Mac through the App Store; payment is charged to your Apple ID at confirmation of purchase.
-- The subscription renews automatically for another period (a month or a year, depending on the option you chose) unless cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the period.
-- Manage and cancel the subscription in Settings → [your name] → Subscriptions or in your App Store account settings. Cancellation takes effect at the end of the paid period.
-- Refunds are handled by Apple under its rules ( reportaproblem.apple.com).
+- Free trial: when buying through the App Store, you can try Pro free for 7 days. Unless you cancel during the trial, the subscription becomes paid when the trial ends.
+- The price is CZK 99 per month or CZK 749 per year. This is the final price including VAT, the same whether you pay through the App Store or by card. If the price shown before purchase differs, the displayed price applies.
+- Where you pay. On iPhone, iPad and Mac, the subscription is purchased in the app through the App Store: payment is charged to your Apple ID at confirmation of purchase, and Apple is the seller and collects the tax. On Windows, Android and Linux you pay by card through the Stripe payment gateway: we are the seller and the tax invoice is emailed to you.
+- You always pay for Pro in one way only. While an App Store subscription is active, a second one cannot be bought by card, and vice versa.
+- The subscription renews automatically for another period (a month or a year, depending on the option you chose) until you cancel it. In the App Store, cancel at least 24 hours before the end of the period; the renewal is charged there within the last 24 hours. When paying by card, you can cancel any time before the end of the period. If a card payment fails, Stripe retries it and Pro keeps running until the end of the paid period.
+- Managing and cancelling. Manage an App Store subscription in Settings → [your name] → Subscriptions or in your App Store account settings. Manage a subscription paid by card in the app under subscription management, where you can change the card, download invoices or cancel. Cancellation always takes effect at the end of the paid period.
+- Refunds. For App Store purchases, Apple decides under its rules ( reportaproblem.apple.com). For card payments, write to support@iucetni.com. Consumers may withdraw from a distance contract concluded with us within 14 days without giving a reason, under the conditions set by the Czech Civil Code.
 - The subscription applies to your iÚčetní account, so you have Pro on every device where you sign in to it, including Android, Windows and Linux. Pro is not shared through Apple Family Sharing. To work together, use company members (see above).
 - AI included in Pro: the subscription includes AI with the Claude Haiku model for 10 invoices and 20 receipts every 30 days, counted from when you bought Pro. Unused allowance does not carry over to the next period.
 - How AI is counted: AI included in Pro and from AI credit is counted per item. An invoice counts when the assistant saves it; editing or issuing it later counts nothing more. A receipt counts when the assistant creates an expense or AI reads a receipt. A conversation without a saved invoice or receipt (questions, overviews, advice) uses no allowance. With Claude Sonnet, which Large AI credit unlocks, each counts as 10; the model can be switched for future conversations. Processing by iÚčetní's own model is not counted. The app shows how many invoices and receipts you have left.
-- AI credit can be bought in both Free and Pro and lasts until used up. With Pro, it is used only after the allowance included in Pro is exhausted: Small (CZK 49, 10 invoices and 20 receipts), Medium (CZK 299, 80 invoices and 150 receipts) and Large (CZK 999, 300 invoices and 600 receipts with Claude Haiku, or a tenth of that with Claude Sonnet). Unused AI credit does not expire, including after a Pro subscription ends. AI credit is bought in the app on iPhone, iPad or Mac through the App Store, charged by Apple, and refunds follow Apple's rules.
+- AI credit can be bought in both Free and Pro and lasts until used up. With Pro, it is used only after the allowance included in Pro is exhausted: Small (CZK 49, 10 invoices and 20 receipts), Medium (CZK 299, 80 invoices and 150 receipts) and Large (CZK 999, 300 invoices and 600 receipts with Claude Haiku, or a tenth of that with Claude Sonnet). Unused AI credit does not expire, including after a Pro subscription ends. AI credit is paid for like the subscription: through the App Store on iPhone, iPad and Mac, and by card through Stripe on other devices. Credit from both sources adds up, and you can buy it regardless of where you pay for Pro.
 - You pay for the AI assistant with your own API key (Anthropic, OpenAI) to the provider according to usage and their terms; it does not count towards the Pro allowance.
 - When the subscription ends, Pro features become unavailable and all devices are signed out. You can then sign in again on one device with the Free plan. Invited users lose access to the company. No data is deleted, and renewing the subscription restores full access.
 
-We may change prices or plan contents. Subscription price changes follow App Store rules and Apple will notify you in advance.
+We may change prices or plan contents. We will notify you of subscription price changes in advance; for App Store subscriptions, Apple does so under its rules.
 
 ## 4. AI features and MCP
 
@@ -640,7 +643,7 @@ You must not use the app, the server or the MCP server for unlawful activities, 
 
 ## 8. Termination
 
-You can delete your account at any time in the app or by request at support@iucetni.com. Subscriptions must be cancelled separately in your Apple ID settings. If you seriously breach these terms, we may restrict or close your account, with prior notice where circumstances allow.
+You can delete your account at any time in the app or by request at support@iucetni.com. Subscriptions must be cancelled separately: in your Apple ID settings or, if you pay by card, in subscription management before you delete the account. If you seriously breach these terms, we may restrict or close your account, with prior notice where circumstances allow.
 
 ## 9. Changes to these terms
 
@@ -668,7 +671,7 @@ Send an email to support@iucetni.com. Please include your app version, device mo
 
 ### Subscription
 
-You buy Pro in the app on iPhone, iPad or Mac and it applies to your whole account, including Windows, Android and Linux. Manage or cancel it in Settings → [your name] → Subscriptions or online in the App Store. Request refunds at reportaproblem.apple.com.
+Pro applies to your whole account on all devices. If bought through the App Store, manage it in Settings → [your name] → Subscriptions or online and request refunds at reportaproblem.apple.com. If paid by card, manage it in the app and contact us about refunds.
 
 ### Claude, ChatGPT and agents
 
@@ -682,7 +685,7 @@ How we handle data is described in the Privacy Policy; the rules of use are in t
 
 - Export your data. Accounting and tax documents must be archived for the period required by law. Save documents as PDF or ISDOC, and reports and the income and expense ledger as PDF or CSV.
 - In the app, open Settings → Account → Delete account and confirm.
-- If you have Pro, cancel the subscription in your Apple ID settings. Deleting your account does not cancel it.
+- If you have Pro, cancel the subscription before deleting your account: in your Apple ID settings or, if you pay by card, in subscription management in the app. Deleting your account does not cancel it.
 
 You can also request deletion by emailing support@iucetni.com from the address linked to your account.
 
@@ -704,9 +707,17 @@ Where is the help in the app?
 
 On iPhone and iPad in Settings → Help and support; on the Mac in the Help menu → iÚčetní Help (⌘?), currently in Czech. You'll find ten topics with search and a link for sending feedback.
 
+How do I pay for Pro on Windows, Android or Linux?
+
+Right in the app by card through the Stripe payment gateway, for the same price as in the App Store. The tax invoice is emailed to you. If you already have Pro from an iPhone, iPad or Mac, you pay nothing more; just sign in with the same account.
+
+My card payment failed
+
+Stripe retries it several times and Pro keeps running until the end of the paid period. Check or change your card in subscription management in the app.
+
 How do I move my data from another program?
 
-In the Mac app choose Issued documents → Import; on iPhone and iPad tap + in the invoice list. Pick a POHODA XML file (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML or ISDOC. You see a preview before saving. Details on Switching from another program.
+On a computer choose Issued documents → Import; on a phone or tablet tap + in the invoice list. Pick a POHODA XML file (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML or ISDOC. You see a preview before saving. Details on Switching from another program.
 
 The OAuth sign-in in Claude or ChatGPT fails
 
@@ -1105,6 +1116,7 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 ### Windows, Android and Linux
 
 - iÚčetní is available for Windows, Android and Linux too, with the same data as on iPhone, iPad and Mac. Request test access.
+- Pay for Pro and AI credit here by card, at the same price as in the App Store. The subscription works on all your devices.
 
 ### The assistant looks up prices on the web
 
@@ -1139,7 +1151,7 @@ Not sure what AI could do for you? See everyday examples.
 
 ### Switching from Money and ABRA Flexi
 
-- On the Mac, iPhone and iPad you can import documents from Money S3 XML and ABRA Flexi XML files, alongside POHODA XML and ISDOC. See Switching from another program.
+- In the app you can import documents from Money S3 XML and ABRA Flexi XML files, alongside POHODA XML and ISDOC. See Switching from another program.
 - Issued invoices keep their original numbers; received invoices become expenses, including the payment date.
 - ISDOC now also imports your own issued invoices, not just those received from suppliers.
 - You always see a preview before saving, and customers not yet in your address book are added with one tick.
@@ -1303,7 +1315,7 @@ Current programFile to import
 
 - Set up your company in iÚčetní. In the app enter your company ID; details are filled in from ARES. Add your bank account and invoice numbering.
 - Export your documents from your current program in one of the formats above.
-- Import the file. In the Mac app choose Issued documents → Import; on iPhone and iPad tap + in the invoice list and choose import. Then pick the file. You can import several files at once.
+- Import the file. On a computer choose Issued documents → Import; on a phone or tablet tap + in the invoice list and choose import. Then pick the file. You can import several files at once.
 - Check the preview. You see every document, customers not yet in your address book, and any warnings. Tick the customers you want in your address book. You can add a payment date to paid invoices in bulk.
 - Save. The documents are in the cloud right away, so you see them on your iPhone, in an AI connected over MCP and at an accountant you invite to your company.
 
@@ -1449,7 +1461,7 @@ The POHODA file with your December documents is ready. You can send it to your a
 Invoices are free, with no limit on their number. You can issue them yourself on one device, without AI. With AI you have a choice:
 
 - Already use Claude or ChatGPT? Connect iÚčetní to it, free of charge from us. How to do it
-- Want AI right in the app? The assistant is part of Pro for CZK 99 a month, with the first 7 days free. Without Pro you can try it to a limited extent or buy AI credit. Pricing
+- Want AI right in the app? The assistant is part of Pro for CZK 99 a month, with the first 7 days free in the App Store. Without Pro you can try it to a limited extent or buy AI credit. Pricing
 
 The AI only ever prepares a suggestion. You check it, and the assistant in the app saves nothing without your consent. Names and amounts on this page are examples only.
 
@@ -1827,7 +1839,7 @@ Vydané faktury vyexportujete do formátu účetního programu a přechod z jin�
 
 POHODA XML Money S3 XML ABRA Flexi XML ISDOC 6.0.2 PDF CSV
 
-Export a import pro účetní programy najdete v aplikaci pro Mac, iPhone i iPad.
+Export a import pro účetní programy najdete v aplikaci na telefonu, tabletu i počítači.
 
 Zařízení
 
@@ -1957,9 +1969,9 @@ Všechno z verze Zdarma bez omezení zařízení, pro celý tým a s AI asistent
 - Kolik faktur a dokladů zbývá, vidíte v aplikaci
 - Víc AI s AI kreditem, nebo bez příplatku s vlastním klíčem Claude či OpenAI
 - Data i lokálně v zařízení
-- 7 dní zdarma na vyzkoušení
+- 7 dní zdarma na vyzkoušení při nákupu v App Store
 
-Roční předplatné vychází na 62 Kč měsíčně. Předplatné si koupíte v aplikaci na iPhonu, iPadu nebo Macu přes Apple ID a platí pro celý váš účet, i na Windows, Androidu a Linuxu. Automaticky se obnovuje, dokud ho nezrušíte. AI s vlastním klíčem a AI aplikace připojené přes MCP platíte jejich poskytovateli. Podrobnosti najdete v podmínkách použití.
+Roční předplatné vychází na 62 Kč měsíčně. Na iPhonu, iPadu a Macu platíte přes App Store (7 dní zdarma na vyzkoušení), na Windows, Androidu a Linuxu kartou, vždy za stejnou cenu. Předplatné platí na všech vašich zařízeních. Automaticky se obnovuje, dokud ho nezrušíte. AI s vlastním klíčem a AI aplikace připojené přes MCP platíte jejich poskytovateli. Podrobnosti najdete v podmínkách použití.
 
 ### AI kredit
 
@@ -2036,7 +2048,7 @@ Na iPhonu včetně skládacího iPhonu Duo a na iPadu (iOS / iPadOS 26), na Macu
 
 Můžu přejít z Pohody, Money, ABRA, Fakturoidu nebo iDokladu?
 
-Ano. V aplikaci pro Mac, iPhone i iPad načtete doklady ze souborů POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML a ISDOC. Vydané faktury si ponechají svá čísla, přijaté se uloží jako výdaje. Postup je na stránce Přechod z jiného programu.
+Ano. V aplikaci načtete doklady ze souborů POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML a ISDOC. Vydané faktury si ponechají svá čísla, přijaté se uloží jako výdaje. Postup je na stránce Přechod z jiného programu.
 
 Jak funguje čtení účtenek?
 
@@ -2107,11 +2119,11 @@ Kontaktní adresa: Belgická 23, 120 00 Praha 2. E-mail: support@iucetni.com.
 
 | Technické údaje: IP adresa, čas a druh požadavku, chybové záznamy serveru | bezpečnost, ochrana před zneužitím, řešení chyb | oprávněný zájem (čl. 6 odst. 1 písm. f GDPR)
 
-| Předplatné: informace o stavu předplatného z App Store | zpřístupnění placených funkcí | plnění smlouvy
+| Předplatné: stav předplatného z App Store nebo ze Stripe, u platby kartou i e-mail, fakturační údaje a doklady | zpřístupnění placených funkcí, vystavení daňového dokladu | plnění smlouvy, právní povinnost
 
 | Komunikace s podporou: e-mail a obsah zprávy | vyřízení dotazu | plnění smlouvy, oprávněný zájem
 
-Platební údaje nezpracováváme. Platby za předplatné vyřizuje výhradně Apple.
+Číslo vaší karty nevidíme ani neukládáme. Platby na iPhonu, iPadu a Macu vyřizuje Apple, platby kartou na ostatních zařízeních Stripe.
 
 ## 3. Údaje vašich zákazníků a dodavatelů
 
@@ -2153,6 +2165,7 @@ Každý zápis navržený AI potvrzujete vy. Data na našich serverech zůstáva
 - Poskytovatelům AI, a to jen v rozsahu podle předchozího bodu.
 - Veřejným registrům: pro načtení firmy z ARES posíláme Ministerstvu financí jen zadané IČO, pro kurzy ČNB jen datum. Údaje o vás tyto dotazy neobsahují.
 - Apple: při nákupu v App Store a Přihlášení přes Apple podle zásad ochrany soukromí společnosti Apple.
+- Stripe (platební brána): při platbě kartou. Předáme mu váš e-mail a identifikátor účtu, údaje o kartě, fakturační adresu a případné DIČ zadáváte přímo jemu. Vystavuje za nás daňové doklady a může údaje předávat i do USA, podle svých zásad ochrany soukromí.
 - Poskytovatelům infrastruktury (hosting, doručování e-mailů s přihlašovacím kódem), kteří pro nás údaje zpracovávají jako zpracovatelé.
 - Orgánům veřejné moci, pokud to vyžaduje zákon.
 
@@ -2162,6 +2175,7 @@ Doklady, které odesíláte e-mailem, jdou přes vaši poštovní aplikaci a va�
 
 - Údaje účtu a obsah uchováváme po dobu trvání účtu.
 - Po smazání účtu data bez zbytečného odkladu odstraníme. Ze záloh zmizí při jejich běžné obměně.
+- Daňové doklady k platbám kartou uchováváme po dobu, kterou nám ukládá zákon, i po smazání účtu.
 - Technické záznamy uchováváme jen po dobu nezbytnou pro bezpečnost provozu.
 
 Upozornění: archivace účetních a daňových dokladů po dobu, kterou stanoví zákon, je vaší povinností. Před smazáním účtu si data vyexportujte.
@@ -2230,20 +2244,21 @@ Verze Pro navíc obsahuje neomezený počet zařízení, více uživatelů v jed
 - Role: vlastník, úpravy, nebo jen čtení. Člen s rolí jen čtení nemůže v datech firmy nic měnit, ani prostřednictvím AI asistenta.
 - AI členů: AI, kterou používají členové firmy, se čerpá z objemu a kreditu vlastníka.
 
-- Zkušební období: verzi Pro si můžete 7 dní vyzkoušet zdarma. Pokud předplatné během zkušebního období nezrušíte, začne se po jeho skončení platit.
-- Cena je 99 Kč za měsíc nebo 749 Kč za rok. Jde o konečnou cenu včetně DPH. Platbu i daň vybírá a odvádí Apple jako prodejce v App Store. Pokud se cena v App Store nebo v aplikaci před nákupem liší, platí tato zobrazená cena.
-- Předplatné se kupuje v aplikaci na iPhonu, iPadu nebo Macu přes App Store a platba se strhne z vašeho Apple ID při potvrzení nákupu.
-- Předplatné se automaticky obnovuje na další období (měsíc, nebo rok podle zvolené varianty), pokud ho nezrušíte alespoň 24 hodin před koncem aktuálního období. Platba za obnovení se strhne během 24 hodin před koncem období.
-- Předplatné spravujete a rušíte v Nastavení → [vaše jméno] → Předplatná nebo v nastavení účtu App Store. Zrušení platí od konce zaplaceného období.
-- O vrácení peněz rozhoduje Apple podle svých pravidel ( reportaproblem.apple.com).
+- Zkušební období: při nákupu přes App Store si verzi Pro můžete 7 dní vyzkoušet zdarma. Pokud předplatné během zkušebního období nezrušíte, začne se po jeho skončení platit.
+- Cena je 99 Kč za měsíc nebo 749 Kč za rok. Jde o konečnou cenu včetně DPH. Cena je stejná, ať platíte přes App Store, nebo kartou. Pokud se cena zobrazená před nákupem liší, platí tato zobrazená cena.
+- Kde se platí. Na iPhonu, iPadu a Macu se předplatné kupuje v aplikaci přes App Store: platba se strhne z vašeho Apple ID při potvrzení nákupu, prodejcem je Apple, který vybírá i daň. Na Windows, Androidu a Linuxu platíte kartou přes platební bránu Stripe: prodejcem jsme my a daňový doklad vám přijde e-mailem.
+- Pro platíte vždy jen jedním způsobem. Dokud vám běží předplatné z App Store, nejde koupit druhé kartou, a naopak.
+- Předplatné se automaticky obnovuje na další období (měsíc, nebo rok podle zvolené varianty), dokud ho nezrušíte. V App Store ho zrušte alespoň 24 hodin před koncem období, platba za obnovení se tam strhne během posledních 24 hodin. Při platbě kartou stačí zrušit kdykoli před koncem období. Když se platba kartou nepodaří, Stripe ji zopakuje a Pro mezitím běží do konce zaplaceného období.
+- Správa a zrušení. Předplatné z App Store spravujete v Nastavení → [vaše jméno] → Předplatná nebo v nastavení účtu App Store. Předplatné placené kartou spravujete v aplikaci ve správě předplatného, kde změníte kartu, stáhnete doklady nebo předplatné zrušíte. Zrušení platí vždy od konce zaplaceného období.
+- Vrácení peněz. U nákupu přes App Store rozhoduje Apple podle svých pravidel ( reportaproblem.apple.com). U platby kartou nám napište na support@iucetni.com. Spotřebitel může od smlouvy uzavřené s námi na dálku odstoupit do 14 dnů bez udání důvodu za podmínek, které stanoví občanský zákoník.
 - Předplatné platí pro váš účet iÚčetní. Funkce Pro proto máte na všech zařízeních, kde se k němu přihlásíte, tedy i na Androidu, Windows a Linuxu. Předplatné Pro se nesdílí přes Rodinné sdílení Apple. Ke spolupráci slouží členové firmy (viz výše).
 - AI v ceně Pro: předplatné zahrnuje AI s modelem Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní, počítáno od zakoupení Pro. Nevyčerpaný objem se do dalšího období nepřevádí.
 - Jak se AI počítá: AI v ceně Pro i z AI kreditu se počítá po kusech. Faktura se odečte, když ji asistent uloží; její pozdější úprava ani vystavení už nic neodečte. Doklad se odečte, když asistent založí výdaj nebo když AI přečte účtenku. Rozhovor bez uložené faktury nebo dokladu (dotazy, přehledy, rady) objem nečerpá. S modelem Claude Sonnet, který zpřístupňuje AI kredit Velký, se počítá 10 kusů; model lze přepnout pro další rozhovory. Zpracování vlastním modelem iÚčetní se nepočítá. Kolik faktur a dokladů zbývá, vidíte v aplikaci.
-- AI kredit lze koupit ve verzi Zdarma i Pro a platí do vyčerpání. V Pro se čerpá až po vyčerpání objemu v ceně Pro: Malý (49 Kč, 10 faktur a 20 dokladů), Střední (299 Kč, 80 faktur a 150 dokladů) a Velký (999 Kč, 300 faktur a 600 dokladů s modelem Claude Haiku, nebo desetinu s modelem Claude Sonnet). Nevyčerpaný AI kredit nepropadá, a to ani po skončení předplatného Pro. AI kredit se kupuje v aplikaci na iPhonu, iPadu nebo Macu přes App Store, platí ho Apple a vracení peněz se řídí jeho pravidly.
+- AI kredit lze koupit ve verzi Zdarma i Pro a platí do vyčerpání. V Pro se čerpá až po vyčerpání objemu v ceně Pro: Malý (49 Kč, 10 faktur a 20 dokladů), Střední (299 Kč, 80 faktur a 150 dokladů) a Velký (999 Kč, 300 faktur a 600 dokladů s modelem Claude Haiku, nebo desetinu s modelem Claude Sonnet). Nevyčerpaný AI kredit nepropadá, a to ani po skončení předplatného Pro. AI kredit se platí stejně jako předplatné: na iPhonu, iPadu a Macu přes App Store, na ostatních zařízeních kartou přes Stripe. Kredity z obou zdrojů se sčítají a koupit je můžete bez ohledu na to, kde platíte Pro.
 - AI asistenta s vlastním API klíčem (Anthropic, OpenAI) platíte poskytovateli podle spotřeby a jeho podmínek, do objemu v ceně Pro se nepočítá.
 - Po skončení předplatného přestanou být funkce verze Pro dostupné a všechna zařízení se odhlásí. Poté se můžete znovu přihlásit na jednom zařízení ve verzi Zdarma. Přizvaní uživatelé ztratí přístup k firmě. Data se nemažou a po obnovení předplatného je máte zpět v plném rozsahu.
 
-Cenu nebo rozsah verzí můžeme změnit. Změna ceny předplatného se řídí pravidly App Store a Apple vás na ni předem upozorní.
+Cenu nebo rozsah verzí můžeme změnit. Na změnu ceny předplatného vás předem upozorníme, u předplatného z App Store podle jeho pravidel Apple.
 
 ## 4. AI funkce a MCP
 
@@ -2279,7 +2294,7 @@ Aplikaci ani server nesmíte používat k protiprávní činnosti, nesmíte obch
 
 ## 8. Ukončení
 
-Účet můžete kdykoli smazat v aplikaci nebo požádat o smazání na support@iucetni.com. Předplatné je potřeba zrušit zvlášť v nastavení Apple ID. Při závažném porušení těchto podmínek můžeme účet omezit nebo zrušit. Předem vás upozorníme, pokud to okolnosti dovolí.
+Účet můžete kdykoli smazat v aplikaci nebo požádat o smazání na support@iucetni.com. Předplatné je potřeba zrušit zvlášť: v nastavení Apple ID, nebo při platbě kartou ve správě předplatného, a to ještě před smazáním účtu. Při závažném porušení těchto podmínek můžeme účet omezit nebo zrušit. Předem vás upozorníme, pokud to okolnosti dovolí.
 
 ## 9. Změny podmínek
 
@@ -2307,7 +2322,7 @@ Pošlete e-mail na support@iucetni.com. Pomůže, když přidáte verzi aplikace
 
 ### Předplatné
 
-Pro si koupíte v aplikaci na iPhonu, iPadu nebo Macu a platí pro celý váš účet, i na Windows, Androidu a Linuxu. Předplatné spravujete a rušíte v Nastavení → [vaše jméno] → Předplatná, nebo online v App Store. O vrácení peněz žádáte na reportaproblem.apple.com.
+Pro platí pro celý váš účet na všech zařízeních. Koupené přes App Store ho spravujete v Nastavení → [vaše jméno] → Předplatná nebo online, o vrácení peněz žádáte na reportaproblem.apple.com. Placené kartou ho spravujete v aplikaci a s vrácením peněz se obraťte na nás.
 
 ### Claude, ChatGPT a agenti
 
@@ -2321,7 +2336,7 @@ Jak nakládáme s daty, popisují zásady ochrany soukromí. Pravidla používá
 
 - Vyexportujte si data. Účetní a daňové doklady musíte archivovat po dobu, kterou stanoví zákon. Doklady uložíte jako PDF nebo ISDOC a sestavy a knihu příjmů a výdajů jako PDF nebo CSV.
 - V aplikaci otevřete Nastavení → Účet → Smazat účet a potvrďte smazání.
-- Pokud platíte Pro, zrušte předplatné v nastavení Apple ID. Smazáním účtu se předplatné samo nezruší.
+- Pokud platíte Pro, zrušte předplatné ještě před smazáním účtu: v nastavení Apple ID, nebo při platbě kartou ve správě předplatného v aplikaci. Smazáním účtu se předplatné samo nezruší.
 
 O smazání účtu můžete požádat i e-mailem na support@iucetni.com z adresy, kterou máte u účtu.
 
@@ -2363,9 +2378,17 @@ Doklad „právě upravuje“ někdo jiný
 
 Doklad máte otevřený na jiném zařízení. Zavřete ho tam, nebo chvíli počkejte. Zámek se uvolní sám nejpozději do 90 sekund.
 
+Jak zaplatím Pro na Windows, Androidu nebo Linuxu?
+
+Přímo v aplikaci kartou přes platební bránu Stripe, za stejnou cenu jako v App Store. Daňový doklad vám přijde e-mailem. Pokud už máte Pro z iPhonu, iPadu nebo Macu, nic dalšího neplatíte, stačí se přihlásit stejným účtem.
+
+Nepodařila se platba kartou
+
+Stripe ji několikrát zopakuje a Pro mezitím běží do konce zaplaceného období. Ve správě předplatného v aplikaci zkontrolujte nebo změňte kartu.
+
 Jak převedu data z jiného programu?
 
-V aplikaci pro Mac zvolte Vydané doklady → Importovat, na iPhonu a iPadu klepněte v seznamu faktur na +. Vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce Přechod z jiného programu.
+Na počítači zvolte Vydané doklady → Importovat, na telefonu a tabletu klepněte v seznamu faktur na +. Vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce Přechod z jiného programu.
 
 AI asistent a čtení dokladů
 
@@ -2748,6 +2771,7 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 ### Windows, Android a Linux
 
 - iÚčetní máte i pro Windows, Android a Linux, se stejnými daty jako na iPhonu, iPadu a Macu. Napište si o testovací přístup.
+- Pro a AI kredit tu zaplatíte kartou, za stejnou cenu jako v App Store. Předplatné platí na všech vašich zařízeních.
 
 ### Asistent dohledá ceny na webu
 
@@ -2782,7 +2806,7 @@ Nevíte, k čemu by se vám AI hodila? Podívejte se na příklady ze života.
 
 ### Přechod z Money a ABRA Flexi
 
-- Na Macu, iPhonu i iPadu načtete doklady ze souborů Money S3 XML a ABRA Flexi XML, vedle POHODA XML a ISDOC. Návod je na stránce Přechod z jiného programu.
+- V aplikaci načtete doklady ze souborů Money S3 XML a ABRA Flexi XML, vedle POHODA XML a ISDOC. Návod je na stránce Přechod z jiného programu.
 - Vydané faktury se načtou s původními čísly, přijaté faktury jako výdaje i s datem úhrady.
 - Z ISDOC se načtou i vaše vlastní vydané faktury, nejen přijaté od dodavatelů.
 - Před uložením vždy uvidíte náhled a odběratele, kteří ještě nejsou v adresáři, založíte jedním zaškrtnutím.
@@ -2946,7 +2970,7 @@ Dosavadní programSoubor, který načtete
 
 - Založte si firmu v iÚčetní. V aplikaci zadejte IČO, údaje se doplní z ARES. Přidejte bankovní účet a číselnou řadu faktur.
 - Vyexportujte doklady z dosavadního programu do jednoho z formátů v tabulce výše.
-- Načtěte soubor. V aplikaci pro Mac zvolte Vydané doklady → Importovat, na iPhonu a iPadu klepněte v seznamu faktur na + a zvolte import. Pak vyberte soubor. Načíst můžete i více souborů najednou.
+- Načtěte soubor. Na počítači zvolte Vydané doklady → Importovat, na telefonu a tabletu klepněte v seznamu faktur na + a zvolte import. Pak vyberte soubor. Načíst můžete i více souborů najednou.
 - Zkontrolujte náhled. Uvidíte všechny doklady, odběratele, kteří ještě nejsou v adresáři, a případná upozornění. Odběratele, které chcete mít v adresáři, zaškrtněte. Uhrazeným fakturám můžete hromadně doplnit datum úhrady.
 - Uložte. Doklady jsou hned v cloudu, takže je uvidíte i na iPhonu, v AI připojené přes MCP a u účetní, kterou do firmy přizvete.
 
@@ -3092,7 +3116,7 @@ Mám připravený soubor pro POHODU s doklady za prosinec. Můžete ho poslat ú
 Faktury jsou zdarma a bez omezení počtu. Na jednom zařízení je vystavíte sami, bez AI. S AI máte na výběr:
 
 - Už používáte Claude nebo ChatGPT? Připojte k nim iÚčetní, od nás zdarma. Jak na to
-- Chcete AI rovnou v aplikaci? Asistent je v Pro za 99 Kč měsíčně, prvních 7 dní zdarma. Bez Pro si ho vyzkoušíte v omezeném rozsahu nebo si dokoupíte AI kredit. Ceník
+- Chcete AI rovnou v aplikaci? Asistent je v Pro za 99 Kč měsíčně, v App Store s prvními 7 dny zdarma. Bez Pro si ho vyzkoušíte v omezeném rozsahu nebo si dokoupíte AI kredit. Ceník
 
 AI vždy připraví jen návrh. Zkontrolujete ho a bez vašeho souhlasu asistent v aplikaci nic neuloží. Jména a částky na této stránce jsou jen ukázky.
 
