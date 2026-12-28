@@ -39,7 +39,7 @@ Issue a document, send it and always know who owes you. The app takes care of th
 
 ### Invoices, advances, credit notes
 
-Invoices, advance invoices, final invoices for advances and corrective tax documents, with a live PDF preview while you type. A new document starts as a draft and the app checks nothing is missing before you issue it. Issued documents are cancelled, never deleted.
+Invoices, corrective tax documents and advance invoices with their own number series. A paid advance is deducted from the final invoice automatically. You see a live PDF preview while you type. A new document starts as a draft and the app checks nothing is missing before you issue it. Issued documents are cancelled, never deleted.
 
 ### QR payments and ISDOC
 
@@ -714,6 +714,10 @@ Right in the app by card through the Stripe payment gateway, for the same price 
 My card payment failed
 
 Stripe retries it several times and Pro keeps running until the end of the paid period. Check or change your card in subscription management in the app.
+
+How do I settle an advance?
+
+On a paid advance invoice, choose Settle proforma invoice. You get a draft invoice with the same items and the paid advance deducted. So mark the advance invoice as paid first, otherwise nothing is deducted. You can change the number series for advance invoices in the company settings.
 
 How do I move my data from another program?
 
@@ -1420,7 +1424,13 @@ Price search is part of Pro.
 
 ## I want an advance payment
 
-Before a bigger job, send an advance invoice. When you finish, issue the final one and the advance already paid is deducted.
+Before a bigger job, send an advance (proforma) invoice. When you finish, issue the final one and the advance already paid is deducted.
+
+- Send the advance invoice. It has its own number series, such as Z2026001, so it doesn't mix with your regular invoices.
+- When the money arrives, mark it as paid.
+- When the job is done, open the advance invoice and choose Settle proforma invoice. You get a draft invoice with the same items and the advance deducted. Adjust the items to what was really done and issue it.
+
+Or just tell the AI:
 
 The Svobodas' kitchen is done, 80,000. They've already paid the 30,000 advance.
 
@@ -1678,7 +1688,7 @@ Vystavíte doklad, odešlete ho a víte, kdo vám dluží. Na legislativní nál
 
 ### Faktury, zálohy, dobropisy
 
-Faktury, zálohové faktury, vyúčtování záloh i opravné daňové doklady. Výsledné PDF vidíte už při psaní. Nový doklad je nejdřív koncept a před vystavením aplikace zkontroluje, že na něm nic nechybí. Vystavený doklad se nemaže, ale stornuje.
+Faktury, opravné daňové doklady i zálohové faktury s vlastní číselnou řadou. Zaplacená záloha se při vyúčtování sama odečte. Výsledné PDF vidíte už při psaní. Nový doklad je nejdřív koncept a před vystavením aplikace zkontroluje, že na něm nic nechybí. Vystavený doklad se nemaže, ale stornuje.
 
 ### QR Platba a ISDOC
 
@@ -2386,6 +2396,10 @@ Nepodařila se platba kartou
 
 Stripe ji několikrát zopakuje a Pro mezitím běží do konce zaplaceného období. Ve správě předplatného v aplikaci zkontrolujte nebo změňte kartu.
 
+Jak vyúčtuji zálohu?
+
+U uhrazené zálohové faktury zvolte Vyúčtovat zálohu. Vznikne koncept faktury se stejnými položkami, od které se zaplacená záloha odečte. Zálohovou fakturu proto nejdřív označte jako uhrazenou, jinak se nic neodečte. Číselnou řadu zálohových faktur změníte v nastavení firmy.
+
 Jak převedu data z jiného programu?
 
 Na počítači zvolte Vydané doklady → Importovat, na telefonu a tabletu klepněte v seznamu faktur na +. Vyberte soubor POHODA XML (exportují ho Pohoda, Fakturoid i iDoklad), Money S3 XML, ABRA Flexi XML nebo ISDOC. Před uložením uvidíte náhled. Podrobně na stránce Přechod z jiného programu.
@@ -3075,7 +3089,13 @@ Hledání cen je součástí Pro.
 
 ## Chci zálohu předem
 
-Před větší zakázkou pošlete zálohovou fakturu. Po dokončení vystavíte konečnou a zaplacená záloha se na ní odečte.
+Před větší zakázkou pošlete zálohovou fakturu (proformu). Po dokončení vystavíte konečnou a zaplacená záloha se na ní odečte.
+
+- Pošlete zálohovou fakturu. Má vlastní číselnou řadu, třeba Z2026001, takže se nemíchá s běžnými fakturami.
+- Až peníze přijdou, označte ji jako uhrazenou.
+- Po dokončení zvolte u zálohové faktury Vyúčtovat zálohu. Připraví se koncept faktury se stejnými položkami a odečtenou zálohou. Položky upravíte podle skutečnosti a fakturu vystavíte.
+
+Nebo to řekněte AI:
 
 Kuchyň u Svobodových je hotová za 80 000. Zálohu 30 000 už zaplatili.
 
