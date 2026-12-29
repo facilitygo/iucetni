@@ -715,6 +715,10 @@ My card payment failed
 
 Stripe retries it several times and Pro keeps running until the end of the paid period. Check or change your card in subscription management in the app.
 
+A customer paid only part of an invoice
+
+On iPhone and iPad, record the payment on the invoice with the amount received and how it was paid. The app shows how much is left to pay and prepares a receipt for the payment. An invoice with a recorded payment can't be cancelled or deleted until you refund the payment.
+
 How do I settle an advance?
 
 On a paid advance invoice, choose Settle proforma invoice. You get a draft invoice with the same items and the paid advance deducted. So mark the advance invoice as paid first, otherwise nothing is deducted. You can change the number series for advance invoices in the company settings.
@@ -1117,6 +1121,19 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 
 ## December 2026
 
+### Invoice payments, in parts too
+
+- On iPhone and iPad you can record a payment on an invoice or advance invoice: cash, card or bank transfer, in full or in part.
+- You see at once how much is left to pay. The invoice PDF and the payment QR code show the remaining amount too.
+- Print or send a cash receipt voucher for cash, or a payment confirmation for a card.
+- When you return money, record the refund and get a voucher for it.
+- Settling an advance deducts only the money that actually arrived. See A customer pays in parts.
+
+### New documents faster on iPhone and iPad
+
+- The + button in Invoices offers an invoice, an advance invoice or a credit note right away.
+- A credit note in a foreign currency takes the rate of the original invoice.
+
 ### Windows, Android and Linux
 
 - iÚčetní is available for Windows, Android and Linux too, with the same data as on iPhone, iPad and Mac. Request test access.
@@ -1362,7 +1379,7 @@ You don't need to understand accounting or learn a new program. Find a situation
 
 What you doStart here
 
-| Tradesperson, fitter, repairer | Job done, material for a customer, advance payment
+| Tradesperson, fitter, repairer | Job done, material for a customer, advance payment, payment in parts
 
 | Cleaning, maintenance, property care, rentals | Same every month
 
@@ -1435,6 +1452,14 @@ Or just tell the AI:
 The Svobodas' kitchen is done, 80,000. They've already paid the 30,000 advance.
 
 An invoice for CZK 80,000 with the CZK 30,000 advance deducted. CZK 50,000 left to pay. Shall I prepare the draft?
+
+## A customer pays in parts
+
+A customer hands you CZK 5,000 in cash and will transfer the rest. On iPhone or iPad you sort it out on the spot:
+
+- Record the payment on the invoice: CZK 5,000, cash.
+- Hand over the receipt. Print or send the cash receipt voucher.
+- Keep track of the rest. The invoice shows how much is left to pay, and the payment QR code is for the remaining amount only.
 
 ## A customer hasn't paid
 
@@ -2396,6 +2421,10 @@ Nepodařila se platba kartou
 
 Stripe ji několikrát zopakuje a Pro mezitím běží do konce zaplaceného období. Ve správě předplatného v aplikaci zkontrolujte nebo změňte kartu.
 
+Zákazník zaplatil jen část faktury
+
+Na iPhonu a iPadu zvolte u faktury Přijmout platbu a zadejte přijatou částku a způsob platby. Aplikace ukáže, kolik zbývá uhradit, a připraví doklad o platbě. Fakturu se zapsanou platbou nejde stornovat ani smazat, dokud platbu nevrátíte.
+
 Jak vyúčtuji zálohu?
 
 U uhrazené zálohové faktury zvolte Vyúčtovat zálohu. Vznikne koncept faktury se stejnými položkami, od které se zaplacená záloha odečte. Zálohovou fakturu proto nejdřív označte jako uhrazenou, jinak se nic neodečte. Číselnou řadu zálohových faktur změníte v nastavení firmy.
@@ -2782,6 +2811,19 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 
 ## Prosinec 2026
 
+### Platby faktur, i po částech
+
+- Na iPhonu a iPadu zapíšete u faktury i zálohové faktury přijatou platbu: hotově, kartou nebo převodem, celou nebo jen část.
+- Hned vidíte, kolik zbývá uhradit. Zbývající částku ukazuje i PDF faktury a QR Platba.
+- K hotovosti vytisknete nebo pošlete příjmový pokladní doklad, ke kartě doklad o přijaté platbě.
+- Když peníze vracíte, zapíšete vrácení a máte k němu výdajový pokladní doklad.
+- Při vyúčtování zálohy se odečtou jen peníze, které opravdu přišly. Viz Zákazník platí po částech.
+
+### Rychlejší nový doklad na iPhonu a iPadu
+
+- Tlačítko + ve Fakturách hned nabídne fakturu, zálohovou fakturu nebo opravný doklad.
+- Opravný doklad v cizí měně převezme kurz původní faktury.
+
 ### Windows, Android a Linux
 
 - iÚčetní máte i pro Windows, Android a Linux, se stejnými daty jako na iPhonu, iPadu a Macu. Napište si o testovací přístup.
@@ -3027,7 +3069,7 @@ Nemusíte rozumět účetnictví ani se učit nový program. Najděte situaci, k
 
 Čím se živíteZačněte tady
 
-| Řemeslník, montér, opravář | Hotová zakázka, materiál pro zákazníka, záloha předem
+| Řemeslník, montér, opravář | Hotová zakázka, materiál pro zákazníka, záloha předem, platba po částech
 
 | Úklid, údržba, správa domů, pronájem | Každý měsíc totéž
 
@@ -3100,6 +3142,14 @@ Nebo to řekněte AI:
 Kuchyň u Svobodových je hotová za 80 000. Zálohu 30 000 už zaplatili.
 
 Faktura na 80 000 Kč s odečtenou zálohou 30 000 Kč. K úhradě zbývá 50 000 Kč. Mám připravit koncept?
+
+## Zákazník platí po částech
+
+Zákazník vám na místě dá 5 000 Kč v hotovosti a zbytek pošle převodem. Na iPhonu nebo iPadu to vyřešíte hned u něj:
+
+- U faktury zvolte Přijmout platbu, zadejte 5 000 Kč a hotovost.
+- Předejte doklad. Příjmový pokladní doklad vytisknete nebo pošlete.
+- Zbytek máte pod kontrolou. U faktury vidíte, kolik zbývá uhradit, a QR Platba je už jen na zbývající částku.
 
 ## Zákazník neplatí
 
