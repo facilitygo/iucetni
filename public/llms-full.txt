@@ -61,6 +61,18 @@ Saved items with internal codes go into an invoice with one tap. Items for the s
 
 Invoiced, paid, unpaid and overdue at a glance, plus monthly revenue charts, per-customer statistics and reports in PDF and CSV.
 
+### Cash register and EET
+
+Issue receipts by tapping items from your price list, even without a signal. See who Czech EET applies to from January 2027 and how to prepare.
+
+### Payments in parts
+
+A customer pays part in cash and transfers the rest? On iPhone and iPad you record the payment, hand over a receipt and see how much is left to pay.
+
+### Several companies, your look
+
+Run several companies in one app. Each has its own customers, price list, bank accounts, number series, logo and invoice texts.
+
 Use cases
 
 ## Invoice wherever you are
@@ -185,6 +197,8 @@ At a market stall, a café or a workshop, issue a cash receipt by tapping items 
 - CZK, EUR and USD. Cash is rounded according to the currency and payment method.
 - Own numbering and register name. Receipts have their own number series and list. Open, print or email receipts, older ones too. On iPhone and iPad, print a daily close-out at the end of the day.
 - Through AI too. Claude or ChatGPT can issue a receipt and total your takings over MCP.
+
+More about the cash register and EET 2.0
 
 Working with your accountant
 
@@ -419,6 +433,10 @@ Can I move over from Pohoda, Money, ABRA, Fakturoid or iDoklad?
 
 Yes. The app imports documents from POHODA XML (exported by Pohoda, Fakturoid and iDoklad), Money S3 XML, ABRA Flexi XML and ISDOC. Issued invoices keep their numbers and received invoices are saved as expenses. See Switching from another program.
 
+Does Czech EET apply to me from January 2027?
+
+If customers pay you in cash, by card or by QR code in person, most likely yes, even if you issue them invoices. Payments transferred remotely are not recorded. Current versions of the app support EET in test mode, which does not fulfil the duty to record sales. See Cash register and EET 2.0 for an overview and how to prepare.
+
 How do I delete my account?
 
 In the app under Settings → Account. Export your data first, because accounting documents must be archived. See Support for details.
@@ -513,6 +531,7 @@ Data on our servers stays in the EU. AI providers (Anthropic, OpenAI), however, 
 
 - AI providers, only to the extent described above.
 - Public registries: to look up a company in ARES we send the Czech Ministry of Finance only the company ID; for Czech National Bank exchange rates, only the date. These requests contain no data about you.
+- Czech Financial Administration: if you turn on EET test mode for a company, we send details of receipts and returns to its test environment: date and time, amount, document number and the registration unit and register names. We don't send any customer data.
 - Apple: for App Store purchases and Sign in with Apple, under Apple's privacy policy.
 - Stripe (payment gateway): for card payments. We pass it your email and account identifier; you enter the card details, billing address and any VAT ID directly with Stripe. It issues tax invoices on our behalf and may transfer data to the USA, under its privacy policy.
 - Infrastructure providers (hosting, delivery of sign-in code emails), acting as our processors.
@@ -714,6 +733,10 @@ Right in the app by card through the Stripe payment gateway, for the same price 
 My card payment failed
 
 Stripe retries it several times and Pro keeps running until the end of the paid period. Check or change your card in subscription management in the app.
+
+Does iÚčetní send sales to EET?
+
+In current versions of the app only in test mode, to the Financial Administration's test environment. This does not fulfil your duty to record sales. Who EET applies to and how to prepare is on the Cash register and EET 2.0 page.
 
 A customer paid only part of an invoice
 
@@ -1129,6 +1152,11 @@ An overview of what's new in the app and in connecting to AI. You can try the ap
 - When you return money, record the refund and get a voucher for it.
 - Settling an advance deducts only the money that actually arrived. See A customer pays in parts.
 
+### Cash register and EET 2.0
+
+- A new page, Cash register and EET 2.0: how to sell with iÚčetní, who Czech sales records apply to from 1 January 2027 and how to prepare.
+- EET test mode lets you rehearse a sale. It does not fulfil your duty to record sales.
+
 ### New documents faster on iPhone and iPad
 
 - The + button in Invoices offers an invoice, an advance invoice or a credit note right away.
@@ -1473,7 +1501,7 @@ Send the text from your own email. If your AI is connected to your mailbox too, 
 
 ## I sell for cash or by card
 
-At a stall or in a workshop, tap items from your price list and the receipt is done. In the evening you see how much you took. If a customer remembers they need a company invoice, you make it from the receipt.
+At a stall or in a workshop, tap items from your price list and the receipt is done. In the evening you see how much you took. If a customer remembers they need a company invoice, you make it from the receipt. How it works and what EET means from January 2027 is on the Cash register and EET page.
 
 ## I invoice abroad in euros
 
@@ -1637,6 +1665,95 @@ Questions: support@iucetni.com.
 
 ---
 
+URL: https://iucetni.com/en/cash-register/
+
+Cash register · EET 2.0
+
+# A cash register on your phone, tablet or computer. And what EET means from January 2027.
+
+Do you sell at a market, in a café, in a workshop or at the customer's place? Issue a receipt by tapping items from your price list. No special till needed, the device you already have will do. Below you'll also find who the new Czech sales records (EET) apply to and how to get ready.
+
+## How you sell
+
+- Tap the items. Coffee, cake, a bike repair. Quantities can be decimal, and you can enter an amount without a price list item.
+- Choose cash or card. For cash, enter what you received and see at once how much change to give.
+- The receipt is done. Print it or send it by email. The sale goes into your overviews and tax records by itself.
+
+## What it does
+
+- Returns. Refund a whole receipt or selected items. The app issues a corrective document and makes sure no more is returned than was sold.
+- Invoice from a receipt. The customer remembers they need a company invoice? Make it from the finished receipt.
+- Parked receipts. Park a sale in progress, serve the next customer and come back to it.
+- CZK, EUR and USD. The Czech National Bank rate is filled in for you and cash is rounded.
+- Selling without a signal. Issue receipts without internet, even in the Free plan. They are sent once you're online.
+- History and close-out. Go back to older receipts at any time. On iPhone and iPad, print a close-out at the end of the day.
+- Several registers. Each device can have its own register name.
+- Selling through AI. Claude or ChatGPT connected over MCP issues a receipt and totals your takings.
+
+## EET 2.0: who it applies to
+
+The new Czech act on sales records (No. 180/2026 Coll.) applies from 1 January 2027. Businesses that take money in personal contact with the customer send details of each such sale to the Czech Financial Administration.
+
+- January 2027 is a pilot month. The duty applies from day one, but the Financial Administration won't impose penalties in January.
+- EET itself doesn't require a receipt. Other rules, such as VAT or consumer protection, still may.
+- Flat-rate tax, band 1. You can choose the EET OFF scheme: pay CZK 1,400 a month extra and don't record sales. You must sign up by the tenth day of the year. In 2027 that is a Sunday, so don't leave it to the last minute.
+
+## What is recorded and what isn't
+
+PaymentRecorded?
+
+| Cash | Yes, always
+
+| Card on your premises or in personal contact | Yes
+
+| QR code or instant transfer when the customer pays in front of you | Yes
+
+| An invoice paid on the spot, such as to a tradesperson after the job | Yes, what matters is how it was paid, not that you issued an invoice
+
+| An invoice paid by transfer from home or the office | No
+
+| Card payment in an online shop | No
+
+The act has other exemptions too. Details matter, so check your case at eet.gov.cz or with your accountant.
+
+## EET in iÚčetní
+
+- Receipts with EET details. In the Mac app, enter your registration unit number and register name in the company settings. They apply to the whole company and the app adds them to every receipt along with its serial number.
+- Test mode. Receipts and returns are sent automatically to the Financial Administration's test environment. You see for each one whether it was accepted, so you can rehearse the whole sale.
+- Outages don't matter. Unsent documents are sent again automatically. The act allows at most 48 hours from the sale.
+- Returns as negative sales. When a customer returns goods, the correction is sent too.
+
+As of 30 December 2026: current versions of the app support EET in test mode. Its confirmation code is for testing only and does not fulfil your duty to record sales. If the duty applies to you, record your sales another way for now, for example in the Financial Administration's free MOJE eet app.
+
+## How to prepare for EET
+
+- Sign in to the MOJE daně portal and open the sales records tab (Evidence tržeb) in your DIS+ tax information box.
+- Create a registration unit (evidenční jednotka). It's the place where you sell: a shop, a stall, a van. It gets a number that you then enter in the app.
+- Create a register certificate (pokladní certifikát). It downloads as a.p12 file. Save the password right away, the certificate can't be used without it.
+- Rehearse a sale. In the Mac app, turn on EET test mode in the company settings and issue a few receipts. You don't need the certificate for that.
+
+## What it costs
+
+The cash register is part of the Free plan and we don't limit the number of receipts. Pro is useful when you sell on several devices or with other people. See pricing.
+
+## Common questions
+
+I send invoices and customers pay by transfer. Does EET apply to me?
+
+Payments sent remotely are not recorded. But if a customer pays your invoice in cash, by card or by QR code on the spot, that payment is recorded.
+
+How do I record an invoice paid on the spot?
+
+On iPhone and iPad, record the payment on the invoice with the amount and method. For card and transfer you mark whether the customer paid on the spot. See A customer pays in parts.
+
+Do I need a receipt printer?
+
+No. Send the receipt by email or print it on an ordinary printer. The act on sales records doesn't require a printed receipt.
+
+Sources: eet.gov.cz, Act No. 180/2026 Coll. and the General Financial Directorate's guidance on sales records (version 1.0), in Czech. This page is an overview, not tax advice. Questions? support@iucetni.com
+
+---
+
 URL: https://iucetni.com/en/payment/
 
 Subscription
@@ -1734,6 +1851,18 @@ Sazby 21, 12 i 0 %, přenesená daňová povinnost, plnění do EU, vývoz i osv
 ### Přehledy a sestavy
 
 Kolik jste vyfakturovali, kolik vám zaplatili, co je po splatnosti. K tomu graf tržeb po měsících, statistika podle odběratelů a sestavy do PDF i CSV.
+
+### Pokladna a EET
+
+Paragon vystavíte klepnutím na položky ceníku, i bez signálu. Zjistěte, koho se od ledna 2027 týká EET a jak se připravit.
+
+### Platby po částech
+
+Zákazník dá část hotově a zbytek pošle převodem? Na iPhonu a iPadu platbu zapíšete, předáte doklad a vidíte, kolik zbývá uhradit.
+
+### Víc firem, vlastní vzhled
+
+V jedné aplikaci vedete i víc firem. Každá má své odběratele, ceník, bankovní účty, číselné řady, logo a texty na fakturách.
 
 Příběhy z praxe
 
@@ -1859,6 +1988,8 @@ Na stánku, v kavárně nebo v dílně vystavíte paragon klepnutím na položky
 - Koruny, eura i dolary. Hotovost se zaokrouhlí podle měny a způsobu úhrady.
 - Vlastní řada a označení pokladny. Paragony mají vlastní číselnou řadu a seznam. Paragony otevřete, vytisknete nebo pošlete e-mailem, i ty starší. Na iPhonu a iPadu na konci dne vytisknete uzávěrku.
 - I přes AI. Claude nebo ChatGPT umí paragon vystavit a sečíst tržby přes MCP.
+
+Pokladna a EET 2.0 podrobně
 
 Spolupráce s účetní
 
@@ -2105,6 +2236,10 @@ Jak funguje AI asistent a kam jdou data?
 
 Ve verzi Zdarma je omezená zkušební AI a můžete si dokoupit AI kredit. V Pro je v ceně model Claude Haiku na 10 faktur a 20 dokladů na každých 30 dní. Požadavky v ceně Pro i z AI kreditu jdou přes náš server. Pokud chcete víc, dokoupíte AI kredit, nebo zadáte vlastní klíč Claude či OpenAI a platíte poskytovateli podle spotřeby. Přes MCP si iÚčetní připojíte i do své aplikace Claude nebo ChatGPT, tam platíte jejich předplatné. Každý zápis do dat potvrzujete vy. Podrobnosti najdete v zásadách ochrany soukromí.
 
+Týká se mě EET od ledna 2027?
+
+Pokud vám zákazníci platí hotově, kartou nebo QR kódem při osobním setkání, nejspíš ano, i když jim vystavujete faktury. Platby poslané převodem na dálku se neevidují. V současných verzích aplikace funguje EET ve zkušebním režimu, který povinnost evidovat tržby nesplní. Přehled a postup přípravy je na stránce Pokladna a EET 2.0.
+
 Jak smažu účet?
 
 V aplikaci v Nastavení → Účet. Před smazáním si data vyexportujte, protože účetní doklady je potřeba archivovat. Postup najdete na stránce Podpora.
@@ -2199,6 +2334,7 @@ Každý zápis navržený AI potvrzujete vy. Data na našich serverech zůstáva
 
 - Poskytovatelům AI, a to jen v rozsahu podle předchozího bodu.
 - Veřejným registrům: pro načtení firmy z ARES posíláme Ministerstvu financí jen zadané IČO, pro kurzy ČNB jen datum. Údaje o vás tyto dotazy neobsahují.
+- Finanční správě: když ve firmě zapnete zkušební režim EET, posíláme do jejího testovacího prostředí údaje o paragonech a vráceních: datum a čas, částku, číslo dokladu a označení evidenční jednotky a pokladny. Údaje o zákaznících neposíláme.
 - Apple: při nákupu v App Store a Přihlášení přes Apple podle zásad ochrany soukromí společnosti Apple.
 - Stripe (platební brána): při platbě kartou. Předáme mu váš e-mail a identifikátor účtu, údaje o kartě, fakturační adresu a případné DIČ zadáváte přímo jemu. Vystavuje za nás daňové doklady a může údaje předávat i do USA, podle svých zásad ochrany soukromí.
 - Poskytovatelům infrastruktury (hosting, doručování e-mailů s přihlašovacím kódem), kteří pro nás údaje zpracovávají jako zpracovatelé.
@@ -2420,6 +2556,10 @@ Přímo v aplikaci kartou přes platební bránu Stripe, za stejnou cenu jako v 
 Nepodařila se platba kartou
 
 Stripe ji několikrát zopakuje a Pro mezitím běží do konce zaplaceného období. Ve správě předplatného v aplikaci zkontrolujte nebo změňte kartu.
+
+Odesílá iÚčetní tržby do EET?
+
+V současných verzích aplikace jen ve zkušebním režimu, do testovacího prostředí Finanční správy. Povinnost evidovat tržby tím nesplníte. Koho se EET týká a jak se připravit, popisuje stránka Pokladna a EET 2.0.
 
 Zákazník zaplatil jen část faktury
 
@@ -2819,6 +2959,11 @@ Přehled novinek v aplikaci a v připojení k AI. Aplikaci si můžete vyzkouše
 - Když peníze vracíte, zapíšete vrácení a máte k němu výdajový pokladní doklad.
 - Při vyúčtování zálohy se odečtou jen peníze, které opravdu přišly. Viz Zákazník platí po částech.
 
+### Pokladna a EET 2.0
+
+- Nová stránka Pokladna a EET 2.0: jak prodávat s iÚčetní, koho se od 1. ledna 2027 týká evidence tržeb a jak se připravit.
+- Ve zkušebním režimu EET si prodej vyzkoušíte nanečisto. Povinnost evidovat tržby tím nesplníte.
+
 ### Rychlejší nový doklad na iPhonu a iPadu
 
 - Tlačítko + ve Fakturách hned nabídne fakturu, zálohovou fakturu nebo opravný doklad.
@@ -3163,7 +3308,7 @@ Text pošlete ze svého e-mailu. Když máte k AI připojenou i poštu, po vaše
 
 ## Prodávám za hotové nebo na kartu
 
-Na stánku nebo v dílně klepnete na položky z ceníku a paragon je hotový. Večer vidíte, kolik jste utržili. Když si zákazník vzpomene, že chce fakturu na firmu, uděláte ji z paragonu.
+Na stánku nebo v dílně klepnete na položky z ceníku a paragon je hotový. Večer vidíte, kolik jste utržili. Když si zákazník vzpomene, že chce fakturu na firmu, uděláte ji z paragonu. Jak to funguje a co znamená EET od ledna 2027, najdete na stránce Pokladna a EET.
 
 ## Fakturuju do zahraničí v eurech
 
@@ -3324,6 +3469,95 @@ Když máte iÚčetní připojené přes MCP, můžete nabídku nebo objednávku
 - Jak s podklady zacházíme, najdete v zásadách ochrany soukromí.
 
 Ptejte se na support@iucetni.com.
+
+---
+
+URL: https://iucetni.com/pokladna/
+
+Pokladna · EET 2.0
+
+# Pokladna v telefonu, tabletu i počítači. A co s EET od ledna 2027.
+
+Prodáváte na trhu, v kavárně, v dílně nebo u zákazníka? Paragon vystavíte klepnutím na položky z ceníku. Zvláštní pokladnu nepotřebujete, stačí zařízení, které už máte. Níže najdete i to, koho se týká nová evidence tržeb a jak se na ni připravit.
+
+## Jak prodáváte
+
+- Klepnete na položky. Káva, dort, oprava kola. Množství může být i desetinné a částku můžete zadat i bez ceníku.
+- Zvolíte hotovost, nebo kartu. U hotovosti zadáte, kolik jste dostali, a hned vidíte, kolik vrátit.
+- Paragon je hotový. Vytisknete ho, nebo pošlete e-mailem. Tržba se sama započítá do přehledů a daňové evidence.
+
+## Co pokladna umí
+
+- Vrácení zboží. Vrátíte celý paragon, nebo jen vybrané položky. Aplikace vystaví opravný doklad a pohlídá, aby se nevrátilo víc, než se prodalo.
+- Faktura z paragonu. Zákazník si vzpomene, že chce doklad na firmu? Fakturu uděláte z hotového paragonu.
+- Odložený paragon. Rozpracovaný prodej odložíte, obsloužíte dalšího a pak se k němu vrátíte.
+- Koruny, eura i dolary. Kurz České národní banky se doplní sám a hotovost se zaokrouhlí.
+- Prodej bez signálu. Paragon vystavíte i bez internetu, a to i ve verzi Zdarma. Odešle se, až budete online.
+- Historie a uzávěrka. Ke starším paragonům se kdykoli vrátíte. Na iPhonu a iPadu na konci dne vytisknete uzávěrku.
+- Více pokladen. Každé zařízení může mít vlastní označení pokladny.
+- Prodej přes AI. Claude nebo ChatGPT připojený přes MCP vystaví paragon a sečte tržby.
+
+## EET 2.0: koho se týká
+
+Od 1. ledna 2027 platí nový zákon o evidenci tržeb (č. 180/2026 Sb.). Podnikatelé, kteří přijímají peníze při osobním kontaktu se zákazníkem, posílají údaje o každé takové tržbě Finanční správě.
+
+- Leden 2027 je zkušební. Povinnost platí od prvního dne, ale Finanční správa v lednu nebude ukládat sankce.
+- Účtenku kvůli EET vydávat nemusíte. Doklad po vás ale mohou chtít jiné předpisy, třeba o DPH nebo ochraně spotřebitele.
+- Paušální daň v 1. pásmu. Můžete zvolit režim EET OFF: připlatíte 1 400 Kč měsíčně a tržby neevidujete. Přihlásit se musíte do desátého dne roku. V roce 2027 připadá desátý leden na neděli, takže to raději nenechávejte na poslední chvíli.
+
+## Co se eviduje a co ne
+
+PlatbaEviduje se?
+
+| Hotovost | Ano, vždy
+
+| Karta v provozovně nebo při osobním kontaktu | Ano
+
+| QR kód nebo okamžitý převod, když zákazník platí přímo u vás | Ano
+
+| Faktura zaplacená na místě, třeba řemeslníkovi po dokončení práce | Ano, rozhoduje způsob placení, ne to, že jste vystavili fakturu
+
+| Faktura zaplacená převodem z domova nebo z kanceláře | Ne
+
+| Platba kartou v e-shopu | Ne
+
+Zákon má i další výjimky. Vždy rozhodují podrobnosti, proto si svůj případ ověřte na eet.gov.cz nebo u své účetní.
+
+## EET v iÚčetní
+
+- Paragony s údaji pro EET. V aplikaci pro Mac vyplníte v nastavení firmy číslo evidenční jednotky a označení pokladny. Nastavení platí pro celou firmu a aplikace údaje doplní na každý paragon i s pořadovým číslem.
+- Zkušební režim. Paragony a vrácení se samy odešlou do testovacího prostředí Finanční správy. U každého dokladu vidíte, jestli byl přijat. Vyzkoušíte si tak celý prodej nanečisto.
+- Výpadek internetu nevadí. Neodeslané doklady se odesílají znovu samy. Zákon na dodatečné odeslání dává nejvýš 48 hodin od prodeje.
+- Vrácení jako záporná tržba. Když zákazník zboží vrátí, odešle se i oprava.
+
+Stav k 30. prosinci 2026: v současných verzích aplikace funguje EET ve zkušebním režimu. Kód potvrzení z něj je jen testovací a povinnost evidovat tržby jím nesplníte. Pokud se vás evidence týká, evidujte zatím tržby jinak, třeba v bezplatné aplikaci MOJE eet od Finanční správy.
+
+## Jak se na EET připravit
+
+- Přihlaste se do portálu MOJE daně a ve své daňové informační schránce DIS+ otevřete záložku Evidence tržeb.
+- Založte evidenční jednotku. Je to místo, kde prodáváte: provozovna, stánek, dodávka. Dostane číslo, které pak zadáte v aplikaci.
+- Vytvořte pokladní certifikát. Stáhne se jako soubor.p12. Heslo si hned uložte, bez něj certifikát nepoužijete.
+- Zkuste si prodej nanečisto. V aplikaci pro Mac zapněte v nastavení firmy zkušební režim EET a vystavte pár paragonů. Certifikát k tomu nepotřebujete.
+
+## Kolik to stojí
+
+Pokladna je součástí verze Zdarma, počet paragonů neomezujeme. Pro se hodí, když prodáváte na více zařízeních nebo ve více lidech. Podrobnosti jsou v ceníku.
+
+## Časté otázky
+
+Fakturuji a zákazníci platí převodem. Týká se mě EET?
+
+Platby poslané na dálku se neevidují. Když vám ale zákazník fakturu zaplatí hotově, kartou nebo QR kódem přímo na místě, taková platba se eviduje.
+
+Jak zapíšu fakturu zaplacenou na místě?
+
+Na iPhonu a iPadu u faktury zvolte Přijmout platbu a zadejte částku a způsob platby. U karty a převodu označíte, jestli zákazník zaplatil na místě. Viz Zákazník platí po částech.
+
+Potřebuji tiskárnu účtenek?
+
+Ne. Paragon pošlete e-mailem, nebo ho vytisknete na běžné tiskárně. Zákon o evidenci tržeb tisk účtenky nevyžaduje.
+
+Zdroje: eet.gov.cz, zákon č. 180/2026 Sb. a metodický pokyn Generálního finančního ředitelství k evidenci tržeb (verze 1.0). Stránka je přehled, ne daňové poradenství. Ptejte se na support@iucetni.com.
 
 ---
 

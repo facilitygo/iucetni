@@ -27,6 +27,7 @@ ROUTES = {  # klíč: (cesta cs, cesta en)
     "priklady": ("/priklady/", "/en/examples/"),
     "smlouvy": ("/smlouvy/", "/en/contracts/"),
     "faktura-z-dokumentu": ("/faktura-z-dokumentu/", "/en/invoice-from-document/"),
+    "pokladna": ("/pokladna/", "/en/cash-register/"),
     "platba": ("/platba/", "/en/payment/"),
     "platba-hotovo": ("/platba/hotovo/", "/en/payment/done/"),
     "platba-zruseno": ("/platba/zruseno/", "/en/payment/cancelled/"),
@@ -49,7 +50,7 @@ L = {
       </div>
       <div>
         <h4>Aplikace</h4>
-        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/priklady/">Příklady ze života</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/smlouvy/">Fakturace podle smlouvy</a></li><li><a href="/faktura-z-dokumentu/">Faktura z nabídky</a></li><li><a href="/mcp/">MCP server</a></li></ul>
+        <ul><li><a href="/#funkce">Funkce</a></li><li><a href="/priklady/">Příklady ze života</a></li><li><a href="/#cenik">Ceník</a></li><li><a href="/bez-aplikace/">Fakturace s AI</a></li><li><a href="/zdarma-s-ai/">Zdarma s AI</a></li><li><a href="/prechod/">Přechod z jiného programu</a></li><li><a href="/smlouvy/">Fakturace podle smlouvy</a></li><li><a href="/faktura-z-dokumentu/">Faktura z nabídky</a></li><li><a href="/pokladna/">Pokladna a EET</a></li><li><a href="/mcp/">MCP server</a></li></ul>
       </div>
       <div>
         <h4>Informace</h4>
@@ -78,7 +79,7 @@ L = {
       </div>
       <div>
         <h4>Product</h4>
-        <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/examples/">Everyday examples</a></li><li><a href="/en/#pricing">Pricing</a></li><li><a href="/en/without-the-app/">Invoicing with AI</a></li><li><a href="/en/free-with-ai/">Free with AI</a></li><li><a href="/en/switching/">Switching from another program</a></li><li><a href="/en/contracts/">Invoicing from a contract</a></li><li><a href="/en/invoice-from-document/">Invoice from a quote</a></li><li><a href="/en/mcp/">MCP server</a></li></ul>
+        <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/examples/">Everyday examples</a></li><li><a href="/en/#pricing">Pricing</a></li><li><a href="/en/without-the-app/">Invoicing with AI</a></li><li><a href="/en/free-with-ai/">Free with AI</a></li><li><a href="/en/switching/">Switching from another program</a></li><li><a href="/en/contracts/">Invoicing from a contract</a></li><li><a href="/en/invoice-from-document/">Invoice from a quote</a></li><li><a href="/en/cash-register/">Cash register and EET</a></li><li><a href="/en/mcp/">MCP server</a></li></ul>
       </div>
       <div>
         <h4>Information</h4>
@@ -228,6 +229,8 @@ Key facts:
 - [Fakturace podle smlouvy (CS)]({SITE}/smlouvy/)
 - [Invoice from a quote, order or note (EN)]({SITE}/en/invoice-from-document/): attach up to 5 files (scan, photos, PDF/images) to the assistant in the app on any device with the purpose \"invoice basis\"; the AI drafts an invoice (customer by company ID, items, quantities, prices), asks about uncertain details, counts as one document from the AI allowance
 - [Faktura z nabídky, objednávky nebo poznámky (CS)]({SITE}/faktura-z-dokumentu/)
+- [Cash register, receipts and Czech EET 2.0 (EN)]({SITE}/en/cash-register/): receipts from the price list, returns, offline sales, invoice from a receipt; who must record sales from 1 January 2027 (Act 180/2026 Coll.), what is recorded, how to prepare; EET works in test mode only in current app versions and does not fulfil the legal duty
+- [Pokladna, paragony a EET 2.0 (CS)]({SITE}/pokladna/)
 - [Free app with AI (EN)]({SITE}/en/free-with-ai/): the Free plan (one device: iPhone, iPad, Mac, Android, Windows or Linux; no limit on the number of invoices) combined with Claude, ChatGPT or Grok connected over MCP at no charge; the connected AI doesn't count as a device; app and AI share the same data
 - [Aplikace zdarma s AI (CS)]({SITE}/zdarma-s-ai/)
 - [What's new (EN)]({SITE}/en/whats-new/): December 2026: invoice and advance invoice payments in cash, by card or bank transfer, in parts too, with a receipt, remaining amount and refunds (iPhone and iPad), import from Money S3 XML and ABRA Flexi XML (Mac) and own issued ISDOC invoices, invoice overview with due/overdue/paid totals, search in item text, in-app help with ten topics, in-app alert and email on every new AI (OAuth) connection, the assistant never writes to a document open for editing or over a newer version, optional server-side dictation refinement switch; November 2026: cash register and receipts (returns, receipt-to-invoice, CZK/EUR/USD), AI document reading with line items and VAT rates, duplicate warnings, expenses with VAT details and tax deductibility, flat-rate tax option, expense export, POHODA XML/ISDOC import, English UI with a language setting, expense rebilling with markup, two-step sign-in (TOTP) with backup codes, several advances per final invoice, document search by date and amount, offline work (Free: cash register only; Pro: all documents) with device codes in document numbers, drafts checked before issuing, cancellation instead of deletion, daily cash close-out on iPhone and iPad, export and import on iPhone and iPad, Grok and Mistral over MCP
