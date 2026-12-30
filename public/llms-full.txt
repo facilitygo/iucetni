@@ -736,7 +736,7 @@ Stripe retries it several times and Pro keeps running until the end of the paid 
 
 Does iÚčetní send sales to EET?
 
-Yes. Once turned on, it sends receipts, invoice payments taken on the spot and refunds. On a computer or Android, the company owner opens the live EET settings (Ostré EET) under My company, uploads the register certificate, checks the connection and turns EET on. The full steps are on the Cash register and EET 2.0 page.
+Yes. Once turned on, it sends receipts, invoice payments taken on the spot and refunds. In the app, the company owner opens the live EET settings (Ostré EET) under My company, uploads the register certificate, checks the connection and turns EET on. The full steps are on the Cash register and EET 2.0 page.
 
 EET rejected a sale or it wasn't sent
 
@@ -1732,9 +1732,9 @@ iÚčetní sends your sales to the Financial Administration's EET by itself. Tur
 
 ### How to turn EET on
 
-- Upload the certificate. On a computer or Android, the company owner opens the live EET settings (Ostré EET) under My company and uploads the.p12 register certificate with its password. We don't store the password.
+- Upload the certificate. In the app, the company owner opens the live EET settings (Ostré EET) under My company and uploads the.p12 register certificate with its password. We don't store the password.
 - Check the connection. This only verifies that everything is set up correctly. No sale is recorded.
-- Turn on live EET. From then on, new receipts, invoice payments taken on the spot and their refunds are sent, from iPhone and iPad too. Earlier sales are not sent retroactively.
+- Turn on live EET. From then on, new receipts, invoice payments taken on the spot and their refunds are sent, from all the company's devices. Earlier sales are not sent retroactively.
 
 Check your first sale. A sale is recorded only once its document shows that live EET accepted it. If EET rejects it, correct the details and send it again. If you don't see the live EET option in the app, install the latest version. Test mode is for practice only and does not fulfil your duty to record sales.
 
@@ -2572,7 +2572,7 @@ Stripe ji několikrát zopakuje a Pro mezitím běží do konce zaplaceného obd
 
 Odesílá iÚčetní tržby do EET?
 
-Ano. Po zapnutí odesílá paragony, platby faktur přijaté na místě i vrácení. Majitel firmy otevře na počítači nebo na Androidu Moje firma → Ostré EET, nahraje pokladní certifikát, ověří spojení a EET zapne. Celý postup je na stránce Pokladna a EET 2.0.
+Ano. Po zapnutí odesílá paragony, platby faktur přijaté na místě i vrácení. Majitel firmy otevře v aplikaci Moje firma → Ostré EET, nahraje pokladní certifikát, ověří spojení a EET zapne. Celý postup je na stránce Pokladna a EET 2.0.
 
 EET tržbu odmítlo nebo se neodeslala
 
@@ -3552,9 +3552,9 @@ iÚčetní odesílá tržby do EET Finanční správy sama. Zapnete to jednou a 
 
 ### Jak EET zapnout
 
-- Nahrajte certifikát. Majitel firmy otevře na počítači nebo na Androidu Moje firma → Ostré EET a nahraje pokladní certifikát.p12 s heslem. Heslo neukládáme.
+- Nahrajte certifikát. Majitel firmy otevře v aplikaci Moje firma → Ostré EET a nahraje pokladní certifikát.p12 s heslem. Heslo neukládáme.
 - Ověřte spojení. Jen se zkontroluje, že je vše správně. Žádná tržba se nezapíše.
-- Zapněte ostré EET. Od té chvíle se odesílají nové paragony, platby faktur přijaté na místě i jejich vrácení, také z iPhonu a iPadu. Dřívější tržby se zpětně neodešlou.
+- Zapněte ostré EET. Od té chvíle se odesílají nové paragony, platby faktur přijaté na místě i jejich vrácení, ze všech zařízení firmy. Dřívější tržby se zpětně neodešlou.
 
 Zkontrolujte první prodej. Tržba je zaevidovaná, až když u dokladu vidíte potvrzení o přijetí z ostrého EET. Když ji EET odmítne, opravte údaje a zvolte Odeslat znovu. Pokud volbu Ostré EET v aplikaci nevidíte, nainstalujte si nejnovější verzi. Zkušební režim slouží jen k nácviku a povinnost evidovat tržby nesplní.
 
